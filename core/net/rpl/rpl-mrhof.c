@@ -30,10 +30,10 @@
  * in order to switch preferred parent. Default in RFC6719: 192, eq ETX of 1.5.
  * We use a more aggressive setting: 96, eq ETX of 0.75.
  */
-#define PARENT_SWITCH_THRESHOLD 96 /* Eq ETX of 0.75 */
+#define PARENT_SWITCH_THRESHOLD 20 /* Eq ETX of 0.75 */
 #else /* !RPL_MRHOF_SQUARED_ETX */
 #define MAX_LINK_METRIC     2048 /* Eq ETX of 4 */
-#define PARENT_SWITCH_THRESHOLD 160 /* Eq ETX of 1.25 (results in a churn comparable
+#define PARENT_SWITCH_THRESHOLD 20 /* Eq ETX of 1.25 (results in a churn comparable
 to the threshold of 96 in the non-squared case) */
 #endif /* !RPL_MRHOF_SQUARED_ETX */
 
@@ -239,8 +239,8 @@ best_parent(rpl_parent_t *p1, rpl_parent_t *p2)
   }
 
   dag = p1->dag; /* Both parents are in the same DAG. */
-  p1_cost = parent_path_cost(p1);
-  p2_cost = parent_path_cost(p2);
+  p1_cost = parent_combined_cost(p1);
+  p2_cost = parent_combined_cost(p2);
 
   /* Maintain stability of the preferred parent in case of similar costs. */
   if(p1 == dag->preferred_parent || p2 == dag->preferred_parent) {

@@ -27,6 +27,7 @@
 
 
 /*------------------------ADDITION PART------------------*/
+#define CHURN_SLOT 3
 #define ETX_SLOT   4
 #define RANK_SLOT  5
 #define DROP_SLOT  6
@@ -99,6 +100,25 @@ get_rdc_permille(void)
 
   l_tx = tx; l_rx = rx; l_cpu = cpu; l_lpm = lpm;
   return rdc;
+}
+/*---------------------ADDITION PART------------------------------------------*/
+static uint16_t parent_change_count;
+static uint8_t last_parent_id;
+
+void
+my_parent_switch(rpl_parent_t *old, rpl_parent_t *new)
+{
+  uint8_t id;
+
+  if(new == NULL) {
+    return;
+  }
+  id = rpl_get_parent_ipaddr(new)->u8[15];
+  if(last_parent_id != 0 && id != last_parent_id) {
+    parent_change_count++;
+    printf("PCHG %u -> %u n=%u\n", last_parent_id, id, parent_change_count);
+  }
+  last_parent_id = id;
 }
 /*---------------------ADDITION PART------------------------------------------*/
 static uint16_t
@@ -216,7 +236,7 @@ collect_common_send(void)
 
   /* num_neighbors = collect_neighbor_list_num(&tc.neighbor_list); */
   collect_view_construct_message(&msg.msg, &parent,
-                                 etx, rtmetric,
+                                etx, rtmetric,
                                  num_neighbors, beacon_interval);
 
 /*---------------------ADDITION PART------------------------------------------*/
@@ -228,11 +248,12 @@ msg.msg.sensors[QLEN_SLOT] = csma_queue_length();
 msg.msg.sensors[FWD_SLOT]  = get_forwarded_count();
 msg.msg.sensors[ETX_SLOT]  = link_etx;
 msg.msg.sensors[RANK_SLOT] = rtmetric;
+msg.msg.sensors[CHURN_SLOT] = parent_change_count;
 
   printf("HIST %u %u %u %u %u %u %u\n", csma_hist[0], csma_hist[1],
          csma_hist[2], csma_hist[3], csma_hist[4], csma_hist[5], csma_hist[6]);
 /*---------------------------------------------------------------------------*/
-
+  printf("TX %u\n", msg.seqno);
   uip_udp_packet_sendto(client_conn, &msg, sizeof(msg),
                         &server_ipaddr, UIP_HTONS(UDP_SERVER_PORT));
 }

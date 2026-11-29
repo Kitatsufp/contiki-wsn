@@ -33,6 +33,7 @@
 /*---------------------ADDITION PART------------------------------------------*/
 /* Slots of msg.msg.sensors[]. Must be identical in sender.c */
 #define MAX_NODES  32
+#define CHURN_SLOT 3
 #define ETX_SLOT   4
 #define RANK_SLOT  5
 #define DROP_SLOT  6
@@ -48,7 +49,7 @@ struct node_stat {
   uint32_t rx, expected;
   uint32_t last_rx, last_expected;
   uint16_t rdc, qlen, fwd, drop;
-  uint16_t etx, rank;
+  uint16_t etx, rank, chg;
 };
 static struct node_stat nodes[MAX_NODES];
 static uint16_t rank_all_max;
@@ -58,6 +59,8 @@ static struct uip_udp_conn *server_conn;
 
 PROCESS(udp_server_process, "UDP server process");
 AUTOSTART_PROCESSES(&udp_server_process,&collect_common_process);
+/*---------------------ADDITION PART------------------------------------------*/
+void my_parent_switch(rpl_parent_t *old, rpl_parent_t *new) { }
 /*---------------------------------------------------------------------------*/
 void
 collect_common_set_sink(void)
@@ -236,10 +239,10 @@ sink_stats_print(void)
     }
     printf(" RDC %u/1000 QLEN %u DROP %u FWD %u",
            nodes[i].rdc, nodes[i].qlen, nodes[i].drop, nodes[i].fwd);
-    printf(" ETX %u.%02u RANK %u\n",
-           nodes[i].etx / 128,
-           (unsigned)(((nodes[i].etx % 128) * 100UL) / 128),
-           nodes[i].rank);
+    printf(" ETX %u.%02u RANK %u CHG %u\n",
+          nodes[i].etx / 128,
+          (unsigned)(((nodes[i].etx % 128) * 100UL) / 128),
+          nodes[i].rank, nodes[i].chg);
   }
   j = jain_permille();
   if(j > 0) {
@@ -318,7 +321,7 @@ PROCESS_THREAD(udp_server_process, ev, data)
          UIP_HTONS(server_conn->rport));
 
   /* 10 s while debugging. Use 60 s for the real measurements. */
-  etimer_set(&stat_timer, CLOCK_SECOND * 60);
+  etimer_set(&stat_timer, CLOCK_SECOND * 10);
   while(1) {
     PROCESS_YIELD();
     if(ev == tcpip_event) {

@@ -67,4 +67,7 @@
 #define CSMA_CONF_MAX_PACKET_PER_NEIGHBOR 6
 /*--------------------------------------------------*/
 
+#define RPL_CALLBACK_PARENT_SWITCH my_parent_switch
+
+
 #endif /* PROJECT_CONF_H_ */
