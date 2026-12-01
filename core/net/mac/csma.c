@@ -98,6 +98,12 @@ uint16_t csma_qlen_max = 0;
 uint16_t csma_drop_count = 0;
 uint16_t csma_hist[8];
 uint16_t csma_arrivals = 0;
+#ifndef CSMA_WARN_MARGIN
+#define CSMA_WARN_MARGIN 3   
+#endif
+#define CSMA_WARN_DEPTH (MAX_QUEUED_PACKETS - CSMA_WARN_MARGIN)
+static uint8_t last_arrival_w;
+uint32_t csma_score = 0;
 /*---------------------------------------------------------------------------*/
 
 /* Packet metadata */
@@ -380,12 +386,23 @@ send_packet(mac_callback_t sent, void *ptr)
 
 /*-------------------------------------------ADDITION------------------------*/
 {
-    uint16_t l = csma_queue_length();
+	uint16_t l = csma_queue_length();
+    uint8_t w;
     if(l > 7) {
       l = 7;
     }
     csma_hist[l]++;
     csma_arrivals++;
+    if(l < CSMA_WARN_DEPTH) {
+      w = 0;
+    } else if(l >= MAX_QUEUED_PACKETS) {
+      w = 255;
+    } else {
+      w = (uint8_t)(((uint32_t)(l - CSMA_WARN_DEPTH + 1) * 255UL) /
+                    (MAX_QUEUED_PACKETS - CSMA_WARN_DEPTH + 1));
+    }
+    last_arrival_w = w;
+    csma_score += w;
   }
 /*---------------------------------------------------------------------------*/
 
@@ -482,6 +499,7 @@ send_packet(mac_callback_t sent, void *ptr)
 
 /*---------------------ADDITION PART------------------------------------------*/
 csma_drop_count++;
+csma_score += (255 - last_arrival_w);
 /*---------------------------------------------------------------------------*/
 
   mac_call_sent_callback(sent, ptr, MAC_TX_ERR, 1);
@@ -559,19 +577,21 @@ csma_arrivals_total(void)
 uint8_t
 csma_loss_byte(void)
 {
-  static uint16_t last_arr, last_drop;
+  static uint16_t last_arr;
+  static uint32_t last_score;
   static uint8_t val;
   uint16_t arr = csma_arrivals;
   uint16_t da = arr - last_arr;
-  uint16_t dd = csma_drop_count - last_drop;
+  uint32_t ds = csma_score - last_score;
   uint32_t v;
-//  printf("LB da %u dd %u\n", da, dd);
+
+  printf("LB da %u sc %lu\n", da, (unsigned long)ds);
   if(da >= 8) {
-    v = ((uint32_t)dd * 255UL) / da;
+    v = ds / da;
     val = (v > 255) ? 255 : (uint8_t)v;
     last_arr = arr;
-    last_drop = csma_drop_count;
-  } else if (dd == 0) {
+    last_score = csma_score;
+  } else if(ds == 0) {
     val = val / 2;
   }
   return val;
