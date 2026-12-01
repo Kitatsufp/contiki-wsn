@@ -27,6 +27,7 @@
 
 
 /*------------------------ADDITION PART------------------*/
+#define EQ_SLOT 2
 #define CHURN_SLOT 3
 #define ETX_SLOT   4
 #define RANK_SLOT  5
@@ -249,7 +250,8 @@ msg.msg.sensors[FWD_SLOT]  = get_forwarded_count();
 msg.msg.sensors[ETX_SLOT]  = link_etx;
 msg.msg.sensors[RANK_SLOT] = rtmetric;
 msg.msg.sensors[CHURN_SLOT] = parent_change_count;
-
+msg.msg.sensors[EQ_SLOT] = (uint16_t)((csma_score * 10UL) / 255UL);
+	
   printf("HIST %u %u %u %u %u %u %u\n", csma_hist[0], csma_hist[1],
          csma_hist[2], csma_hist[3], csma_hist[4], csma_hist[5], csma_hist[6]);
 /*---------------------------------------------------------------------------*/
