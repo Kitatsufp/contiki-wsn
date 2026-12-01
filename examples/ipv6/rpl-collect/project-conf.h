@@ -65,6 +65,9 @@
 
 #undef CSMA_CONF_MAX_PACKET_PER_NEIGHBOR
 #define CSMA_CONF_MAX_PACKET_PER_NEIGHBOR 6
+
+#undef RPL_CONF_PROBING_INTERVAL
+#define RPL_CONF_PROBING_INTERVAL (5 * CLOCK_SECOND)
 /*--------------------------------------------------*/
 
 #define RPL_CALLBACK_PARENT_SWITCH my_parent_switch

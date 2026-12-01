@@ -65,13 +65,13 @@ to the threshold of 96 in the non-squared case) */
 #endif
 /* Weights in percent. They must add up to 100. */
 #ifndef W_ETX
-#define W_ETX    10
+#define W_ETX    100
 #endif
 #ifndef W_QUEUE
-#define W_QUEUE  50
+#define W_QUEUE  0
 #endif
 #ifndef W_RANK
-#define W_RANK   40
+#define W_RANK   100
 #endif
 /*---------------------------------------------------------------------------*/
 static void

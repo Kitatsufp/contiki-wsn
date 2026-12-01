@@ -222,7 +222,7 @@ sink_stats_print(void)
   int i;
   unsigned j;
   uint32_t d_rx, d_exp;
-
+  uint32_t d10, early10;
   for(i = 0; i < MAX_NODES; i++) {
     if(!nodes[i].used || nodes[i].expected == 0) {
       continue;
