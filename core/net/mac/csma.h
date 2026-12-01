@@ -59,5 +59,6 @@ extern uint16_t csma_qlen_max;
 extern uint16_t csma_drop_count;
 extern uint16_t csma_hist[8];
 extern uint16_t csma_arrivals;
+extern uint32_t csma_score;
 /*---------------------------------------------------------------------------*/
 #endif /* CSMA_H_ */
