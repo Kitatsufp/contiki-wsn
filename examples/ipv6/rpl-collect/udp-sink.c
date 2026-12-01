@@ -33,6 +33,7 @@
 /*---------------------ADDITION PART------------------------------------------*/
 /* Slots of msg.msg.sensors[]. Must be identical in sender.c */
 #define MAX_NODES  32
+#define EQ_SLOT 2
 #define CHURN_SLOT 3
 #define ETX_SLOT   4
 #define RANK_SLOT  5
@@ -49,7 +50,7 @@ struct node_stat {
   uint32_t rx, expected;
   uint32_t last_rx, last_expected;
   uint16_t rdc, qlen, fwd, drop;
-  uint16_t etx, rank, chg;
+  uint16_t etx, rank, chg, eq10;
 };
 static struct node_stat nodes[MAX_NODES];
 static uint16_t rank_all_max;
@@ -164,6 +165,7 @@ sink_stats_update(const linkaddr_t *s, uint8_t seqno,
   n->drop = m->sensors[DROP_SLOT];
   n->etx  = m->sensors[ETX_SLOT];
   n->rank = m->sensors[RANK_SLOT];
+  n->eq10 = m->sensors[EQ_SLOT];
     uint16_t r = m->sensors[RANK_SLOT];
     if(r != 0 && r != 0xffff && r > rank_all_max) {   /* 0 = not joined, 0xffff = infinite */
       rank_all_max = r;
@@ -237,8 +239,12 @@ sink_stats_print(void)
     } else {
       printf(" WPDR none");
     }
-    printf(" RDC %u/1000 QLEN %u DROP %u FWD %u",
-           nodes[i].rdc, nodes[i].qlen, nodes[i].drop, nodes[i].fwd);
+    d10 = (uint32_t)nodes[i].drop * 10UL;
+    early10 = (nodes[i].eq10 > d10) ? (nodes[i].eq10 - d10) : 0UL;
+    printf(" RDC %u/1000 QLEN %u DROP %u FWD %u EQ %u.%u EARLY %u.%u",
+           nodes[i].rdc, nodes[i].qlen, nodes[i].drop, nodes[i].fwd,
+           nodes[i].eq10 / 10, nodes[i].eq10 % 10,
+           (unsigned)(early10 / 10), (unsigned)(early10 % 10));
     printf(" ETX %u.%02u RANK %u CHG %u\n",
           nodes[i].etx / 128,
           (unsigned)(((nodes[i].etx % 128) * 100UL) / 128),
