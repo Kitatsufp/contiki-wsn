@@ -54,25 +54,29 @@ to the threshold of 96 in the non-squared case) */
 #define BIAS_ETX   0
 #endif
 
-#ifndef ETX_REF
-#define ETX_REF  MAX_LINK_METRIC   /* ETX 8 */
-#endif
-#ifndef RANK_REF
-#define RANK_REF 2048              /* about 16 hops of 128: set to your deepest rank */
-#endif
 #ifndef NORM_SWITCH
 #define NORM_SWITCH 20             /* hysteresis on the 0..1000 scale (5 points) */
 #endif
-/* Weights in percent. They must add up to 100. */
+
 #ifndef W_ETX
-#define W_ETX    100
+#define W_ETX    50
 #endif
 #ifndef W_QUEUE
 #define W_QUEUE  0
 #endif
 #ifndef W_RANK
-#define W_RANK   100
+#define W_RANK   50
 #endif
+
+#define ETX_MAX    1280    
+#define RANK_MAX   1792    
+#define LOSS_MAX   1 
+
+#define NORM_G     8960
+
+#define ETX_K      (NORM_G / ETX_MAX)   
+#define RANK_K     (NORM_G / RANK_MAX)  
+#define LOSS_K     (NORM_G / LOSS_MAX)
 /*---------------------------------------------------------------------------*/
 static void
 reset(rpl_dag_t *dag)
@@ -124,7 +128,10 @@ parent_link_metric(rpl_parent_t *p)
     if(ll != NULL && ll->u8[LINKADDR_SIZE - 1] == BIAS_NODE+2) {
       m += BIAS_ETX;
     }
-
+	ll = rpl_get_parent_lladdr(p);
+    if(ll != NULL && ll->u8[LINKADDR_SIZE - 1] == BIAS_NODE+3) {
+      m += BIAS_ETX;
+    }
 
     /*------------------------------------------------------------------------*/
     return (uint16_t)MIN(m, 0xffff);
@@ -162,27 +169,16 @@ parent_path_cost(rpl_parent_t *p)
   return MIN((uint32_t)base + parent_link_metric(p), 0xffff);
 }
 /*---------------------ADDITION PART------------------------------------------*/
-static uint32_t
-norm(uint32_t x, uint32_t ref)    /* result 0..1000, clipped */
-{
-  if(x >= ref) {
-    return 1000;
-  }
-  return (x * 1000UL) / ref;
-}
-
 static int32_t
 parent_combined_cost(rpl_parent_t *p)
 {
-  uint32_t etx_n  = norm(parent_link_metric(p), ETX_REF);   /* includes the bias */
-  uint32_t rank_n = norm(p->rank, RANK_REF);
-  uint32_t loss_n = 0;
-  loss_n = ((uint32_t)p->queue * 1000UL) / 4080;            /* p->queue = loss x 4080 */
-  if(loss_n > 1000) {
-    loss_n = 1000;
-  }
-  return (int32_t)(((uint32_t)W_ETX * etx_n + (uint32_t)W_QUEUE * loss_n*8
-                    + (uint32_t)W_RANK * rank_n) / 100);
+  uint32_t etx_n  = (parent_link_metric(p)*ETX_K)/100;
+  uint32_t rank_n = (p->rank*RANK_K)/100;
+  uint32_t loss_n = ((p->queue/4080)*LOSS_K)/100;
+
+  return (int32_t)((uint32_t)W_ETX   * etx_n
+                 + (uint32_t)W_QUEUE * loss_n
+                 + (uint32_t)W_RANK  * rank_n);
 }
 /*---------------------------------------------------------------------------*/
 static rpl_rank_t
