@@ -55,7 +55,7 @@ to the threshold of 96 in the non-squared case) */
 #endif
 
 #ifndef NORM_SWITCH
-#define NORM_SWITCH 20U             /* hysteresis on the 0..1000 scale (5 points) */
+#define NORM_SWITCH ((W_ETX * ETX_K * PARENT_SWITCH_THRESHOLD) / 100U)          
 #endif
 
 #ifndef W_ETX
