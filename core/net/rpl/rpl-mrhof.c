@@ -25,7 +25,7 @@
 #if !RPL_MRHOF_SQUARED_ETX
 /* Configuration parameters of RFC6719. Reject parents that have a higher
  * link metric than the following. The default value is 512 but we use 1024. */
-#define MAX_LINK_METRIC     1024 /* Eq ETX of 8 */
+#define MAX_LINK_METRIC     1024/* Eq ETX of 8 */
 /* Hysteresis of MRHOF: the rank must differ more than PARENT_SWITCH_THRESHOLD_DIV
  * in order to switch preferred parent. Default in RFC6719: 192, eq ETX of 1.5.
  * We use a more aggressive setting: 96, eq ETX of 0.75.
@@ -48,31 +48,31 @@ to the threshold of 96 in the non-squared case) */
  * BIAS_ETX must be larger than PARENT_SWITCH_THRESHOLD (96) to have an effect.
  * Set BIAS_NODE to 0 to switch the bias off (no node has id 0). */
 #ifndef BIAS_NODE
-#define BIAS_NODE  3
+#define BIAS_NODE  3U
 #endif
 #ifndef BIAS_ETX
-#define BIAS_ETX   0
+#define BIAS_ETX   0U
 #endif
 
 #ifndef NORM_SWITCH
-#define NORM_SWITCH 20             /* hysteresis on the 0..1000 scale (5 points) */
+#define NORM_SWITCH 20U             /* hysteresis on the 0..1000 scale (5 points) */
 #endif
 
 #ifndef W_ETX
-#define W_ETX    50
+#define W_ETX    50U
 #endif
 #ifndef W_QUEUE
-#define W_QUEUE  0
+#define W_QUEUE  0U
 #endif
 #ifndef W_RANK
-#define W_RANK   50
+#define W_RANK   50U
 #endif
 
-#define ETX_MAX    1280    
-#define RANK_MAX   1792    
-#define LOSS_MAX   1 
+#define ETX_MAX    1024U    
+#define RANK_MAX   31744U    
+#define LOSS_MAX   128U 
 
-#define NORM_G     8960
+#define NORM_G     31744U
 
 #define ETX_K      (NORM_G / ETX_MAX)   
 #define RANK_K     (NORM_G / RANK_MAX)  
@@ -172,13 +172,11 @@ parent_path_cost(rpl_parent_t *p)
 static int32_t
 parent_combined_cost(rpl_parent_t *p)
 {
-  uint32_t etx_n  = (parent_link_metric(p)*ETX_K)/100;
-  uint32_t rank_n = (p->rank*RANK_K)/100;
-  uint32_t loss_n = ((p->queue/4080)*LOSS_K)/100;
+  uint32_t etx_n  = (uint32_t)parent_link_metric(p) * ETX_K;
+  uint32_t rank_n = (uint32_t)p->rank * RANK_K;
+  uint32_t loss_n = ((uint32_t)p->queue * LOSS_K) / 255U * 128U;
 
-  return (int32_t)((uint32_t)W_ETX   * etx_n
-                 + (uint32_t)W_QUEUE * loss_n
-                 + (uint32_t)W_RANK  * rank_n);
+  return (int32_t)((W_ETX * etx_n + W_QUEUE * loss_n + W_RANK * rank_n) / 100U);
 }
 /*---------------------------------------------------------------------------*/
 static rpl_rank_t
