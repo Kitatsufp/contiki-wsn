@@ -51,8 +51,10 @@ struct node_stat {
   uint32_t last_rx, last_expected;
   uint16_t rdc, qlen, fwd, drop;
   uint16_t etx, rank, chg, eq10;
+  uint16_t wfull, wwin;
 };
 static struct node_stat nodes[MAX_NODES];
+static uint32_t wfull_total, wwin_total;
 static uint16_t rank_all_max;
 static uint8_t  rank_all_node;
 /*---------------------------------------------------------------------------*/
@@ -166,6 +168,7 @@ sink_stats_update(const linkaddr_t *s, uint8_t seqno,
   n->etx  = m->sensors[ETX_SLOT];
   n->rank = m->sensors[RANK_SLOT];
   n->eq10 = m->sensors[EQ_SLOT];
+  n->chg  = m->sensors[CHURN_SLOT];
     uint16_t r = m->sensors[RANK_SLOT];
     if(r != 0 && r != 0xffff && r > rank_all_max) {   /* 0 = not joined, 0xffff = infinite */
       rank_all_max = r;
@@ -234,8 +237,14 @@ sink_stats_print(void)
 
     printf("STAT node %u PDR %lu/1000", (nodes[i].id)/257,
            (nodes[i].rx * 1000UL) / nodes[i].expected);
+    nodes[i].wwin++;
+    wwin_total++;
     if(d_exp > 0) {
       printf(" WPDR %lu/1000", (d_rx * 1000UL) / d_exp);
+      if(d_rx >= d_exp) {            /* tương đương WPDR = 1000/1000 */
+        nodes[i].wfull++;
+        wfull_total++;
+      }
     } else {
       printf(" WPDR none");
     }
@@ -245,14 +254,19 @@ sink_stats_print(void)
            nodes[i].rdc, nodes[i].qlen, nodes[i].drop, nodes[i].fwd,
            nodes[i].eq10 / 10, nodes[i].eq10 % 10,
            (unsigned)(early10 / 10), (unsigned)(early10 % 10));
-    printf(" ETX %u.%02u RANK %u CHG %u\n",
+     printf(" ETX %u.%02u RANK %u CHG %u WFULL %u/%u\n",
           nodes[i].etx / 128,
           (unsigned)(((nodes[i].etx % 128) * 100UL) / 128),
-          nodes[i].rank, nodes[i].chg);
+          nodes[i].rank, nodes[i].chg,
+          nodes[i].wfull, nodes[i].wwin);
   }
   j = jain_permille();
   if(j > 0) {
     printf("LOAD jain %u/1000\n", j);
+  }
+   if(wwin_total > 0) {
+    printf("WFULL total %lu/%lu (%lu/1000)\n", wfull_total, wwin_total,
+           (wfull_total * 1000UL) / wwin_total);
   }
 }
 /*---------------------------------------------------------------------------*/
