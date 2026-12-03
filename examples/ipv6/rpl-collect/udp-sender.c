@@ -43,6 +43,7 @@
 static struct uip_udp_conn *client_conn;
 static uip_ipaddr_t server_ipaddr;
 extern int32_t rpl_combined_cost(rpl_parent_t *p);
+extern int16_t rpl_path_cost(rpl_parent_t *p);
 /*---------------------------------------------------------------------------*/
 PROCESS(udp_client_process, "UDP client process");
 AUTOSTART_PROCESSES(&udp_client_process, &collect_common_process);
@@ -195,7 +196,7 @@ collect_common_send(void)
        			e / 128, (unsigned)(((e % 128) * 100UL) / 128),
       			(unsigned)p->rank,
        			(unsigned)p->queue,
-       			(long)rpl_combined_cost(p),
+       			(long)rpl_path_cost(p),
        			rpl_parent_is_fresh(p),
        			(p == preferred_parent) ? " *" : "",
        			(p == best) ? " <best" : "");

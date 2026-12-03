@@ -423,6 +423,8 @@ Discarded input sections
  .text          0x00000000        0x0 contiki-sky.a(rpl-mrhof.o)
  .bss           0x00000000        0x0 contiki-sky.a(rpl-mrhof.o)
  .text.rpl_combined_cost
+                0x00000000       0x54 contiki-sky.a(rpl-mrhof.o)
+ .text.rpl_path_cost
                 0x00000000        0x6 contiki-sky.a(rpl-mrhof.o)
  .text          0x00000000        0x0 contiki-sky.a(rpl-timers.o)
  .data          0x00000000        0x0 contiki-sky.a(rpl-timers.o)
@@ -909,816 +911,814 @@ LOAD /usr/lib/gcc/msp430/4.6.3/mmpy-16/libcrt0.a
                 0x00004384                __isr_13
                 0x00004384                __isr_9
  .text.process_thread_udp_server_process
-                0x00004388      0x66a udp-sink.co
+                0x00004388      0x702 udp-sink.co
  .text.my_parent_switch
-                0x000049f2        0x2 udp-sink.co
-                0x000049f2                my_parent_switch
+                0x00004a8a        0x2 udp-sink.co
+                0x00004a8a                my_parent_switch
  .text.collect_common_set_sink
-                0x000049f4        0x2 udp-sink.co
-                0x000049f4                collect_common_set_sink
+                0x00004a8c        0x2 udp-sink.co
+                0x00004a8c                collect_common_set_sink
  .text.collect_common_net_print
-                0x000049f6        0xa udp-sink.co
-                0x000049f6                collect_common_net_print
+                0x00004a8e        0xa udp-sink.co
+                0x00004a8e                collect_common_net_print
  .text.collect_common_send
-                0x00004a00        0x2 udp-sink.co
-                0x00004a00                collect_common_send
+                0x00004a98        0x2 udp-sink.co
+                0x00004a98                collect_common_send
  .text.collect_common_net_init
-                0x00004a02        0xe udp-sink.co
-                0x00004a02                collect_common_net_init
+                0x00004a9a        0xe udp-sink.co
+                0x00004a9a                collect_common_net_init
  .text.process_thread_collect_common_process
-                0x00004a10      0x22e obj_sky/collect-common.o
+                0x00004aa8      0x22e obj_sky/collect-common.o
  .text.collect_common_recv
-                0x00004c3e       0xd0 obj_sky/collect-common.o
-                0x00004c3e                collect_common_recv
+                0x00004cd6       0xd0 obj_sky/collect-common.o
+                0x00004cd6                collect_common_recv
  .text.init_platform
-                0x00004d0e        0xc contiki-sky.a(contiki-sky-pla)
-                0x00004d0e                init_platform
- .text.status   0x00004d1a       0x16 contiki-sky.a(button-sensor.o)
+                0x00004da6        0xc contiki-sky.a(contiki-sky-pla)
+                0x00004da6                init_platform
+ .text.status   0x00004db2       0x16 contiki-sky.a(button-sensor.o)
  .text.configure
-                0x00004d30       0x52 contiki-sky.a(button-sensor.o)
- .text.value    0x00004d82       0x22 contiki-sky.a(button-sensor.o)
- .text.irq_p2   0x00004da4       0x8a contiki-sky.a(button-sensor.o)
-                0x00004da4                irq_p2
-                0x00004da4                __isr_1
- .text.owreadb  0x00004e2e       0x52 contiki-sky.a(ds2411.o)
+                0x00004dc8       0x52 contiki-sky.a(button-sensor.o)
+ .text.value    0x00004e1a       0x22 contiki-sky.a(button-sensor.o)
+ .text.irq_p2   0x00004e3c       0x8a contiki-sky.a(button-sensor.o)
+                0x00004e3c                irq_p2
+                0x00004e3c                __isr_1
+ .text.owreadb  0x00004ec6       0x52 contiki-sky.a(ds2411.o)
  .text.ds2411_init
-                0x00004e80      0x122 contiki-sky.a(ds2411.o)
-                0x00004e80                ds2411_init
+                0x00004f18      0x122 contiki-sky.a(ds2411.o)
+                0x00004f18                ds2411_init
  .text.wait_ready
-                0x00004fa2       0x50 contiki-sky.a(xmem.o)
+                0x0000503a       0x50 contiki-sky.a(xmem.o)
  .text.xmem_init
-                0x00004ff2       0x3e contiki-sky.a(xmem.o)
-                0x00004ff2                xmem_init
+                0x0000508a       0x3e contiki-sky.a(xmem.o)
+                0x0000508a                xmem_init
  .text.xmem_pread
-                0x00005030       0xea contiki-sky.a(xmem.o)
-                0x00005030                xmem_pread
+                0x000050c8       0xea contiki-sky.a(xmem.o)
+                0x000050c8                xmem_pread
  .text.node_id_restore
-                0x0000511a       0x38 contiki-sky.a(node-id.o)
-                0x0000511a                node_id_restore
+                0x000051b2       0x38 contiki-sky.a(node-id.o)
+                0x000051b2                node_id_restore
  .text.process_thread_sensors_process
-                0x00005152       0xbe contiki-sky.a(sensors.o)
+                0x000051ea       0xbe contiki-sky.a(sensors.o)
  .text.sensors_changed
-                0x00005210       0x2a contiki-sky.a(sensors.o)
-                0x00005210                sensors_changed
+                0x000052a8       0x2a contiki-sky.a(sensors.o)
+                0x000052a8                sensors_changed
  .text.get_object
-                0x0000523a        0x4 contiki-sky.a(cc2420.o)
+                0x000052d2        0x4 contiki-sky.a(cc2420.o)
  .text.set_object
-                0x0000523e        0x4 contiki-sky.a(cc2420.o)
- .text.strobe   0x00005242       0x20 contiki-sky.a(cc2420.o)
- .text.getreg   0x00005262       0x54 contiki-sky.a(cc2420.o)
- .text.setreg   0x000052b6       0x52 contiki-sky.a(cc2420.o)
+                0x000052d6        0x4 contiki-sky.a(cc2420.o)
+ .text.strobe   0x000052da       0x20 contiki-sky.a(cc2420.o)
+ .text.getreg   0x000052fa       0x54 contiki-sky.a(cc2420.o)
+ .text.setreg   0x0000534e       0x52 contiki-sky.a(cc2420.o)
  .text.write_ram
-                0x00005308       0x80 contiki-sky.a(cc2420.o)
+                0x000053a0       0x80 contiki-sky.a(cc2420.o)
  .text.write_fifo_buf
-                0x00005388       0x40 contiki-sky.a(cc2420.o)
+                0x00005420       0x40 contiki-sky.a(cc2420.o)
  .text.get_status
-                0x000053c8       0x24 contiki-sky.a(cc2420.o)
+                0x00005460       0x24 contiki-sky.a(cc2420.o)
  .text.set_txpower
-                0x000053ec       0x26 contiki-sky.a(cc2420.o)
+                0x00005484       0x26 contiki-sky.a(cc2420.o)
  .text.cc2420_receiving_packet
-                0x00005412        0xe contiki-sky.a(cc2420.o)
+                0x000054aa        0xe contiki-sky.a(cc2420.o)
  .text.pending_packet
-                0x00005420        0x8 contiki-sky.a(cc2420.o)
- .text.on       0x00005428       0x26 contiki-sky.a(cc2420.o)
+                0x000054b8        0x8 contiki-sky.a(cc2420.o)
+ .text.on       0x000054c0       0x26 contiki-sky.a(cc2420.o)
  .text.wait_for_transmission
-                0x0000544e       0x22 contiki-sky.a(cc2420.o)
+                0x000054e6       0x22 contiki-sky.a(cc2420.o)
  .text.wait_for_status
-                0x00005470       0x2a contiki-sky.a(cc2420.o)
+                0x00005508       0x2a contiki-sky.a(cc2420.o)
  .text.getrxdata
-                0x0000549a       0x56 contiki-sky.a(cc2420.o)
- .text.flushrx  0x000054f0       0x1a contiki-sky.a(cc2420.o)
- .text.off      0x0000550a       0x62 contiki-sky.a(cc2420.o)
+                0x00005532       0x56 contiki-sky.a(cc2420.o)
+ .text.flushrx  0x00005588       0x1a contiki-sky.a(cc2420.o)
+ .text.off      0x000055a2       0x62 contiki-sky.a(cc2420.o)
  .text.RELEASE_LOCK
-                0x0000556c       0x28 contiki-sky.a(cc2420.o)
- .text.set_key  0x00005594       0x18 contiki-sky.a(cc2420.o)
+                0x00005604       0x28 contiki-sky.a(cc2420.o)
+ .text.set_key  0x0000562c       0x18 contiki-sky.a(cc2420.o)
  .text.set_frame_filtering
-                0x000055ac       0x30 contiki-sky.a(cc2420.o)
+                0x00005644       0x30 contiki-sky.a(cc2420.o)
  .text.set_auto_ack
-                0x000055dc       0x30 contiki-sky.a(cc2420.o)
+                0x00005674       0x30 contiki-sky.a(cc2420.o)
  .text.set_poll_mode
-                0x0000560c       0x36 contiki-sky.a(cc2420.o)
+                0x000056a4       0x36 contiki-sky.a(cc2420.o)
  .text.cc2420_prepare
-                0x00005642       0x3c contiki-sky.a(cc2420.o)
+                0x000056da       0x3c contiki-sky.a(cc2420.o)
  .text.cc2420_on
-                0x0000567e       0x22 contiki-sky.a(cc2420.o)
-                0x0000567e                cc2420_on
+                0x00005716       0x22 contiki-sky.a(cc2420.o)
+                0x00005716                cc2420_on
  .text.cc2420_off
-                0x000056a0       0x30 contiki-sky.a(cc2420.o)
-                0x000056a0                cc2420_off
+                0x00005738       0x30 contiki-sky.a(cc2420.o)
+                0x00005738                cc2420_off
  .text.cc2420_cca
-                0x000056d0       0x5e contiki-sky.a(cc2420.o)
+                0x00005768       0x5e contiki-sky.a(cc2420.o)
  .text.cc2420_read
-                0x0000572e       0xc0 contiki-sky.a(cc2420.o)
+                0x000057c6       0xc0 contiki-sky.a(cc2420.o)
  .text.process_thread_cc2420_process
-                0x000057ee       0x58 contiki-sky.a(cc2420.o)
- .text.encrypt  0x00005846       0x8e contiki-sky.a(cc2420.o)
+                0x00005886       0x58 contiki-sky.a(cc2420.o)
+ .text.encrypt  0x000058de       0x8e contiki-sky.a(cc2420.o)
  .text.cc2420_set_channel
-                0x000058d4       0x3c contiki-sky.a(cc2420.o)
-                0x000058d4                cc2420_set_channel
+                0x0000596c       0x3c contiki-sky.a(cc2420.o)
+                0x0000596c                cc2420_set_channel
  .text.cc2420_set_pan_addr
-                0x00005910       0x4c contiki-sky.a(cc2420.o)
-                0x00005910                cc2420_set_pan_addr
+                0x000059a8       0x4c contiki-sky.a(cc2420.o)
+                0x000059a8                cc2420_set_pan_addr
  .text.cc2420_interrupt
-                0x0000595c       0x18 contiki-sky.a(cc2420.o)
-                0x0000595c                cc2420_interrupt
+                0x000059f4       0x18 contiki-sky.a(cc2420.o)
+                0x000059f4                cc2420_interrupt
  .text.cc2420_set_txpower
-                0x00005974        0xe contiki-sky.a(cc2420.o)
-                0x00005974                cc2420_set_txpower
+                0x00005a0c        0xe contiki-sky.a(cc2420.o)
+                0x00005a0c                cc2420_set_txpower
  .text.cc2420_get_txpower
-                0x00005982       0x1e contiki-sky.a(cc2420.o)
-                0x00005982                cc2420_get_txpower
+                0x00005a1a       0x1e contiki-sky.a(cc2420.o)
+                0x00005a1a                cc2420_get_txpower
  .text.cc2420_transmit
-                0x000059a0      0x114 contiki-sky.a(cc2420.o)
+                0x00005a38      0x114 contiki-sky.a(cc2420.o)
  .text.cc2420_send
-                0x00005ab4       0x12 contiki-sky.a(cc2420.o)
+                0x00005b4c       0x12 contiki-sky.a(cc2420.o)
  .text.cc2420_rssi
-                0x00005ac6       0x4c contiki-sky.a(cc2420.o)
-                0x00005ac6                cc2420_rssi
+                0x00005b5e       0x4c contiki-sky.a(cc2420.o)
+                0x00005b5e                cc2420_rssi
  .text.get_value
-                0x00005b12      0x108 contiki-sky.a(cc2420.o)
+                0x00005baa      0x108 contiki-sky.a(cc2420.o)
  .text.cc2420_set_cca_threshold
-                0x00005c1a       0x16 contiki-sky.a(cc2420.o)
-                0x00005c1a                cc2420_set_cca_threshold
+                0x00005cb2       0x16 contiki-sky.a(cc2420.o)
+                0x00005cb2                cc2420_set_cca_threshold
  .text.set_value
-                0x00005c30       0xba contiki-sky.a(cc2420.o)
+                0x00005cc8       0xba contiki-sky.a(cc2420.o)
  .text.cc2420_init
-                0x00005cea       0xf0 contiki-sky.a(cc2420.o)
-                0x00005cea                cc2420_init
+                0x00005d82       0xf0 contiki-sky.a(cc2420.o)
+                0x00005d82                cc2420_init
  .text.cc2420_port1_interrupt
-                0x00005dda       0x62 contiki-sky.a(cc2420-arch.o)
-                0x00005dda                __isr_4
-                0x00005dda                cc2420_port1_interrupt
+                0x00005e72       0x62 contiki-sky.a(cc2420-arch.o)
+                0x00005e72                __isr_4
+                0x00005e72                cc2420_port1_interrupt
  .text.cc2420_arch_init
-                0x00005e3c       0x1a contiki-sky.a(cc2420-arch.o)
-                0x00005e3c                cc2420_arch_init
+                0x00005ed4       0x1a contiki-sky.a(cc2420-arch.o)
+                0x00005ed4                cc2420_arch_init
  .text.handle_rxdma_timer
-                0x00005e56       0x3a contiki-sky.a(uart1.o)
+                0x00005eee       0x3a contiki-sky.a(uart1.o)
  .text.uart1_active
-                0x00005e90       0x1a contiki-sky.a(uart1.o)
-                0x00005e90                uart1_active
+                0x00005f28       0x1a contiki-sky.a(uart1.o)
+                0x00005f28                uart1_active
  .text.uart1_set_input
-                0x00005eaa       0x20 contiki-sky.a(uart1.o)
-                0x00005eaa                uart1_set_input
+                0x00005f42       0x20 contiki-sky.a(uart1.o)
+                0x00005f42                uart1_set_input
  .text.uart1_writeb
-                0x00005eca       0x1a contiki-sky.a(uart1.o)
-                0x00005eca                uart1_writeb
+                0x00005f62       0x1a contiki-sky.a(uart1.o)
+                0x00005f62                uart1_writeb
  .text.uart1_init
-                0x00005ee4       0xf6 contiki-sky.a(uart1.o)
-                0x00005ee4                uart1_init
- .text.putchar  0x00005fda       0x10 contiki-sky.a(uart1-putchar.o)
-                0x00005fda                putchar
+                0x00005f7c       0xf6 contiki-sky.a(uart1.o)
+                0x00005f7c                uart1_init
+ .text.putchar  0x00006072       0x10 contiki-sky.a(uart1-putchar.o)
+                0x00006072                putchar
  .text.msp430_init_dco
-                0x00005fea       0x84 contiki-sky.a(msp430.o)
-                0x00005fea                msp430_init_dco
+                0x00006082       0x84 contiki-sky.a(msp430.o)
+                0x00006082                msp430_init_dco
  .text.msp430_add_lpm_req
-                0x0000606e        0xc contiki-sky.a(msp430.o)
-                0x0000606e                msp430_add_lpm_req
+                0x00006106        0xc contiki-sky.a(msp430.o)
+                0x00006106                msp430_add_lpm_req
  .text.msp430_cpu_init
-                0x0000607a       0x2a contiki-sky.a(msp430.o)
-                0x0000607a                msp430_cpu_init
+                0x00006112       0x2a contiki-sky.a(msp430.o)
+                0x00006112                msp430_cpu_init
  .text.splhigh_
-                0x000060a4        0x8 contiki-sky.a(msp430.o)
-                0x000060a4                splhigh_
+                0x0000613c        0x8 contiki-sky.a(msp430.o)
+                0x0000613c                splhigh_
  .text.msp430_sync_dco
-                0x000060ac       0x68 contiki-sky.a(msp430.o)
-                0x000060ac                msp430_sync_dco
- .text.timera1  0x00006114      0x11e contiki-sky.a(clock.o)
-                0x00006114                __isr_5
-                0x00006114                timera1
+                0x00006144       0x68 contiki-sky.a(msp430.o)
+                0x00006144                msp430_sync_dco
+ .text.timera1  0x000061ac      0x11e contiki-sky.a(clock.o)
+                0x000061ac                __isr_5
+                0x000061ac                timera1
  .text.clock_time
-                0x00006232       0x1a contiki-sky.a(clock.o)
-                0x00006232                clock_time
+                0x000062ca       0x1a contiki-sky.a(clock.o)
+                0x000062ca                clock_time
  .text.clock_init
-                0x0000624c       0x28 contiki-sky.a(clock.o)
-                0x0000624c                clock_init
+                0x000062e4       0x28 contiki-sky.a(clock.o)
+                0x000062e4                clock_init
  .text.clock_delay
-                0x00006274        0xc contiki-sky.a(clock.o)
-                0x00006274                clock_delay
+                0x0000630c        0xc contiki-sky.a(clock.o)
+                0x0000630c                clock_delay
  .text.clock_seconds
-                0x00006280       0x1a contiki-sky.a(clock.o)
-                0x00006280                clock_seconds
+                0x00006318       0x1a contiki-sky.a(clock.o)
+                0x00006318                clock_seconds
  .text.show_leds
-                0x0000629a       0xf6 contiki-sky.a(leds.o)
+                0x00006332       0xf6 contiki-sky.a(leds.o)
  .text.leds_init
-                0x00006390        0xa contiki-sky.a(leds.o)
-                0x00006390                leds_init
- .text.leds_on  0x0000639a        0xa contiki-sky.a(leds.o)
-                0x0000639a                leds_on
+                0x00006428        0xa contiki-sky.a(leds.o)
+                0x00006428                leds_init
+ .text.leds_on  0x00006432        0xa contiki-sky.a(leds.o)
+                0x00006432                leds_on
  .text.leds_off
-                0x000063a4        0xe contiki-sky.a(leds.o)
-                0x000063a4                leds_off
+                0x0000643c        0xe contiki-sky.a(leds.o)
+                0x0000643c                leds_off
  .text.leds_toggle
-                0x000063b2        0xa contiki-sky.a(leds.o)
-                0x000063b2                leds_toggle
+                0x0000644a        0xa contiki-sky.a(leds.o)
+                0x0000644a                leds_toggle
  .text.leds_blink
-                0x000063bc       0x20 contiki-sky.a(leds.o)
-                0x000063bc                leds_blink
+                0x00006454       0x20 contiki-sky.a(leds.o)
+                0x00006454                leds_blink
  .text.leds_arch_init
-                0x000063dc        0xe contiki-sky.a(leds-arch.o)
-                0x000063dc                leds_arch_init
+                0x00006474        0xe contiki-sky.a(leds-arch.o)
+                0x00006474                leds_arch_init
  .text.leds_arch_set
-                0x000063ea       0x3a contiki-sky.a(leds-arch.o)
-                0x000063ea                leds_arch_set
+                0x00006482       0x3a contiki-sky.a(leds-arch.o)
+                0x00006482                leds_arch_set
  .text.watchdog_interrupt
-                0x00006424        0x6 contiki-sky.a(watchdog.o)
-                0x00006424                __isr_10
-                0x00006424                watchdog_interrupt
+                0x000064bc        0x6 contiki-sky.a(watchdog.o)
+                0x000064bc                __isr_10
+                0x000064bc                watchdog_interrupt
  .text.watchdog_start
-                0x0000642a       0x14 contiki-sky.a(watchdog.o)
-                0x0000642a                watchdog_start
+                0x000064c2       0x14 contiki-sky.a(watchdog.o)
+                0x000064c2                watchdog_start
  .text.watchdog_periodic
-                0x0000643e       0x12 contiki-sky.a(watchdog.o)
-                0x0000643e                watchdog_periodic
+                0x000064d6       0x12 contiki-sky.a(watchdog.o)
+                0x000064d6                watchdog_periodic
  .text.watchdog_stop
-                0x00006450       0x16 contiki-sky.a(watchdog.o)
-                0x00006450                watchdog_stop
+                0x000064e8       0x16 contiki-sky.a(watchdog.o)
+                0x000064e8                watchdog_stop
  .text.watchdog_init
-                0x00006466       0x14 contiki-sky.a(watchdog.o)
-                0x00006466                watchdog_init
+                0x000064fe       0x14 contiki-sky.a(watchdog.o)
+                0x000064fe                watchdog_init
  .text.rtimer_arch_init
-                0x0000647a        0xe contiki-sky.a(rtimer-arch.o)
-                0x0000647a                rtimer_arch_init
+                0x00006512        0xe contiki-sky.a(rtimer-arch.o)
+                0x00006512                rtimer_arch_init
  .text.rtimer_arch_now
-                0x00006488        0xe contiki-sky.a(rtimer-arch.o)
-                0x00006488                rtimer_arch_now
- .text.timera0  0x00006496       0x70 contiki-sky.a(rtimer-arch.o)
-                0x00006496                __isr_6
-                0x00006496                timera0
+                0x00006520        0xe contiki-sky.a(rtimer-arch.o)
+                0x00006520                rtimer_arch_now
+ .text.timera0  0x0000652e       0x70 contiki-sky.a(rtimer-arch.o)
+                0x0000652e                __isr_6
+                0x0000652e                timera0
  .text.rtimer_arch_schedule
-                0x00006506        0x6 contiki-sky.a(rtimer-arch.o)
-                0x00006506                rtimer_arch_schedule
+                0x0000659e        0x6 contiki-sky.a(rtimer-arch.o)
+                0x0000659e                rtimer_arch_schedule
  .text.autostart_start
-                0x0000650c       0x16 contiki-sky.a(autostart.o)
-                0x0000650c                autostart_start
+                0x000065a4       0x16 contiki-sky.a(autostart.o)
+                0x000065a4                autostart_start
  .text.process_thread_ctimer_process
-                0x00006522       0xa4 contiki-sky.a(ctimer.o)
+                0x000065ba       0xa4 contiki-sky.a(ctimer.o)
  .text.ctimer_init
-                0x000065c6       0x18 contiki-sky.a(ctimer.o)
-                0x000065c6                ctimer_init
+                0x0000665e       0x18 contiki-sky.a(ctimer.o)
+                0x0000665e                ctimer_init
  .text.ctimer_set_with_process
-                0x000065de       0x4e contiki-sky.a(ctimer.o)
-                0x000065de                ctimer_set_with_process
+                0x00006676       0x4e contiki-sky.a(ctimer.o)
+                0x00006676                ctimer_set_with_process
  .text.ctimer_set
-                0x0000662c       0x10 contiki-sky.a(ctimer.o)
-                0x0000662c                ctimer_set
+                0x000066c4       0x10 contiki-sky.a(ctimer.o)
+                0x000066c4                ctimer_set
  .text.ctimer_reset
-                0x0000663c       0x30 contiki-sky.a(ctimer.o)
-                0x0000663c                ctimer_reset
+                0x000066d4       0x30 contiki-sky.a(ctimer.o)
+                0x000066d4                ctimer_reset
  .text.ctimer_restart
-                0x0000666c       0x30 contiki-sky.a(ctimer.o)
-                0x0000666c                ctimer_restart
+                0x00006704       0x30 contiki-sky.a(ctimer.o)
+                0x00006704                ctimer_restart
  .text.ctimer_stop
-                0x0000669c       0x28 contiki-sky.a(ctimer.o)
-                0x0000669c                ctimer_stop
+                0x00006734       0x28 contiki-sky.a(ctimer.o)
+                0x00006734                ctimer_stop
  .text.energest_init
-                0x000066c4       0x28 contiki-sky.a(energest.o)
-                0x000066c4                energest_init
+                0x0000675c       0x28 contiki-sky.a(energest.o)
+                0x0000675c                energest_init
  .text.energest_type_time
-                0x000066ec       0x46 contiki-sky.a(energest.o)
-                0x000066ec                energest_type_time
+                0x00006784       0x46 contiki-sky.a(energest.o)
+                0x00006784                energest_type_time
  .text.energest_type_set
-                0x00006732        0xe contiki-sky.a(energest.o)
-                0x00006732                energest_type_set
+                0x000067ca        0xe contiki-sky.a(energest.o)
+                0x000067ca                energest_type_set
  .text.energest_flush
-                0x00006740       0x48 contiki-sky.a(energest.o)
-                0x00006740                energest_flush
+                0x000067d8       0x48 contiki-sky.a(energest.o)
+                0x000067d8                energest_flush
  .text.update_time
-                0x00006788       0x78 contiki-sky.a(etimer.o)
+                0x00006820       0x78 contiki-sky.a(etimer.o)
  .text.etimer_request_poll
-                0x00006800        0xa contiki-sky.a(etimer.o)
-                0x00006800                etimer_request_poll
+                0x00006898        0xa contiki-sky.a(etimer.o)
+                0x00006898                etimer_request_poll
  .text.process_thread_etimer_process
-                0x0000680a       0xc8 contiki-sky.a(etimer.o)
+                0x000068a2       0xc8 contiki-sky.a(etimer.o)
  .text.add_timer
-                0x000068d2       0x40 contiki-sky.a(etimer.o)
+                0x0000696a       0x40 contiki-sky.a(etimer.o)
  .text.etimer_set
-                0x00006912       0x12 contiki-sky.a(etimer.o)
-                0x00006912                etimer_set
+                0x000069aa       0x12 contiki-sky.a(etimer.o)
+                0x000069aa                etimer_set
  .text.etimer_reset
-                0x00006924       0x12 contiki-sky.a(etimer.o)
-                0x00006924                etimer_reset
+                0x000069bc       0x12 contiki-sky.a(etimer.o)
+                0x000069bc                etimer_reset
  .text.etimer_restart
-                0x00006936       0x12 contiki-sky.a(etimer.o)
-                0x00006936                etimer_restart
+                0x000069ce       0x12 contiki-sky.a(etimer.o)
+                0x000069ce                etimer_restart
  .text.etimer_expired
-                0x00006948        0xe contiki-sky.a(etimer.o)
-                0x00006948                etimer_expired
+                0x000069e0        0xe contiki-sky.a(etimer.o)
+                0x000069e0                etimer_expired
  .text.etimer_expiration_time
-                0x00006956       0x14 contiki-sky.a(etimer.o)
-                0x00006956                etimer_expiration_time
+                0x000069ee       0x14 contiki-sky.a(etimer.o)
+                0x000069ee                etimer_expiration_time
  .text.etimer_pending
-                0x0000696a        0xc contiki-sky.a(etimer.o)
-                0x0000696a                etimer_pending
+                0x00006a02        0xc contiki-sky.a(etimer.o)
+                0x00006a02                etimer_pending
  .text.etimer_next_expiration_time
-                0x00006976       0x16 contiki-sky.a(etimer.o)
-                0x00006976                etimer_next_expiration_time
+                0x00006a0e       0x16 contiki-sky.a(etimer.o)
+                0x00006a0e                etimer_next_expiration_time
  .text.etimer_stop
-                0x0000698c       0x3c contiki-sky.a(etimer.o)
-                0x0000698c                etimer_stop
+                0x00006a24       0x3c contiki-sky.a(etimer.o)
+                0x00006a24                etimer_stop
  .text.call_process
-                0x000069c8       0x4a contiki-sky.a(process.o)
+                0x00006a60       0x4a contiki-sky.a(process.o)
  .text.exit_process
-                0x00006a12       0x96 contiki-sky.a(process.o)
- .text.do_poll  0x00006aa8       0x30 contiki-sky.a(process.o)
+                0x00006aaa       0x96 contiki-sky.a(process.o)
+ .text.do_poll  0x00006b40       0x30 contiki-sky.a(process.o)
  .text.process_alloc_event
-                0x00006ad8        0xe contiki-sky.a(process.o)
-                0x00006ad8                process_alloc_event
+                0x00006b70        0xe contiki-sky.a(process.o)
+                0x00006b70                process_alloc_event
  .text.process_init
-                0x00006ae6       0x1c contiki-sky.a(process.o)
-                0x00006ae6                process_init
+                0x00006b7e       0x1c contiki-sky.a(process.o)
+                0x00006b7e                process_init
  .text.process_run
-                0x00006b02       0x92 contiki-sky.a(process.o)
-                0x00006b02                process_run
+                0x00006b9a       0x92 contiki-sky.a(process.o)
+                0x00006b9a                process_run
  .text.process_nevents
-                0x00006b94        0xe contiki-sky.a(process.o)
-                0x00006b94                process_nevents
+                0x00006c2c        0xe contiki-sky.a(process.o)
+                0x00006c2c                process_nevents
  .text.process_post
-                0x00006ba2       0x4e contiki-sky.a(process.o)
-                0x00006ba2                process_post
+                0x00006c3a       0x4e contiki-sky.a(process.o)
+                0x00006c3a                process_post
  .text.process_post_synch
-                0x00006bf0       0x12 contiki-sky.a(process.o)
-                0x00006bf0                process_post_synch
+                0x00006c88       0x12 contiki-sky.a(process.o)
+                0x00006c88                process_post_synch
  .text.process_start
-                0x00006c02       0x32 contiki-sky.a(process.o)
-                0x00006c02                process_start
+                0x00006c9a       0x32 contiki-sky.a(process.o)
+                0x00006c9a                process_start
  .text.process_poll
-                0x00006c34       0x18 contiki-sky.a(process.o)
-                0x00006c34                process_poll
+                0x00006ccc       0x18 contiki-sky.a(process.o)
+                0x00006ccc                process_poll
  .text.rtimer_init
-                0x00006c4c        0x6 contiki-sky.a(rtimer.o)
-                0x00006c4c                rtimer_init
+                0x00006ce4        0x6 contiki-sky.a(rtimer.o)
+                0x00006ce4                rtimer_init
  .text.rtimer_set
-                0x00006c52       0x24 contiki-sky.a(rtimer.o)
-                0x00006c52                rtimer_set
+                0x00006cea       0x24 contiki-sky.a(rtimer.o)
+                0x00006cea                rtimer_set
  .text.rtimer_run_next
-                0x00006c76       0x26 contiki-sky.a(rtimer.o)
-                0x00006c76                rtimer_run_next
+                0x00006d0e       0x26 contiki-sky.a(rtimer.o)
+                0x00006d0e                rtimer_run_next
  .text.timer_set
-                0x00006c9c       0x1c contiki-sky.a(timer.o)
-                0x00006c9c                timer_set
+                0x00006d34       0x1c contiki-sky.a(timer.o)
+                0x00006d34                timer_set
  .text.timer_reset
-                0x00006cb8        0xe contiki-sky.a(timer.o)
-                0x00006cb8                timer_reset
+                0x00006d50        0xe contiki-sky.a(timer.o)
+                0x00006d50                timer_reset
  .text.timer_restart
-                0x00006cc6       0x14 contiki-sky.a(timer.o)
-                0x00006cc6                timer_restart
+                0x00006d5e       0x14 contiki-sky.a(timer.o)
+                0x00006d5e                timer_restart
  .text.timer_expired
-                0x00006cda       0x2a contiki-sky.a(timer.o)
-                0x00006cda                timer_expired
+                0x00006d72       0x2a contiki-sky.a(timer.o)
+                0x00006d72                timer_expired
  .text.process_thread_serial_line_process
-                0x00006d04       0x9c contiki-sky.a(serial-line.o)
+                0x00006d9c       0x9c contiki-sky.a(serial-line.o)
  .text.serial_line_input_byte
-                0x00006da0       0x4a contiki-sky.a(serial-line.o)
-                0x00006da0                serial_line_input_byte
+                0x00006e38       0x4a contiki-sky.a(serial-line.o)
+                0x00006e38                serial_line_input_byte
  .text.serial_line_init
-                0x00006dea       0x1c contiki-sky.a(serial-line.o)
-                0x00006dea                serial_line_init
+                0x00006e82       0x1c contiki-sky.a(serial-line.o)
+                0x00006e82                serial_line_init
  .text.list_init
-                0x00006e06        0x6 contiki-sky.a(list.o)
-                0x00006e06                list_init
+                0x00006e9e        0x6 contiki-sky.a(list.o)
+                0x00006e9e                list_init
  .text.list_head
-                0x00006e0c        0x4 contiki-sky.a(list.o)
-                0x00006e0c                list_head
+                0x00006ea4        0x4 contiki-sky.a(list.o)
+                0x00006ea4                list_head
  .text.list_tail
-                0x00006e10       0x12 contiki-sky.a(list.o)
-                0x00006e10                list_tail
+                0x00006ea8       0x12 contiki-sky.a(list.o)
+                0x00006ea8                list_tail
  .text.list_remove
-                0x00006e22       0x34 contiki-sky.a(list.o)
-                0x00006e22                list_remove
+                0x00006eba       0x34 contiki-sky.a(list.o)
+                0x00006eba                list_remove
  .text.list_push
-                0x00006e56       0x1a contiki-sky.a(list.o)
-                0x00006e56                list_push
+                0x00006eee       0x1a contiki-sky.a(list.o)
+                0x00006eee                list_push
  .text.list_add
-                0x00006e70       0x2a contiki-sky.a(list.o)
-                0x00006e70                list_add
+                0x00006f08       0x2a contiki-sky.a(list.o)
+                0x00006f08                list_add
  .text.list_length
-                0x00006e9a       0x10 contiki-sky.a(list.o)
-                0x00006e9a                list_length
+                0x00006f32       0x10 contiki-sky.a(list.o)
+                0x00006f32                list_length
  .text.list_item_next
-                0x00006eaa        0xc contiki-sky.a(list.o)
-                0x00006eaa                list_item_next
+                0x00006f42        0xc contiki-sky.a(list.o)
+                0x00006f42                list_item_next
  .text.random_init
-                0x00006eb6        0x6 contiki-sky.a(random.o)
-                0x00006eb6                random_init
+                0x00006f4e        0x6 contiki-sky.a(random.o)
+                0x00006f4e                random_init
  .text.random_rand
-                0x00006ebc        0x6 contiki-sky.a(random.o)
-                0x00006ebc                random_rand
+                0x00006f54        0x6 contiki-sky.a(random.o)
+                0x00006f54                random_rand
  .text.ringbuf_init
-                0x00006ec2       0x14 contiki-sky.a(ringbuf.o)
-                0x00006ec2                ringbuf_init
+                0x00006f5a       0x14 contiki-sky.a(ringbuf.o)
+                0x00006f5a                ringbuf_init
  .text.ringbuf_put
-                0x00006ed6       0x38 contiki-sky.a(ringbuf.o)
-                0x00006ed6                ringbuf_put
+                0x00006f6e       0x38 contiki-sky.a(ringbuf.o)
+                0x00006f6e                ringbuf_put
  .text.ringbuf_get
-                0x00006f0e       0x34 contiki-sky.a(ringbuf.o)
-                0x00006f0e                ringbuf_get
+                0x00006fa6       0x34 contiki-sky.a(ringbuf.o)
+                0x00006fa6                ringbuf_get
  .text.set_packet_attrs
-                0x00006f42       0x44 contiki-sky.a(sicslowpan.o)
+                0x00006fda       0x44 contiki-sky.a(sicslowpan.o)
  .text.addr_context_lookup_by_number
-                0x00006f86       0x36 contiki-sky.a(sicslowpan.o)
+                0x0000701e       0x36 contiki-sky.a(sicslowpan.o)
  .text.compress_addr_64
-                0x00006fbc       0xae contiki-sky.a(sicslowpan.o)
+                0x00007054       0xae contiki-sky.a(sicslowpan.o)
  .text.uncompress_addr
-                0x0000706a       0xb4 contiki-sky.a(sicslowpan.o)
+                0x00007102       0xb4 contiki-sky.a(sicslowpan.o)
  .text.sicslowpan_init
-                0x0000711e       0x24 contiki-sky.a(sicslowpan.o)
-                0x0000711e                sicslowpan_init
+                0x000071b6       0x24 contiki-sky.a(sicslowpan.o)
+                0x000071b6                sicslowpan_init
  .text.addr_context_lookup_by_prefix
-                0x00007142       0x4c contiki-sky.a(sicslowpan.o)
- .text.output   0x0000718e      0x572 contiki-sky.a(sicslowpan.o)
+                0x000071da       0x4c contiki-sky.a(sicslowpan.o)
+ .text.output   0x00007226      0x572 contiki-sky.a(sicslowpan.o)
  .text.packet_sent
-                0x00007700       0x22 contiki-sky.a(sicslowpan.o)
- .text.input    0x00007722      0x492 contiki-sky.a(sicslowpan.o)
- .text.chksum   0x00007bb4       0x32 contiki-sky.a(uip6.o)
+                0x00007798       0x22 contiki-sky.a(sicslowpan.o)
+ .text.input    0x000077ba      0x492 contiki-sky.a(sicslowpan.o)
+ .text.chksum   0x00007c4c       0x32 contiki-sky.a(uip6.o)
  .text.upper_layer_chksum
-                0x00007be6       0x56 contiki-sky.a(uip6.o)
+                0x00007c7e       0x56 contiki-sky.a(uip6.o)
  .text.ext_hdr_options_process
-                0x00007c3c       0xda contiki-sky.a(uip6.o)
+                0x00007cd4       0xda contiki-sky.a(uip6.o)
  .text.uip_icmp6chksum
-                0x00007d16        0xa contiki-sky.a(uip6.o)
-                0x00007d16                uip_icmp6chksum
+                0x00007dae        0xa contiki-sky.a(uip6.o)
+                0x00007dae                uip_icmp6chksum
  .text.uip_udpchksum
-                0x00007d20        0xa contiki-sky.a(uip6.o)
-                0x00007d20                uip_udpchksum
+                0x00007db8        0xa contiki-sky.a(uip6.o)
+                0x00007db8                uip_udpchksum
  .text.uip_init
-                0x00007d2a       0x26 contiki-sky.a(uip6.o)
-                0x00007d2a                uip_init
+                0x00007dc2       0x26 contiki-sky.a(uip6.o)
+                0x00007dc2                uip_init
  .text.remove_ext_hdr
-                0x00007d50       0x56 contiki-sky.a(uip6.o)
-                0x00007d50                remove_ext_hdr
+                0x00007de8       0x56 contiki-sky.a(uip6.o)
+                0x00007de8                remove_ext_hdr
  .text.uip_udp_new
-                0x00007da6       0xac contiki-sky.a(uip6.o)
-                0x00007da6                uip_udp_new
+                0x00007e3e       0xac contiki-sky.a(uip6.o)
+                0x00007e3e                uip_udp_new
  .text.uip_process
-                0x00007e52      0x4f8 contiki-sky.a(uip6.o)
-                0x00007e52                uip_process
+                0x00007eea      0x4f8 contiki-sky.a(uip6.o)
+                0x00007eea                uip_process
  .text.uip_htonl
-                0x0000834a       0x2e contiki-sky.a(uip6.o)
-                0x0000834a                uip_htonl
+                0x000083e2       0x2e contiki-sky.a(uip6.o)
+                0x000083e2                uip_htonl
  .text.uip_ds6_list_loop
-                0x00008378       0x86 contiki-sky.a(uip-ds6.o)
-                0x00008378                uip_ds6_list_loop
+                0x00008410       0x86 contiki-sky.a(uip-ds6.o)
+                0x00008410                uip_ds6_list_loop
  .text.uip_ds6_prefix_add
-                0x000083fe       0x80 contiki-sky.a(uip-ds6.o)
-                0x000083fe                uip_ds6_prefix_add
+                0x00008496       0x80 contiki-sky.a(uip-ds6.o)
+                0x00008496                uip_ds6_prefix_add
  .text.uip_ds6_is_addr_onlink
-                0x0000847e       0x54 contiki-sky.a(uip-ds6.o)
-                0x0000847e                uip_ds6_is_addr_onlink
+                0x00008516       0x54 contiki-sky.a(uip-ds6.o)
+                0x00008516                uip_ds6_is_addr_onlink
  .text.uip_ds6_addr_lookup
-                0x000084d2       0x2a contiki-sky.a(uip-ds6.o)
-                0x000084d2                uip_ds6_addr_lookup
+                0x0000856a       0x2a contiki-sky.a(uip-ds6.o)
+                0x0000856a                uip_ds6_addr_lookup
  .text.uip_ds6_get_link_local
-                0x000084fc       0x3e contiki-sky.a(uip-ds6.o)
-                0x000084fc                uip_ds6_get_link_local
+                0x00008594       0x3e contiki-sky.a(uip-ds6.o)
+                0x00008594                uip_ds6_get_link_local
  .text.uip_ds6_maddr_add
-                0x0000853a       0x4c contiki-sky.a(uip-ds6.o)
-                0x0000853a                uip_ds6_maddr_add
+                0x000085d2       0x4c contiki-sky.a(uip-ds6.o)
+                0x000085d2                uip_ds6_maddr_add
  .text.uip_ds6_addr_add
-                0x00008586       0xc4 contiki-sky.a(uip-ds6.o)
-                0x00008586                uip_ds6_addr_add
+                0x0000861e       0xc4 contiki-sky.a(uip-ds6.o)
+                0x0000861e                uip_ds6_addr_add
  .text.uip_ds6_maddr_lookup
-                0x0000864a       0x2a contiki-sky.a(uip-ds6.o)
-                0x0000864a                uip_ds6_maddr_lookup
+                0x000086e2       0x2a contiki-sky.a(uip-ds6.o)
+                0x000086e2                uip_ds6_maddr_lookup
  .text.uip_ds6_addr_rm
-                0x00008674       0x54 contiki-sky.a(uip-ds6.o)
-                0x00008674                uip_ds6_addr_rm
+                0x0000870c       0x54 contiki-sky.a(uip-ds6.o)
+                0x0000870c                uip_ds6_addr_rm
  .text.uip_ds6_periodic
-                0x000086c8       0x46 contiki-sky.a(uip-ds6.o)
-                0x000086c8                uip_ds6_periodic
+                0x00008760       0x46 contiki-sky.a(uip-ds6.o)
+                0x00008760                uip_ds6_periodic
  .text.uip_ds6_set_addr_iid
-                0x0000870e       0x14 contiki-sky.a(uip-ds6.o)
-                0x0000870e                uip_ds6_set_addr_iid
+                0x000087a6       0x14 contiki-sky.a(uip-ds6.o)
+                0x000087a6                uip_ds6_set_addr_iid
  .text.get_match_length
-                0x00008722       0x3e contiki-sky.a(uip-ds6.o)
-                0x00008722                get_match_length
+                0x000087ba       0x3e contiki-sky.a(uip-ds6.o)
+                0x000087ba                get_match_length
  .text.uip_ds6_select_src
-                0x00008760       0xaa contiki-sky.a(uip-ds6.o)
-                0x00008760                uip_ds6_select_src
+                0x000087f8       0xaa contiki-sky.a(uip-ds6.o)
+                0x000087f8                uip_ds6_select_src
  .text.uip_ds6_compute_reachable_time
-                0x0000880a       0x3e contiki-sky.a(uip-ds6.o)
-                0x0000880a                uip_ds6_compute_reachable_time
+                0x000088a2       0x3e contiki-sky.a(uip-ds6.o)
+                0x000088a2                uip_ds6_compute_reachable_time
  .text.uip_ds6_init
-                0x00008848      0x154 contiki-sky.a(uip-ds6.o)
-                0x00008848                uip_ds6_init
+                0x000088e0      0x154 contiki-sky.a(uip-ds6.o)
+                0x000088e0                uip_ds6_init
  .text.uip_ds6_nbr_rm
-                0x0000899c       0x1e contiki-sky.a(uip-ds6-nbr.o)
-                0x0000899c                uip_ds6_nbr_rm
+                0x00008a34       0x1e contiki-sky.a(uip-ds6-nbr.o)
+                0x00008a34                uip_ds6_nbr_rm
  .text.uip_ds6_neighbors_init
-                0x000089ba       0x12 contiki-sky.a(uip-ds6-nbr.o)
-                0x000089ba                uip_ds6_neighbors_init
+                0x00008a52       0x12 contiki-sky.a(uip-ds6-nbr.o)
+                0x00008a52                uip_ds6_neighbors_init
  .text.uip_ds6_nbr_add
-                0x000089cc       0x3e contiki-sky.a(uip-ds6-nbr.o)
-                0x000089cc                uip_ds6_nbr_add
+                0x00008a64       0x3e contiki-sky.a(uip-ds6-nbr.o)
+                0x00008a64                uip_ds6_nbr_add
  .text.uip_ds6_nbr_get_ll
-                0x00008a0a        0xc contiki-sky.a(uip-ds6-nbr.o)
-                0x00008a0a                uip_ds6_nbr_get_ll
+                0x00008aa2        0xc contiki-sky.a(uip-ds6-nbr.o)
+                0x00008aa2                uip_ds6_nbr_get_ll
  .text.uip_ds6_nbr_lookup
-                0x00008a16       0x42 contiki-sky.a(uip-ds6-nbr.o)
-                0x00008a16                uip_ds6_nbr_lookup
+                0x00008aae       0x42 contiki-sky.a(uip-ds6-nbr.o)
+                0x00008aae                uip_ds6_nbr_lookup
  .text.uip_ds6_nbr_ll_lookup
-                0x00008a58        0xc contiki-sky.a(uip-ds6-nbr.o)
-                0x00008a58                uip_ds6_nbr_ll_lookup
+                0x00008af0        0xc contiki-sky.a(uip-ds6-nbr.o)
+                0x00008af0                uip_ds6_nbr_ll_lookup
  .text.uip_ds6_nbr_ipaddr_from_lladdr
-                0x00008a64        0x6 contiki-sky.a(uip-ds6-nbr.o)
-                0x00008a64                uip_ds6_nbr_ipaddr_from_lladdr
+                0x00008afc        0x6 contiki-sky.a(uip-ds6-nbr.o)
+                0x00008afc                uip_ds6_nbr_ipaddr_from_lladdr
  .text.uip_ds6_nbr_lladdr_from_ipaddr
-                0x00008a6a       0x12 contiki-sky.a(uip-ds6-nbr.o)
-                0x00008a6a                uip_ds6_nbr_lladdr_from_ipaddr
+                0x00008b02       0x12 contiki-sky.a(uip-ds6-nbr.o)
+                0x00008b02                uip_ds6_nbr_lladdr_from_ipaddr
  .text.uip_ds6_link_neighbor_callback
-                0x00008a7c       0x36 contiki-sky.a(uip-ds6-nbr.o)
-                0x00008a7c                uip_ds6_link_neighbor_callback
+                0x00008b14       0x36 contiki-sky.a(uip-ds6-nbr.o)
+                0x00008b14                uip_ds6_link_neighbor_callback
  .text.call_route_callback
-                0x00008ab2       0x4c contiki-sky.a(uip-ds6-route.o)
+                0x00008b4a       0x4c contiki-sky.a(uip-ds6-route.o)
  .text.uip_ds6_route_init
-                0x00008afe       0x36 contiki-sky.a(uip-ds6-route.o)
-                0x00008afe                uip_ds6_route_init
+                0x00008b96       0x36 contiki-sky.a(uip-ds6-route.o)
+                0x00008b96                uip_ds6_route_init
  .text.uip_ds6_route_nexthop
-                0x00008b34       0x1a contiki-sky.a(uip-ds6-route.o)
-                0x00008b34                uip_ds6_route_nexthop
+                0x00008bcc       0x1a contiki-sky.a(uip-ds6-route.o)
+                0x00008bcc                uip_ds6_route_nexthop
  .text.uip_ds6_route_head
-                0x00008b4e        0xa contiki-sky.a(uip-ds6-route.o)
-                0x00008b4e                uip_ds6_route_head
+                0x00008be6        0xa contiki-sky.a(uip-ds6-route.o)
+                0x00008be6                uip_ds6_route_head
  .text.uip_ds6_route_next
-                0x00008b58        0xe contiki-sky.a(uip-ds6-route.o)
-                0x00008b58                uip_ds6_route_next
+                0x00008bf0        0xe contiki-sky.a(uip-ds6-route.o)
+                0x00008bf0                uip_ds6_route_next
  .text.uip_ds6_route_is_nexthop
-                0x00008b66       0x1e contiki-sky.a(uip-ds6-route.o)
-                0x00008b66                uip_ds6_route_is_nexthop
+                0x00008bfe       0x1e contiki-sky.a(uip-ds6-route.o)
+                0x00008bfe                uip_ds6_route_is_nexthop
  .text.uip_ds6_route_lookup
-                0x00008b84       0x8c contiki-sky.a(uip-ds6-route.o)
-                0x00008b84                uip_ds6_route_lookup
+                0x00008c1c       0x8c contiki-sky.a(uip-ds6-route.o)
+                0x00008c1c                uip_ds6_route_lookup
  .text.uip_ds6_route_rm
-                0x00008c10       0xa4 contiki-sky.a(uip-ds6-route.o)
-                0x00008c10                uip_ds6_route_rm
+                0x00008ca8       0xa4 contiki-sky.a(uip-ds6-route.o)
+                0x00008ca8                uip_ds6_route_rm
  .text.rm_routelist
-                0x00008cb4       0x34 contiki-sky.a(uip-ds6-route.o)
+                0x00008d4c       0x34 contiki-sky.a(uip-ds6-route.o)
  .text.rm_routelist_callback
-                0x00008ce8        0x6 contiki-sky.a(uip-ds6-route.o)
+                0x00008d80        0x6 contiki-sky.a(uip-ds6-route.o)
  .text.uip_ds6_route_add
-                0x00008cee      0x110 contiki-sky.a(uip-ds6-route.o)
-                0x00008cee                uip_ds6_route_add
+                0x00008d86      0x110 contiki-sky.a(uip-ds6-route.o)
+                0x00008d86                uip_ds6_route_add
  .text.uip_ds6_defrt_rm
-                0x00008dfe       0x48 contiki-sky.a(uip-ds6-route.o)
-                0x00008dfe                uip_ds6_defrt_rm
+                0x00008e96       0x48 contiki-sky.a(uip-ds6-route.o)
+                0x00008e96                uip_ds6_defrt_rm
  .text.uip_ds6_defrt_lookup
-                0x00008e46       0x36 contiki-sky.a(uip-ds6-route.o)
-                0x00008e46                uip_ds6_defrt_lookup
+                0x00008ede       0x36 contiki-sky.a(uip-ds6-route.o)
+                0x00008ede                uip_ds6_defrt_lookup
  .text.uip_ds6_defrt_add
-                0x00008e7c       0x74 contiki-sky.a(uip-ds6-route.o)
-                0x00008e7c                uip_ds6_defrt_add
+                0x00008f14       0x74 contiki-sky.a(uip-ds6-route.o)
+                0x00008f14                uip_ds6_defrt_add
  .text.uip_ds6_defrt_choose
-                0x00008ef0       0x3a contiki-sky.a(uip-ds6-route.o)
-                0x00008ef0                uip_ds6_defrt_choose
+                0x00008f88       0x3a contiki-sky.a(uip-ds6-route.o)
+                0x00008f88                uip_ds6_defrt_choose
  .text.uip_ds6_defrt_periodic
-                0x00008f2a       0x38 contiki-sky.a(uip-ds6-route.o)
-                0x00008f2a                uip_ds6_defrt_periodic
+                0x00008fc2       0x38 contiki-sky.a(uip-ds6-route.o)
+                0x00008fc2                uip_ds6_defrt_periodic
  .text.echo_reply_input
-                0x00008f62       0xb2 contiki-sky.a(uip-icmp6.o)
+                0x00008ffa       0xb2 contiki-sky.a(uip-icmp6.o)
  .text.echo_request_input
-                0x00009014       0xce contiki-sky.a(uip-icmp6.o)
+                0x000090ac       0xce contiki-sky.a(uip-icmp6.o)
  .text.uip_icmp6_input
-                0x000090e2       0x44 contiki-sky.a(uip-icmp6.o)
-                0x000090e2                uip_icmp6_input
+                0x0000917a       0x44 contiki-sky.a(uip-icmp6.o)
+                0x0000917a                uip_icmp6_input
  .text.uip_icmp6_register_input_handler
-                0x00009126        0xc contiki-sky.a(uip-icmp6.o)
-                0x00009126                uip_icmp6_register_input_handler
+                0x000091be        0xc contiki-sky.a(uip-icmp6.o)
+                0x000091be                uip_icmp6_register_input_handler
  .text.uip_icmp6_error_output
-                0x00009132      0x180 contiki-sky.a(uip-icmp6.o)
-                0x00009132                uip_icmp6_error_output
+                0x000091ca      0x180 contiki-sky.a(uip-icmp6.o)
+                0x000091ca                uip_icmp6_error_output
  .text.uip_icmp6_send
-                0x000092b2       0xa2 contiki-sky.a(uip-icmp6.o)
-                0x000092b2                uip_icmp6_send
+                0x0000934a       0xa2 contiki-sky.a(uip-icmp6.o)
+                0x0000934a                uip_icmp6_send
  .text.uip_icmp6_init
-                0x00009354       0x12 contiki-sky.a(uip-icmp6.o)
-                0x00009354                uip_icmp6_init
+                0x000093ec       0x12 contiki-sky.a(uip-icmp6.o)
+                0x000093ec                uip_icmp6_init
  .text.uip_nd6_init
-                0x00009366        0x2 contiki-sky.a(uip-nd6.o)
-                0x00009366                uip_nd6_init
+                0x000093fe        0x2 contiki-sky.a(uip-nd6.o)
+                0x000093fe                uip_nd6_init
  .text.tcpip_output
-                0x00009368       0x10 contiki-sky.a(tcpip.o)
-                0x00009368                tcpip_output
+                0x00009400       0x10 contiki-sky.a(tcpip.o)
+                0x00009400                tcpip_output
  .text.tcpip_set_outputfunc
-                0x00009378        0x6 contiki-sky.a(tcpip.o)
-                0x00009378                tcpip_set_outputfunc
- .text.udp_new  0x0000937e       0x1a contiki-sky.a(tcpip.o)
-                0x0000937e                udp_new
+                0x00009410        0x6 contiki-sky.a(tcpip.o)
+                0x00009410                tcpip_set_outputfunc
+ .text.udp_new  0x00009416       0x1a contiki-sky.a(tcpip.o)
+                0x00009416                udp_new
  .text.tcpip_input
-                0x00009398       0x16 contiki-sky.a(tcpip.o)
-                0x00009398                tcpip_input
+                0x00009430       0x16 contiki-sky.a(tcpip.o)
+                0x00009430                tcpip_input
  .text.tcpip_ipv6_output
-                0x000093ae       0xc0 contiki-sky.a(tcpip.o)
-                0x000093ae                tcpip_ipv6_output
+                0x00009446       0xc0 contiki-sky.a(tcpip.o)
+                0x00009446                tcpip_ipv6_output
  .text.process_thread_tcpip_process
-                0x0000946e       0xd0 contiki-sky.a(tcpip.o)
+                0x00009506       0xd0 contiki-sky.a(tcpip.o)
  .text.tcpip_uipcall
-                0x0000953e       0x2a contiki-sky.a(tcpip.o)
-                0x0000953e                tcpip_uipcall
+                0x000095d6       0x2a contiki-sky.a(tcpip.o)
+                0x000095d6                tcpip_uipcall
  .text.uip_debug_ipaddr_print
-                0x00009568       0xc6 contiki-sky.a(uip-debug.o)
-                0x00009568                uip_debug_ipaddr_print
+                0x00009600       0xc6 contiki-sky.a(uip-debug.o)
+                0x00009600                uip_debug_ipaddr_print
  .text.rpl_get_mode
-                0x0000962e        0x6 contiki-sky.a(rpl.o)
-                0x0000962e                rpl_get_mode
+                0x000096c6        0x6 contiki-sky.a(rpl.o)
+                0x000096c6                rpl_get_mode
  .text.rpl_purge_routes
-                0x00009634       0x96 contiki-sky.a(rpl.o)
-                0x00009634                rpl_purge_routes
+                0x000096cc       0x96 contiki-sky.a(rpl.o)
+                0x000096cc                rpl_purge_routes
  .text.rpl_remove_routes
-                0x000096ca       0x22 contiki-sky.a(rpl.o)
-                0x000096ca                rpl_remove_routes
+                0x00009762       0x22 contiki-sky.a(rpl.o)
+                0x00009762                rpl_remove_routes
  .text.rpl_remove_routes_by_nexthop
-                0x000096ec       0x46 contiki-sky.a(rpl.o)
-                0x000096ec                rpl_remove_routes_by_nexthop
+                0x00009784       0x46 contiki-sky.a(rpl.o)
+                0x00009784                rpl_remove_routes_by_nexthop
  .text.rpl_add_route
-                0x00009732       0x46 contiki-sky.a(rpl.o)
-                0x00009732                rpl_add_route
+                0x000097ca       0x46 contiki-sky.a(rpl.o)
+                0x000097ca                rpl_add_route
  .text.rpl_link_neighbor_callback
-                0x00009778       0x4c contiki-sky.a(rpl.o)
-                0x00009778                rpl_link_neighbor_callback
+                0x00009810       0x4c contiki-sky.a(rpl.o)
+                0x00009810                rpl_link_neighbor_callback
  .text.rpl_ipv6_neighbor_callback
-                0x000097c4       0x1e contiki-sky.a(rpl.o)
-                0x000097c4                rpl_ipv6_neighbor_callback
+                0x0000985c       0x1e contiki-sky.a(rpl.o)
+                0x0000985c                rpl_ipv6_neighbor_callback
  .text.rpl_purge_dags
-                0x000097e2       0x6e contiki-sky.a(rpl.o)
-                0x000097e2                rpl_purge_dags
+                0x0000987a       0x6e contiki-sky.a(rpl.o)
+                0x0000987a                rpl_purge_dags
  .text.rpl_init
-                0x00009850       0x44 contiki-sky.a(rpl.o)
-                0x00009850                rpl_init
+                0x000098e8       0x44 contiki-sky.a(rpl.o)
+                0x000098e8                rpl_init
  .text.lollipop_greater_than
-                0x00009894       0x44 contiki-sky.a(rpl-dag.o)
+                0x0000992c       0x44 contiki-sky.a(rpl-dag.o)
  .text.acceptable_rank
-                0x000098d8       0x50 contiki-sky.a(rpl-dag.o)
+                0x00009970       0x50 contiki-sky.a(rpl-dag.o)
  .text.find_parent_any_dag_any_instance
-                0x00009928       0x14 contiki-sky.a(rpl-dag.o)
+                0x000099c0       0x14 contiki-sky.a(rpl-dag.o)
  .text.rpl_set_preferred_parent
-                0x0000993c       0x38 contiki-sky.a(rpl-dag.o)
+                0x000099d4       0x38 contiki-sky.a(rpl-dag.o)
  .text.set_ip_from_prefix
-                0x00009974       0x38 contiki-sky.a(rpl-dag.o)
+                0x00009a0c       0x38 contiki-sky.a(rpl-dag.o)
  .text.check_prefix
-                0x000099ac       0x80 contiki-sky.a(rpl-dag.o)
+                0x00009a44       0x80 contiki-sky.a(rpl-dag.o)
  .text.rpl_dag_init
-                0x00009a2c        0xe contiki-sky.a(rpl-dag.o)
-                0x00009a2c                rpl_dag_init
+                0x00009ac4        0xe contiki-sky.a(rpl-dag.o)
+                0x00009ac4                rpl_dag_init
  .text.rpl_get_parent
-                0x00009a3a        0xc contiki-sky.a(rpl-dag.o)
-                0x00009a3a                rpl_get_parent
+                0x00009ad2        0xc contiki-sky.a(rpl-dag.o)
+                0x00009ad2                rpl_get_parent
  .text.rpl_rank_via_parent
-                0x00009a46       0x2e contiki-sky.a(rpl-dag.o)
-                0x00009a46                rpl_rank_via_parent
+                0x00009ade       0x2e contiki-sky.a(rpl-dag.o)
+                0x00009ade                rpl_rank_via_parent
  .text.rpl_get_parent_lladdr
-                0x00009a74        0xc contiki-sky.a(rpl-dag.o)
-                0x00009a74                rpl_get_parent_lladdr
+                0x00009b0c        0xc contiki-sky.a(rpl-dag.o)
+                0x00009b0c                rpl_get_parent_lladdr
  .text.rpl_get_parent_ipaddr
-                0x00009a80        0xa contiki-sky.a(rpl-dag.o)
-                0x00009a80                rpl_get_parent_ipaddr
+                0x00009b18        0xa contiki-sky.a(rpl-dag.o)
+                0x00009b18                rpl_get_parent_ipaddr
  .text.rpl_get_parent_link_stats
-                0x00009a8a        0xa contiki-sky.a(rpl-dag.o)
-                0x00009a8a                rpl_get_parent_link_stats
+                0x00009b22        0xa contiki-sky.a(rpl-dag.o)
+                0x00009b22                rpl_get_parent_link_stats
  .text.rpl_parent_is_fresh
-                0x00009a94        0xa contiki-sky.a(rpl-dag.o)
-                0x00009a94                rpl_parent_is_fresh
+                0x00009b2c        0xa contiki-sky.a(rpl-dag.o)
+                0x00009b2c                rpl_parent_is_fresh
  .text.best_parent
-                0x00009a9e       0x74 contiki-sky.a(rpl-dag.o)
+                0x00009b36       0x74 contiki-sky.a(rpl-dag.o)
  .text.rpl_parent_is_reachable
-                0x00009b12       0x46 contiki-sky.a(rpl-dag.o)
-                0x00009b12                rpl_parent_is_reachable
+                0x00009baa       0x46 contiki-sky.a(rpl-dag.o)
+                0x00009baa                rpl_parent_is_reachable
  .text.rpl_set_prefix
-                0x00009b58       0x8e contiki-sky.a(rpl-dag.o)
-                0x00009b58                rpl_set_prefix
+                0x00009bf0       0x8e contiki-sky.a(rpl-dag.o)
+                0x00009bf0                rpl_set_prefix
  .text.rpl_set_default_route
-                0x00009be6       0x3e contiki-sky.a(rpl-dag.o)
-                0x00009be6                rpl_set_default_route
+                0x00009c7e       0x3e contiki-sky.a(rpl-dag.o)
+                0x00009c7e                rpl_set_default_route
  .text.rpl_alloc_instance
-                0x00009c24       0x34 contiki-sky.a(rpl-dag.o)
-                0x00009c24                rpl_alloc_instance
+                0x00009cbc       0x34 contiki-sky.a(rpl-dag.o)
+                0x00009cbc                rpl_alloc_instance
  .text.rpl_add_parent
-                0x00009c58       0x4e contiki-sky.a(rpl-dag.o)
-                0x00009c58                rpl_add_parent
+                0x00009cf0       0x44 contiki-sky.a(rpl-dag.o)
+                0x00009cf0                rpl_add_parent
  .text.rpl_find_parent
-                0x00009ca6       0x18 contiki-sky.a(rpl-dag.o)
-                0x00009ca6                rpl_find_parent
+                0x00009d34       0x18 contiki-sky.a(rpl-dag.o)
+                0x00009d34                rpl_find_parent
  .text.rpl_find_parent_any_dag
-                0x00009cbe       0x20 contiki-sky.a(rpl-dag.o)
-                0x00009cbe                rpl_find_parent_any_dag
+                0x00009d4c       0x20 contiki-sky.a(rpl-dag.o)
+                0x00009d4c                rpl_find_parent_any_dag
  .text.rpl_select_parent
-                0x00009cde       0x66 contiki-sky.a(rpl-dag.o)
-                0x00009cde                rpl_select_parent
+                0x00009d6c       0x66 contiki-sky.a(rpl-dag.o)
+                0x00009d6c                rpl_select_parent
  .text.rpl_select_dag
-                0x00009d44      0x17e contiki-sky.a(rpl-dag.o)
-                0x00009d44                rpl_select_dag
+                0x00009dd2      0x17e contiki-sky.a(rpl-dag.o)
+                0x00009dd2                rpl_select_dag
  .text.rpl_nullify_parent
-                0x00009ec2       0x60 contiki-sky.a(rpl-dag.o)
-                0x00009ec2                rpl_nullify_parent
+                0x00009f50       0x60 contiki-sky.a(rpl-dag.o)
+                0x00009f50                rpl_nullify_parent
  .text.rpl_remove_parent
-                0x00009f22       0x16 contiki-sky.a(rpl-dag.o)
-                0x00009f22                rpl_remove_parent
+                0x00009fb0       0x16 contiki-sky.a(rpl-dag.o)
+                0x00009fb0                rpl_remove_parent
  .text.nbr_callback
-                0x00009f38        0x6 contiki-sky.a(rpl-dag.o)
+                0x00009fc6        0x6 contiki-sky.a(rpl-dag.o)
  .text.remove_parents.constprop.3
-                0x00009f3e       0x30 contiki-sky.a(rpl-dag.o)
+                0x00009fcc       0x30 contiki-sky.a(rpl-dag.o)
  .text.rpl_free_dag
-                0x00009f6e       0x44 contiki-sky.a(rpl-dag.o)
-                0x00009f6e                rpl_free_dag
+                0x00009ffc       0x44 contiki-sky.a(rpl-dag.o)
+                0x00009ffc                rpl_free_dag
  .text.rpl_move_parent
-                0x00009fb2       0x68 contiki-sky.a(rpl-dag.o)
-                0x00009fb2                rpl_move_parent
+                0x0000a040       0x68 contiki-sky.a(rpl-dag.o)
+                0x0000a040                rpl_move_parent
  .text.rpl_get_any_dag
-                0x0000a01a       0x18 contiki-sky.a(rpl-dag.o)
-                0x0000a01a                rpl_get_any_dag
+                0x0000a0a8       0x18 contiki-sky.a(rpl-dag.o)
+                0x0000a0a8                rpl_get_any_dag
  .text.rpl_get_instance
-                0x0000a032       0x1a contiki-sky.a(rpl-dag.o)
-                0x0000a032                rpl_get_instance
+                0x0000a0c0       0x1a contiki-sky.a(rpl-dag.o)
+                0x0000a0c0                rpl_get_instance
  .text.rpl_alloc_dag
-                0x0000a04c       0x60 contiki-sky.a(rpl-dag.o)
-                0x0000a04c                rpl_alloc_dag
+                0x0000a0da       0x60 contiki-sky.a(rpl-dag.o)
+                0x0000a0da                rpl_alloc_dag
  .text.rpl_repair_root
-                0x0000a0ac       0x50 contiki-sky.a(rpl-dag.o)
-                0x0000a0ac                rpl_repair_root
+                0x0000a13a       0x50 contiki-sky.a(rpl-dag.o)
+                0x0000a13a                rpl_repair_root
  .text.rpl_find_of
-                0x0000a0fc       0x10 contiki-sky.a(rpl-dag.o)
-                0x0000a0fc                rpl_find_of
+                0x0000a18a       0x10 contiki-sky.a(rpl-dag.o)
+                0x0000a18a                rpl_find_of
  .text.rpl_set_root
-                0x0000a10c      0x14e contiki-sky.a(rpl-dag.o)
-                0x0000a10c                rpl_set_root
+                0x0000a19a      0x14e contiki-sky.a(rpl-dag.o)
+                0x0000a19a                rpl_set_root
  .text.rpl_join_instance
-                0x0000a25a      0x158 contiki-sky.a(rpl-dag.o)
-                0x0000a25a                rpl_join_instance
+                0x0000a2e8      0x158 contiki-sky.a(rpl-dag.o)
+                0x0000a2e8                rpl_join_instance
  .text.rpl_local_repair
-                0x0000a3b2       0x94 contiki-sky.a(rpl-dag.o)
-                0x0000a3b2                rpl_local_repair
+                0x0000a440       0x94 contiki-sky.a(rpl-dag.o)
+                0x0000a440                rpl_local_repair
  .text.rpl_process_parent_event
-                0x0000a446       0x8e contiki-sky.a(rpl-dag.o)
-                0x0000a446                rpl_process_parent_event
+                0x0000a4d4       0x8e contiki-sky.a(rpl-dag.o)
+                0x0000a4d4                rpl_process_parent_event
  .text.rpl_recalculate_ranks
-                0x0000a4d4       0x46 contiki-sky.a(rpl-dag.o)
-                0x0000a4d4                rpl_recalculate_ranks
+                0x0000a562       0x46 contiki-sky.a(rpl-dag.o)
+                0x0000a562                rpl_recalculate_ranks
  .text.rpl_add_dag
-                0x0000a51a      0x124 contiki-sky.a(rpl-dag.o)
-                0x0000a51a                rpl_add_dag
+                0x0000a5a8      0x11a contiki-sky.a(rpl-dag.o)
+                0x0000a5a8                rpl_add_dag
  .text.rpl_process_dio
-                0x0000a63e      0x34c contiki-sky.a(rpl-dag.o)
-                0x0000a63e                rpl_process_dio
+                0x0000a6c2      0x34c contiki-sky.a(rpl-dag.o)
+                0x0000a6c2                rpl_process_dio
  .text.update_hbh_header
-                0x0000a98a       0xcc contiki-sky.a(rpl-ext-header.)
+                0x0000aa0e       0xcc contiki-sky.a(rpl-ext-header.)
  .text.insert_hbh_header
-                0x0000aa56       0x9c contiki-sky.a(rpl-ext-header.)
+                0x0000aada       0x9c contiki-sky.a(rpl-ext-header.)
  .text.rpl_verify_hbh_header
-                0x0000aaf2      0x104 contiki-sky.a(rpl-ext-header.)
-                0x0000aaf2                rpl_verify_hbh_header
+                0x0000ab76      0x104 contiki-sky.a(rpl-ext-header.)
+                0x0000ab76                rpl_verify_hbh_header
  .text.rpl_remove_header
-                0x0000abf6       0x7a contiki-sky.a(rpl-ext-header.)
-                0x0000abf6                rpl_remove_header
+                0x0000ac7a       0x7a contiki-sky.a(rpl-ext-header.)
+                0x0000ac7a                rpl_remove_header
  .text.rpl_update_header
-                0x0000ac70       0x58 contiki-sky.a(rpl-ext-header.)
-                0x0000ac70                rpl_update_header
+                0x0000acf4       0x58 contiki-sky.a(rpl-ext-header.)
+                0x0000acf4                rpl_update_header
  .text.prepare_for_dao_fwd
-                0x0000acc8       0x28 contiki-sky.a(rpl-icmp6.o)
- .text.get32    0x0000acf0       0x46 contiki-sky.a(rpl-icmp6.o)
- .text.set32    0x0000ad36       0x2a contiki-sky.a(rpl-icmp6.o)
- .text.get16    0x0000ad60        0xe contiki-sky.a(rpl-icmp6.o)
- .text.set16    0x0000ad6e       0x10 contiki-sky.a(rpl-icmp6.o)
+                0x0000ad4c       0x28 contiki-sky.a(rpl-icmp6.o)
+ .text.get32    0x0000ad74       0x46 contiki-sky.a(rpl-icmp6.o)
+ .text.set32    0x0000adba       0x2a contiki-sky.a(rpl-icmp6.o)
+ .text.get16    0x0000ade4        0xe contiki-sky.a(rpl-icmp6.o)
+ .text.set16    0x0000adf2       0x10 contiki-sky.a(rpl-icmp6.o)
  .text.dao_ack_input
-                0x0000ad7e        0xa contiki-sky.a(rpl-icmp6.o)
+                0x0000ae02        0xa contiki-sky.a(rpl-icmp6.o)
  .text.dio_input
-                0x0000ad88      0x2c2 contiki-sky.a(rpl-icmp6.o)
+                0x0000ae0c      0x2c2 contiki-sky.a(rpl-icmp6.o)
  .text.rpl_icmp6_update_nbr_table
-                0x0000b04a       0x30 contiki-sky.a(rpl-icmp6.o)
-                0x0000b04a                rpl_icmp6_update_nbr_table
+                0x0000b0ce       0x30 contiki-sky.a(rpl-icmp6.o)
+                0x0000b0ce                rpl_icmp6_update_nbr_table
  .text.dao_input
-                0x0000b07a      0x282 contiki-sky.a(rpl-icmp6.o)
+                0x0000b0fe      0x282 contiki-sky.a(rpl-icmp6.o)
  .text.dis_output
-                0x0000b2fc       0x50 contiki-sky.a(rpl-icmp6.o)
-                0x0000b2fc                dis_output
+                0x0000b380       0x50 contiki-sky.a(rpl-icmp6.o)
+                0x0000b380                dis_output
  .text.dio_output
-                0x0000b34c      0x28a contiki-sky.a(rpl-icmp6.o)
-                0x0000b34c                dio_output
+                0x0000b3d0      0x28a contiki-sky.a(rpl-icmp6.o)
+                0x0000b3d0                dio_output
  .text.dis_input
-                0x0000b5d6       0x3e contiki-sky.a(rpl-icmp6.o)
+                0x0000b65a       0x3e contiki-sky.a(rpl-icmp6.o)
  .text.dao_output_target
-                0x0000b614      0x114 contiki-sky.a(rpl-icmp6.o)
-                0x0000b614                dao_output_target
+                0x0000b698      0x114 contiki-sky.a(rpl-icmp6.o)
+                0x0000b698                dao_output_target
  .text.dao_output
-                0x0000b728       0xb2 contiki-sky.a(rpl-icmp6.o)
-                0x0000b728                dao_output
+                0x0000b7ac       0xb2 contiki-sky.a(rpl-icmp6.o)
+                0x0000b7ac                dao_output
  .text.rpl_icmp6_register_handlers
-                0x0000b7da       0x22 contiki-sky.a(rpl-icmp6.o)
-                0x0000b7da                rpl_icmp6_register_handlers
- .text.reset    0x0000b7fc        0x2 contiki-sky.a(rpl-mrhof.o)
+                0x0000b85e       0x22 contiki-sky.a(rpl-icmp6.o)
+                0x0000b85e                rpl_icmp6_register_handlers
+ .text.reset    0x0000b880        0x2 contiki-sky.a(rpl-mrhof.o)
  .text.update_metric_container
-                0x0000b7fe        0x6 contiki-sky.a(rpl-mrhof.o)
+                0x0000b882        0x6 contiki-sky.a(rpl-mrhof.o)
  .text.parent_link_metric
-                0x0000b804       0x2e contiki-sky.a(rpl-mrhof.o)
- .text.parent_combined_cost
-                0x0000b832       0x74 contiki-sky.a(rpl-mrhof.o)
+                0x0000b888       0x22 contiki-sky.a(rpl-mrhof.o)
  .text.parent_has_usable_link
-                0x0000b8a6       0x14 contiki-sky.a(rpl-mrhof.o)
+                0x0000b8aa       0x14 contiki-sky.a(rpl-mrhof.o)
  .text.best_dag
-                0x0000b8ba       0x34 contiki-sky.a(rpl-mrhof.o)
+                0x0000b8be       0x34 contiki-sky.a(rpl-mrhof.o)
  .text.parent_path_cost
-                0x0000b8ee       0x44 contiki-sky.a(rpl-mrhof.o)
+                0x0000b8f2       0x44 contiki-sky.a(rpl-mrhof.o)
  .text.parent_is_acceptable
-                0x0000b932       0x2a contiki-sky.a(rpl-mrhof.o)
+                0x0000b936       0x2a contiki-sky.a(rpl-mrhof.o)
  .text.best_parent
-                0x0000b95c       0xb6 contiki-sky.a(rpl-mrhof.o)
+                0x0000b960       0xb2 contiki-sky.a(rpl-mrhof.o)
  .text.rank_via_parent
                 0x0000ba12       0x56 contiki-sky.a(rpl-mrhof.o)
  .text.handle_unicast_dio_timer
@@ -2067,50 +2067,50 @@ LOAD /usr/lib/gcc/msp430/4.6.3/mmpy-16/libcrt0.a
                 0x0000ee1a                _unexpected_
                 0x0000ee1c                . = ALIGN (0x2)
 
-.rodata         0x0000ee1c      0x452
+.rodata         0x0000ee1c      0x47e
                 0x0000ee1c                . = ALIGN (0x2)
  *(.rodata .rodata.* .gnu.linkonce.r.*)
- .rodata        0x0000ee1c       0xe0 udp-sink.co
-                0x0000eee2                autostart_processes
- .rodata        0x0000eefc       0xd9 obj_sky/collect-common.o
- .rodata        0x0000efd5      0x124 obj_sky/contiki-sky-main.o
- *fill*         0x0000f0f9        0x1 00
- .rodata        0x0000f0fa       0x10 contiki-sky.a(button-sensor.o)
-                0x0000f102                button_sensor
- .rodata        0x0000f10a        0x8 contiki-sky.a(sensors.o)
- .rodata        0x0000f112       0x70 contiki-sky.a(cc2420.o)
-                0x0000f144                cc2420_aes_128_driver
-                0x0000f148                cc2420_driver
- .rodata        0x0000f182        0xf contiki-sky.a(ctimer.o)
- .rodata        0x0000f191        0xc contiki-sky.a(etimer.o)
- .rodata        0x0000f19d        0xe contiki-sky.a(serial-line.o)
- *fill*         0x0000f1ab        0x1 00
- .rodata        0x0000f1ac       0x24 contiki-sky.a(sicslowpan.o)
-                0x0000f1b8                sicslowpan_driver
-                0x0000f1be                llprefix
-                0x0000f1c0                unc_mxconf
-                0x0000f1c4                unc_ctxconf
-                0x0000f1c8                unc_llconf
- .rodata        0x0000f1d0        0xd contiki-sky.a(tcpip.o)
- .rodata        0x0000f1dd       0x28 contiki-sky.a(uip-debug.o)
- *fill*         0x0000f205        0x1 00
- .rodata        0x0000f206       0x24 contiki-sky.a(csma.o)
-                0x0000f21c                csma_driver
- .rodata        0x0000f22a        0x6 contiki-sky.a(framer-802154.o)
-                0x0000f22a                framer_802154
- .rodata        0x0000f230        0x8 contiki-sky.a(linkaddr.o)
-                0x0000f230                linkaddr_null
- .rodata        0x0000f238       0x1c contiki-sky.a(contikimac.o)
-                0x0000f244                contikimac_driver
- .rodata        0x0000f254       0x10 contiki-sky.a(nullsec.o)
-                0x0000f25c                nullsec_driver
- .rodata        0x0000f264        0x2 contiki-sky.a(frame802154.o)
- .rodata        0x0000f266        0x7 /usr/lib/gcc/msp430/4.6.3/../../../../msp430/lib/mmpy-16/libc.a(vuprintf.o)
-                0x0000f26e                . = ALIGN (0x2)
- *fill*         0x0000f26d        0x1 00
-                0x0000f26e                _etext = .
+ .rodata        0x0000ee1c      0x10c udp-sink.co
+                0x0000ef0e                autostart_processes
+ .rodata        0x0000ef28       0xd9 obj_sky/collect-common.o
+ .rodata        0x0000f001      0x124 obj_sky/contiki-sky-main.o
+ *fill*         0x0000f125        0x1 00
+ .rodata        0x0000f126       0x10 contiki-sky.a(button-sensor.o)
+                0x0000f12e                button_sensor
+ .rodata        0x0000f136        0x8 contiki-sky.a(sensors.o)
+ .rodata        0x0000f13e       0x70 contiki-sky.a(cc2420.o)
+                0x0000f170                cc2420_aes_128_driver
+                0x0000f174                cc2420_driver
+ .rodata        0x0000f1ae        0xf contiki-sky.a(ctimer.o)
+ .rodata        0x0000f1bd        0xc contiki-sky.a(etimer.o)
+ .rodata        0x0000f1c9        0xe contiki-sky.a(serial-line.o)
+ *fill*         0x0000f1d7        0x1 00
+ .rodata        0x0000f1d8       0x24 contiki-sky.a(sicslowpan.o)
+                0x0000f1e4                sicslowpan_driver
+                0x0000f1ea                llprefix
+                0x0000f1ec                unc_mxconf
+                0x0000f1f0                unc_ctxconf
+                0x0000f1f4                unc_llconf
+ .rodata        0x0000f1fc        0xd contiki-sky.a(tcpip.o)
+ .rodata        0x0000f209       0x28 contiki-sky.a(uip-debug.o)
+ *fill*         0x0000f231        0x1 00
+ .rodata        0x0000f232       0x24 contiki-sky.a(csma.o)
+                0x0000f248                csma_driver
+ .rodata        0x0000f256        0x6 contiki-sky.a(framer-802154.o)
+                0x0000f256                framer_802154
+ .rodata        0x0000f25c        0x8 contiki-sky.a(linkaddr.o)
+                0x0000f25c                linkaddr_null
+ .rodata        0x0000f264       0x1c contiki-sky.a(contikimac.o)
+                0x0000f270                contikimac_driver
+ .rodata        0x0000f280       0x10 contiki-sky.a(nullsec.o)
+                0x0000f288                nullsec_driver
+ .rodata        0x0000f290        0x2 contiki-sky.a(frame802154.o)
+ .rodata        0x0000f292        0x7 /usr/lib/gcc/msp430/4.6.3/../../../../msp430/lib/mmpy-16/libc.a(vuprintf.o)
+                0x0000f29a                . = ALIGN (0x2)
+ *fill*         0x0000f299        0x1 00
+                0x0000f29a                _etext = .
 
-.data           0x00001100      0x10a load address 0x0000f26e
+.data           0x00001100      0x10a load address 0x0000f29a
                 0x00001100                . = ALIGN (0x2)
                 0x00001100                PROVIDE (__data_start, .)
  *(.data .data.* .gnu.linkonce.d.*)
@@ -2151,137 +2151,137 @@ LOAD /usr/lib/gcc/msp430/4.6.3/mmpy-16/libcrt0.a
  .data          0x00001206        0x4 /usr/lib/gcc/msp430/4.6.3/../../../../msp430/lib/mmpy-16/libc.a(rand.o)
                 0x0000120a                . = ALIGN (0x2)
                 0x0000120a                _edata = .
-                0x0000f26e                PROVIDE (__data_load_start, LOADADDR (.data))
+                0x0000f29a                PROVIDE (__data_load_start, LOADADDR (.data))
                 0x0000010a                PROVIDE (__data_size, SIZEOF (.data))
 
-.bss            0x0000120a     0x1a84 load address 0x0000f378
+.bss            0x0000120a     0x1b0c load address 0x0000f3a4
                 0x0000120a                PROVIDE (__bss_start, .)
  *(.bss .bss.*)
- .bss           0x0000120a      0x492 udp-sink.co
- .bss           0x0000169c       0x1c obj_sky/collect-common.o
- .bss           0x000016b8        0xc obj_sky/contiki-sky-main.o
- .bss           0x000016c4        0x8 contiki-sky.a(button-sensor.o)
- .bss           0x000016cc        0x2 contiki-sky.a(node-id.o)
-                0x000016cc                node_id
- .bss           0x000016ce        0x6 contiki-sky.a(sensors.o)
- .bss           0x000016d4        0xa contiki-sky.a(cc2420.o)
- .bss           0x000016de       0x9a contiki-sky.a(uart1.o)
- .bss           0x00001778        0xa contiki-sky.a(clock.o)
- .bss           0x00001782        0x1 contiki-sky.a(leds.o)
- *fill*         0x00001783        0x1 00
- .bss           0x00001784        0x2 contiki-sky.a(watchdog.o)
- .bss           0x00001786        0x4 contiki-sky.a(ctimer.o)
- .bss           0x0000178a        0x6 contiki-sky.a(etimer.o)
- .bss           0x00001790       0x38 contiki-sky.a(process.o)
-                0x00001790                process_current
-                0x00001792                process_list
- .bss           0x000017c8        0x2 contiki-sky.a(rtimer.o)
- .bss           0x000017ca      0x10a contiki-sky.a(serial-line.o)
- .bss           0x000018d4       0x24 contiki-sky.a(sicslowpan.o)
- .bss           0x000018f8        0x8 contiki-sky.a(uip6.o)
-                0x000018f8                uip_ext_opt_offset
-                0x000018fa                uip_ext_len
-                0x000018fc                uip_ext_bitmap
- .bss           0x00001900       0x18 contiki-sky.a(uip-ds6.o)
- .bss           0x00001918      0x120 contiki-sky.a(uip-ds6-nbr.o)
- .bss           0x00001a38      0x37a contiki-sky.a(uip-ds6-route.o)
- .bss           0x00001db2       0x14 contiki-sky.a(uip-icmp6.o)
- .bss           0x00001dc6        0xe contiki-sky.a(tcpip.o)
- .bss           0x00001dd4        0x2 contiki-sky.a(rpl.o)
- .bss           0x00001dd6       0x80 contiki-sky.a(rpl-dag.o)
- .bss           0x00001e56       0x18 contiki-sky.a(rpl-timers.o)
- .bss           0x00001e6e      0x100 contiki-sky.a(csma.o)
-                0x00001e6e                csma_score
-                0x00001e72                csma_arrivals
-                0x00001e74                csma_drop_count
-                0x00001e76                csma_qlen_max
- .bss           0x00001f6e        0x2 contiki-sky.a(framer-802154.o)
- .bss           0x00001f70       0xa0 contiki-sky.a(link-stats.o)
- .bss           0x00002010       0xe4 contiki-sky.a(nbr-table.o)
- .bss           0x000020f4       0x86 contiki-sky.a(packetbuf.o)
- .bss           0x0000217a      0x438 contiki-sky.a(queuebuf.o)
- .bss           0x000025b2       0x32 contiki-sky.a(contikimac.o)
- .bss           0x000025e4        0x8 contiki-sky.a(compower.o)
- .bss           0x000025ec       0x20 contiki-sky.a(rpl-nbr-policy.)
- .bss           0x0000260c       0xe0 contiki-sky.a(mac-sequence.o)
+ .bss           0x0000120a      0x51a udp-sink.co
+ .bss           0x00001724       0x1c obj_sky/collect-common.o
+ .bss           0x00001740        0xc obj_sky/contiki-sky-main.o
+ .bss           0x0000174c        0x8 contiki-sky.a(button-sensor.o)
+ .bss           0x00001754        0x2 contiki-sky.a(node-id.o)
+                0x00001754                node_id
+ .bss           0x00001756        0x6 contiki-sky.a(sensors.o)
+ .bss           0x0000175c        0xa contiki-sky.a(cc2420.o)
+ .bss           0x00001766       0x9a contiki-sky.a(uart1.o)
+ .bss           0x00001800        0xa contiki-sky.a(clock.o)
+ .bss           0x0000180a        0x1 contiki-sky.a(leds.o)
+ *fill*         0x0000180b        0x1 00
+ .bss           0x0000180c        0x2 contiki-sky.a(watchdog.o)
+ .bss           0x0000180e        0x4 contiki-sky.a(ctimer.o)
+ .bss           0x00001812        0x6 contiki-sky.a(etimer.o)
+ .bss           0x00001818       0x38 contiki-sky.a(process.o)
+                0x00001818                process_current
+                0x0000181a                process_list
+ .bss           0x00001850        0x2 contiki-sky.a(rtimer.o)
+ .bss           0x00001852      0x10a contiki-sky.a(serial-line.o)
+ .bss           0x0000195c       0x24 contiki-sky.a(sicslowpan.o)
+ .bss           0x00001980        0x8 contiki-sky.a(uip6.o)
+                0x00001980                uip_ext_opt_offset
+                0x00001982                uip_ext_len
+                0x00001984                uip_ext_bitmap
+ .bss           0x00001988       0x18 contiki-sky.a(uip-ds6.o)
+ .bss           0x000019a0      0x120 contiki-sky.a(uip-ds6-nbr.o)
+ .bss           0x00001ac0      0x37a contiki-sky.a(uip-ds6-route.o)
+ .bss           0x00001e3a       0x14 contiki-sky.a(uip-icmp6.o)
+ .bss           0x00001e4e        0xe contiki-sky.a(tcpip.o)
+ .bss           0x00001e5c        0x2 contiki-sky.a(rpl.o)
+ .bss           0x00001e5e       0x80 contiki-sky.a(rpl-dag.o)
+ .bss           0x00001ede       0x18 contiki-sky.a(rpl-timers.o)
+ .bss           0x00001ef6      0x100 contiki-sky.a(csma.o)
+                0x00001ef6                csma_score
+                0x00001efa                csma_arrivals
+                0x00001efc                csma_drop_count
+                0x00001efe                csma_qlen_max
+ .bss           0x00001ff6        0x2 contiki-sky.a(framer-802154.o)
+ .bss           0x00001ff8       0xa0 contiki-sky.a(link-stats.o)
+ .bss           0x00002098       0xe4 contiki-sky.a(nbr-table.o)
+ .bss           0x0000217c       0x86 contiki-sky.a(packetbuf.o)
+ .bss           0x00002202      0x438 contiki-sky.a(queuebuf.o)
+ .bss           0x0000263a       0x32 contiki-sky.a(contikimac.o)
+ .bss           0x0000266c        0x8 contiki-sky.a(compower.o)
+ .bss           0x00002674       0x20 contiki-sky.a(rpl-nbr-policy.)
+ .bss           0x00002694       0xe0 contiki-sky.a(mac-sequence.o)
  *(COMMON)
- COMMON         0x000026ec        0x2 contiki-sky.a(contiki-sky-pla)
-                0x000026ec                sensors_flags
- COMMON         0x000026ee        0x8 contiki-sky.a(ds2411.o)
-                0x000026ee                ds2411_id
- COMMON         0x000026f6        0x1 contiki-sky.a(sensors.o)
-                0x000026f6                sensors_event
- *fill*         0x000026f7        0x1 00
- COMMON         0x000026f8       0x10 contiki-sky.a(cc2420.o)
-                0x000026f8                cc2420_last_rssi
-                0x000026fa                cc2420_sfd_start_time
-                0x000026fc                cc2420_time_of_departure
-                0x000026fe                cc2420_time_of_arrival
-                0x00002700                cc2420_last_correlation
-                0x00002702                cc2420_authority_level_of_sender
-                0x00002704                cc2420_sfd_counter
-                0x00002706                cc2420_sfd_end_time
- COMMON         0x00002708        0x2 contiki-sky.a(msp430.o)
-                0x00002708                msp430_dco_required
- COMMON         0x0000270a       0x56 contiki-sky.a(energest.o)
-                0x0000270a                energest_total_time
-                0x0000273a                energest_total_count
-                0x0000273c                energest_current_mode
-                0x00002748                energest_current_time
- COMMON         0x00002760        0x1 contiki-sky.a(process.o)
-                0x00002760                process_maxevents
- COMMON         0x00002761        0x1 contiki-sky.a(serial-line.o)
-                0x00002761                serial_line_event_message
- COMMON         0x00002762      0x26c contiki-sky.a(uip6.o)
-                0x00002762                uip_len
-                0x00002764                uip_sappdata
-                0x00002766                uip_lladdr
-                0x0000276e                uip_aligned_buf
-                0x0000285e                uip_flags
-                0x00002860                uip_next_hdr
-                0x00002862                uip_udp_conn
-                0x00002864                uip_appdata
-                0x00002866                uip_conn
-                0x00002868                uip_stat
-                0x00002894                uip_slen
-                0x00002896                uip_udp_conns
- COMMON         0x000029ce      0x15c contiki-sky.a(uip-ds6.o)
-                0x000029ce                uip_ds6_timer_ra
-                0x000029d6                uip_ds6_if
-                0x00002ac2                uip_ds6_netif_addr_list_offset
-                0x00002ac3                uip_ds6_addr_size
-                0x00002ac4                uip_ds6_prefix_list
-                0x00002b1e                uip_ds6_timer_periodic
- COMMON         0x00002b2a        0x1 contiki-sky.a(tcpip.o)
-                0x00002b2a                tcpip_event
- *fill*         0x00002b2b        0x1 00
- COMMON         0x00002b2c      0x100 contiki-sky.a(rpl-dag.o)
-                0x00002b2c                default_instance
-                0x00002b2e                instance_table
- COMMON         0x00002c2c       0x10 contiki-sky.a(csma.o)
-                0x00002c2c                csma_hist
- COMMON         0x00002c3c        0x8 contiki-sky.a(linkaddr.o)
-                0x00002c3c                linkaddr_node_addr
- COMMON         0x00002c44       0x14 contiki-sky.a(link-stats.o)
-                0x00002c44                periodic_timer
- COMMON         0x00002c58       0x2e contiki-sky.a(packetbuf.o)
-                0x00002c58                packetbuf_addrs
-                0x00002c68                packetbuf_attrs
- COMMON         0x00002c86        0x8 contiki-sky.a(compower.o)
-                0x00002c86                compower_idle_activity
-                0x00002c8e                . = ALIGN (0x2)
-                0x00002c8e                PROVIDE (__bss_end, .)
-                0x00001a84                PROVIDE (__bss_size, SIZEOF (.bss))
+ COMMON         0x00002774        0x2 contiki-sky.a(contiki-sky-pla)
+                0x00002774                sensors_flags
+ COMMON         0x00002776        0x8 contiki-sky.a(ds2411.o)
+                0x00002776                ds2411_id
+ COMMON         0x0000277e        0x1 contiki-sky.a(sensors.o)
+                0x0000277e                sensors_event
+ *fill*         0x0000277f        0x1 00
+ COMMON         0x00002780       0x10 contiki-sky.a(cc2420.o)
+                0x00002780                cc2420_last_rssi
+                0x00002782                cc2420_sfd_start_time
+                0x00002784                cc2420_time_of_departure
+                0x00002786                cc2420_time_of_arrival
+                0x00002788                cc2420_last_correlation
+                0x0000278a                cc2420_authority_level_of_sender
+                0x0000278c                cc2420_sfd_counter
+                0x0000278e                cc2420_sfd_end_time
+ COMMON         0x00002790        0x2 contiki-sky.a(msp430.o)
+                0x00002790                msp430_dco_required
+ COMMON         0x00002792       0x56 contiki-sky.a(energest.o)
+                0x00002792                energest_total_time
+                0x000027c2                energest_total_count
+                0x000027c4                energest_current_mode
+                0x000027d0                energest_current_time
+ COMMON         0x000027e8        0x1 contiki-sky.a(process.o)
+                0x000027e8                process_maxevents
+ COMMON         0x000027e9        0x1 contiki-sky.a(serial-line.o)
+                0x000027e9                serial_line_event_message
+ COMMON         0x000027ea      0x26c contiki-sky.a(uip6.o)
+                0x000027ea                uip_len
+                0x000027ec                uip_sappdata
+                0x000027ee                uip_lladdr
+                0x000027f6                uip_aligned_buf
+                0x000028e6                uip_flags
+                0x000028e8                uip_next_hdr
+                0x000028ea                uip_udp_conn
+                0x000028ec                uip_appdata
+                0x000028ee                uip_conn
+                0x000028f0                uip_stat
+                0x0000291c                uip_slen
+                0x0000291e                uip_udp_conns
+ COMMON         0x00002a56      0x15c contiki-sky.a(uip-ds6.o)
+                0x00002a56                uip_ds6_timer_ra
+                0x00002a5e                uip_ds6_if
+                0x00002b4a                uip_ds6_netif_addr_list_offset
+                0x00002b4b                uip_ds6_addr_size
+                0x00002b4c                uip_ds6_prefix_list
+                0x00002ba6                uip_ds6_timer_periodic
+ COMMON         0x00002bb2        0x1 contiki-sky.a(tcpip.o)
+                0x00002bb2                tcpip_event
+ *fill*         0x00002bb3        0x1 00
+ COMMON         0x00002bb4      0x100 contiki-sky.a(rpl-dag.o)
+                0x00002bb4                default_instance
+                0x00002bb6                instance_table
+ COMMON         0x00002cb4       0x10 contiki-sky.a(csma.o)
+                0x00002cb4                csma_hist
+ COMMON         0x00002cc4        0x8 contiki-sky.a(linkaddr.o)
+                0x00002cc4                linkaddr_node_addr
+ COMMON         0x00002ccc       0x14 contiki-sky.a(link-stats.o)
+                0x00002ccc                periodic_timer
+ COMMON         0x00002ce0       0x2e contiki-sky.a(packetbuf.o)
+                0x00002ce0                packetbuf_addrs
+                0x00002cf0                packetbuf_attrs
+ COMMON         0x00002d0e        0x8 contiki-sky.a(compower.o)
+                0x00002d0e                compower_idle_activity
+                0x00002d16                . = ALIGN (0x2)
+                0x00002d16                PROVIDE (__bss_end, .)
+                0x00001b0c                PROVIDE (__bss_size, SIZEOF (.bss))
 
-.noinit         0x00002c8e        0x2 load address 0x0000f378
-                0x00002c8e                PROVIDE (__noinit_start, .)
+.noinit         0x00002d16        0x2 load address 0x0000f3a4
+                0x00002d16                PROVIDE (__noinit_start, .)
  *(.noinit .noinit.*)
- .noinit.crt0   0x00002c8e        0x2 /usr/lib/gcc/msp430/4.6.3/mmpy-16/libcrt0.a(__watchdog_support.o)
-                0x00002c8e                __wdt_clear_value
-                0x00002c90                . = ALIGN (0x2)
-                0x00002c90                PROVIDE (__noinit_end, .)
-                0x00002c90                . = ALIGN (0x2)
-                0x00002c90                _end = .
+ .noinit.crt0   0x00002d16        0x2 /usr/lib/gcc/msp430/4.6.3/mmpy-16/libcrt0.a(__watchdog_support.o)
+                0x00002d16                __wdt_clear_value
+                0x00002d18                . = ALIGN (0x2)
+                0x00002d18                PROVIDE (__noinit_end, .)
+                0x00002d18                . = ALIGN (0x2)
+                0x00002d18                _end = .
 
 .infomem        0x00001000        0x0
  *(.infomem)
@@ -2322,135 +2322,135 @@ LOAD /usr/lib/gcc/msp430/4.6.3/mmpy-16/libcrt0.a
 .profiler
  *(.profiler)
 
-.stab           0x00000000    0x2a294
+.stab           0x00000000    0x2a354
  *(.stab)
- .stab          0x00000000     0x2070 udp-sink.co
- .stab          0x00002070      0xc9c obj_sky/collect-common.o
+ .stab          0x00000000     0x210c udp-sink.co
+ .stab          0x0000210c      0xc9c obj_sky/collect-common.o
                                0x10a4 (size before relaxing)
- .stab          0x00002d0c     0x1254 obj_sky/contiki-sky-main.o
+ .stab          0x00002da8     0x1254 obj_sky/contiki-sky-main.o
                                0x1b30 (size before relaxing)
- .stab          0x00003f60      0x258 contiki-sky.a(contiki-sky-pla)
+ .stab          0x00003ffc      0x258 contiki-sky.a(contiki-sky-pla)
                                 0x5b8 (size before relaxing)
- .stab          0x000041b8      0x468 contiki-sky.a(button-sensor.o)
+ .stab          0x00004254      0x468 contiki-sky.a(button-sensor.o)
                                 0x7d4 (size before relaxing)
- .stab          0x00004620      0x624 contiki-sky.a(ds2411.o)
+ .stab          0x000046bc      0x624 contiki-sky.a(ds2411.o)
                                 0xb40 (size before relaxing)
- .stab          0x00004c44      0xbac contiki-sky.a(xmem.o)
+ .stab          0x00004ce0      0xbac contiki-sky.a(xmem.o)
                                 0xf60 (size before relaxing)
- .stab          0x000057f0      0x2b8 contiki-sky.a(node-id.o)
+ .stab          0x0000588c      0x2b8 contiki-sky.a(node-id.o)
                                 0x4e0 (size before relaxing)
- .stab          0x00005aa8      0x654 contiki-sky.a(sensors.o)
+ .stab          0x00005b44      0x654 contiki-sky.a(sensors.o)
                                 0xb70 (size before relaxing)
- .stab          0x000060fc     0x28bc contiki-sky.a(cc2420.o)
+ .stab          0x00006198     0x28bc contiki-sky.a(cc2420.o)
                                0x2fe8 (size before relaxing)
- .stab          0x000089b8      0x630 contiki-sky.a(cc2420-arch.o)
+ .stab          0x00008a54      0x630 contiki-sky.a(cc2420-arch.o)
                                0x1734 (size before relaxing)
- .stab          0x00008fe8      0x60c contiki-sky.a(uart1.o)
+ .stab          0x00009084      0x60c contiki-sky.a(uart1.o)
                                 0x960 (size before relaxing)
- .stab          0x000095f4      0x234 contiki-sky.a(uart1-putchar.o)
+ .stab          0x00009690      0x234 contiki-sky.a(uart1-putchar.o)
                                 0x588 (size before relaxing)
- .stab          0x00009828      0x744 contiki-sky.a(msp430.o)
+ .stab          0x000098c4      0x744 contiki-sky.a(msp430.o)
                                 0xa98 (size before relaxing)
- .stab          0x00009f6c      0x948 contiki-sky.a(clock.o)
+ .stab          0x0000a008      0x948 contiki-sky.a(clock.o)
                                 0xc9c (size before relaxing)
- .stab          0x0000a8b4      0x5dc contiki-sky.a(leds.o)
+ .stab          0x0000a950      0x5dc contiki-sky.a(leds.o)
                                 0x828 (size before relaxing)
- .stab          0x0000ae90      0x3a8 contiki-sky.a(leds-arch.o)
+ .stab          0x0000af2c      0x3a8 contiki-sky.a(leds-arch.o)
                                 0x6fc (size before relaxing)
- .stab          0x0000b238      0x3fc contiki-sky.a(watchdog.o)
+ .stab          0x0000b2d4      0x3fc contiki-sky.a(watchdog.o)
                                 0x750 (size before relaxing)
- .stab          0x0000b634      0x3cc contiki-sky.a(rtimer-arch.o)
+ .stab          0x0000b6d0      0x3cc contiki-sky.a(rtimer-arch.o)
                                 0x720 (size before relaxing)
- .stab          0x0000ba00      0x294 contiki-sky.a(autostart.o)
+ .stab          0x0000ba9c      0x294 contiki-sky.a(autostart.o)
                                 0x534 (size before relaxing)
- .stab          0x0000bc94      0x858 contiki-sky.a(ctimer.o)
+ .stab          0x0000bd30      0x858 contiki-sky.a(ctimer.o)
                                 0xbc4 (size before relaxing)
- .stab          0x0000c4ec      0x474 contiki-sky.a(energest.o)
+ .stab          0x0000c588      0x474 contiki-sky.a(energest.o)
                                 0x6fc (size before relaxing)
- .stab          0x0000c960      0xabc contiki-sky.a(etimer.o)
+ .stab          0x0000c9fc      0xabc contiki-sky.a(etimer.o)
                                 0xd8c (size before relaxing)
- .stab          0x0000d41c      0xba0 contiki-sky.a(process.o)
+ .stab          0x0000d4b8      0xba0 contiki-sky.a(process.o)
                                0x1038 (size before relaxing)
- .stab          0x0000dfbc      0x3d8 contiki-sky.a(rtimer.o)
+ .stab          0x0000e058      0x3d8 contiki-sky.a(rtimer.o)
                                 0x6c0 (size before relaxing)
- .stab          0x0000e394      0x354 contiki-sky.a(timer.o)
+ .stab          0x0000e430      0x354 contiki-sky.a(timer.o)
                                 0x594 (size before relaxing)
- .stab          0x0000e6e8      0x534 contiki-sky.a(serial-line.o)
+ .stab          0x0000e784      0x534 contiki-sky.a(serial-line.o)
                                 0xa50 (size before relaxing)
- .stab          0x0000ec1c      0x7f8 contiki-sky.a(list.o)
+ .stab          0x0000ecb8      0x7f8 contiki-sky.a(list.o)
                                 0x804 (size before relaxing)
- .stab          0x0000f414      0x228 contiki-sky.a(random.o)
+ .stab          0x0000f4b0      0x228 contiki-sky.a(random.o)
                                 0x624 (size before relaxing)
- .stab          0x0000f63c      0x3fc contiki-sky.a(ringbuf.o)
+ .stab          0x0000f6d8      0x3fc contiki-sky.a(ringbuf.o)
                                 0x63c (size before relaxing)
- .stab          0x0000fa38     0x1f44 contiki-sky.a(sicslowpan.o)
+ .stab          0x0000fad4     0x1f44 contiki-sky.a(sicslowpan.o)
                                0x2910 (size before relaxing)
- .stab          0x0001197c     0x16bc contiki-sky.a(uip6.o)
+ .stab          0x00011a18     0x16bc contiki-sky.a(uip6.o)
                                0x22f8 (size before relaxing)
- .stab          0x00013038     0x1434 contiki-sky.a(uip-ds6.o)
+ .stab          0x000130d4     0x1434 contiki-sky.a(uip-ds6.o)
                                0x210c (size before relaxing)
- .stab          0x0001446c      0xc9c contiki-sky.a(uip-ds6-nbr.o)
+ .stab          0x00014508      0xc9c contiki-sky.a(uip-ds6-nbr.o)
                                0x15a8 (size before relaxing)
- .stab          0x00015108     0x132c contiki-sky.a(uip-ds6-route.o)
+ .stab          0x000151a4     0x132c contiki-sky.a(uip-ds6-route.o)
                                0x1f44 (size before relaxing)
- .stab          0x00016434      0xc0c contiki-sky.a(uip-icmp6.o)
+ .stab          0x000164d0      0xc0c contiki-sky.a(uip-icmp6.o)
                                0x1908 (size before relaxing)
- .stab          0x00017040      0x5ac contiki-sky.a(uip-nd6.o)
+ .stab          0x000170dc      0x5ac contiki-sky.a(uip-nd6.o)
                                0x1218 (size before relaxing)
- .stab          0x000175ec      0xda4 contiki-sky.a(tcpip.o)
+ .stab          0x00017688      0xda4 contiki-sky.a(tcpip.o)
                                0x20b8 (size before relaxing)
- .stab          0x00018390      0x3d8 contiki-sky.a(uip-debug.o)
+ .stab          0x0001842c      0x3d8 contiki-sky.a(uip-debug.o)
                                 0xbac (size before relaxing)
- .stab          0x00018768      0xb4c contiki-sky.a(rpl.o)
+ .stab          0x00018804      0xb4c contiki-sky.a(rpl.o)
                                0x1968 (size before relaxing)
- .stab          0x000192b4     0x36f0 contiki-sky.a(rpl-dag.o)
-                               0x43a4 (size before relaxing)
- .stab          0x0001c9a4      0xa38 contiki-sky.a(rpl-ext-header.)
+ .stab          0x00019350     0x372c contiki-sky.a(rpl-dag.o)
+                               0x43e0 (size before relaxing)
+ .stab          0x0001ca7c      0xa38 contiki-sky.a(rpl-ext-header.)
                                0x1848 (size before relaxing)
- .stab          0x0001d3dc     0x1aa0 contiki-sky.a(rpl-icmp6.o)
+ .stab          0x0001d4b4     0x1aa0 contiki-sky.a(rpl-icmp6.o)
                                0x28f8 (size before relaxing)
- .stab          0x0001ee7c      0xac8 contiki-sky.a(rpl-mrhof.o)
-                               0x189c (size before relaxing)
- .stab          0x0001f944      0xfc0 contiki-sky.a(rpl-timers.o)
+ .stab          0x0001ef54      0xab0 contiki-sky.a(rpl-mrhof.o)
+                               0x1884 (size before relaxing)
+ .stab          0x0001fa04      0xfc0 contiki-sky.a(rpl-timers.o)
                                0x1d94 (size before relaxing)
- .stab          0x00020904     0x11e8 contiki-sky.a(csma.o)
+ .stab          0x000209c4     0x11e8 contiki-sky.a(csma.o)
                                0x19b0 (size before relaxing)
- .stab          0x00021aec      0x90c contiki-sky.a(framer-802154.o)
+ .stab          0x00021bac      0x90c contiki-sky.a(framer-802154.o)
                                 0xf18 (size before relaxing)
- .stab          0x000223f8      0x1f8 contiki-sky.a(mac.o)
+ .stab          0x000224b8      0x1f8 contiki-sky.a(mac.o)
                                 0x4ec (size before relaxing)
- .stab          0x000225f0      0x2c4 contiki-sky.a(linkaddr.o)
+ .stab          0x000226b0      0x2c4 contiki-sky.a(linkaddr.o)
                                 0x6c0 (size before relaxing)
- .stab          0x000228b4      0x7d4 contiki-sky.a(link-stats.o)
+ .stab          0x00022974      0x7d4 contiki-sky.a(link-stats.o)
                                0x11a0 (size before relaxing)
- .stab          0x00023088      0xfd8 contiki-sky.a(nbr-table.o)
+ .stab          0x00023148      0xfd8 contiki-sky.a(nbr-table.o)
                                0x1944 (size before relaxing)
- .stab          0x00024060      0xc18 contiki-sky.a(packetbuf.o)
+ .stab          0x00024120      0xc18 contiki-sky.a(packetbuf.o)
                                0x1d4c (size before relaxing)
- .stab          0x00024c78      0xaa4 contiki-sky.a(queuebuf.o)
+ .stab          0x00024d38      0xaa4 contiki-sky.a(queuebuf.o)
                                0x1bc0 (size before relaxing)
- .stab          0x0002571c     0x1734 contiki-sky.a(contikimac.o)
+ .stab          0x000257dc     0x1734 contiki-sky.a(contikimac.o)
                                0x22d4 (size before relaxing)
- .stab          0x00026e50      0x3c0 contiki-sky.a(nullsec.o)
+ .stab          0x00026f10      0x3c0 contiki-sky.a(nullsec.o)
                                 0xcf0 (size before relaxing)
- .stab          0x00027210      0x204 contiki-sky.a(spi.o)
+ .stab          0x000272d0      0x204 contiki-sky.a(spi.o)
                                 0x42c (size before relaxing)
- .stab          0x00027414      0x51c contiki-sky.a(compower.o)
+ .stab          0x000274d4      0x51c contiki-sky.a(compower.o)
                                 0xd20 (size before relaxing)
- .stab          0x00027930      0x3c0 contiki-sky.a(stimer.o)
+ .stab          0x000279f0      0x3c0 contiki-sky.a(stimer.o)
                                 0x600 (size before relaxing)
- .stab          0x00027cf0      0x5c4 contiki-sky.a(memb.o)
+ .stab          0x00027db0      0x5c4 contiki-sky.a(memb.o)
                                 0xaf8 (size before relaxing)
- .stab          0x000282b4      0x96c contiki-sky.a(rpl-nbr-policy.)
+ .stab          0x00028374      0x96c contiki-sky.a(rpl-nbr-policy.)
                                0x1734 (size before relaxing)
- .stab          0x00028c20      0xffc contiki-sky.a(frame802154.o)
+ .stab          0x00028ce0      0xffc contiki-sky.a(frame802154.o)
                                0x17e8 (size before relaxing)
- .stab          0x00029c1c      0x678 contiki-sky.a(mac-sequence.o)
+ .stab          0x00029cdc      0x678 contiki-sky.a(mac-sequence.o)
                                0x17ac (size before relaxing)
 
-.stabstr        0x00000000    0x1f591
+.stabstr        0x00000000    0x1f5e9
  *(.stabstr)
- .stabstr       0x00000000    0x1f591 udp-sink.co
+ .stabstr       0x00000000    0x1f5e9 udp-sink.co
 
 .stab.excl
  *(.stab.excl)
@@ -2655,6 +2655,6 @@ LOAD /usr/lib/gcc/msp430/4.6.3/mmpy-16/libcrt0.a
  *(.debug_ranges)
  .debug_ranges  0x00000000       0x18 /usr/lib/gcc/msp430/4.6.3/../../../../msp430/lib/mmpy-16/libc.a(vuprintf.o)
                 0x00003900                PROVIDE (__stack, (ORIGIN (ram) + 0x2800))
-                0x0000f26e                PROVIDE (__data_start_rom, _etext)
-                0x0000f378                PROVIDE (__data_end_rom, (_etext + SIZEOF (.data)))
+                0x0000f29a                PROVIDE (__data_start_rom, _etext)
+                0x0000f3a4                PROVIDE (__data_end_rom, (_etext + SIZEOF (.data)))
 OUTPUT(udp-sink.sky elf32-msp430)

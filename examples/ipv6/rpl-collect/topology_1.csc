@@ -444,7 +444,7 @@
   <plugin>
     org.contikios.cooja.plugins.SimControl
     <width>280</width>
-    <z>4</z>
+    <z>0</z>
     <height>160</height>
     <location_x>400</location_x>
     <location_y>0</location_y>
@@ -458,7 +458,7 @@
       <viewport>1.4562289562289563 0.0 0.0 1.4562289562289563 121.95833333333339 96.30976430976432</viewport>
     </plugin_config>
     <width>400</width>
-    <z>0</z>
+    <z>2</z>
     <height>400</height>
     <location_x>1</location_x>
     <location_y>1</location_y>
@@ -471,7 +471,7 @@
       <coloring />
     </plugin_config>
     <width>973</width>
-    <z>3</z>
+    <z>5</z>
     <height>240</height>
     <location_x>400</location_x>
     <location_y>160</location_y>
@@ -506,7 +506,7 @@
       <zoomfactor>500.0</zoomfactor>
     </plugin_config>
     <width>1373</width>
-    <z>2</z>
+    <z>4</z>
     <height>166</height>
     <location_x>0</location_x>
     <location_y>392</location_y>
@@ -518,10 +518,19 @@
       <decorations>true</decorations>
     </plugin_config>
     <width>693</width>
-    <z>1</z>
+    <z>3</z>
     <height>160</height>
     <location_x>680</location_x>
     <location_y>0</location_y>
+  </plugin>
+  <plugin>
+    org.contikios.cooja.plugins.collectview.CollectView
+    <mote_arg>0</mote_arg>
+    <width>233</width>
+    <z>1</z>
+    <height>72</height>
+    <location_x>31</location_x>
+    <location_y>31</location_y>
   </plugin>
 </simconf>
 

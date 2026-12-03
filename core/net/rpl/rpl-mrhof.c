@@ -30,7 +30,7 @@
  * in order to switch preferred parent. Default in RFC6719: 192, eq ETX of 1.5.
  * We use a more aggressive setting: 96, eq ETX of 0.75.
  */
-#define PARENT_SWITCH_THRESHOLD 96 /* Eq ETX of 0.75 */
+#define PARENT_SWITCH_THRESHOLD 50 /* Eq ETX of 0.75 */
 #else /* !RPL_MRHOF_SQUARED_ETX */
 #define MAX_LINK_METRIC     2048 /* Eq ETX of 4 */
 #define PARENT_SWITCH_THRESHOLD 160 /* Eq ETX of 1.25 (results in a churn comparable
@@ -38,7 +38,7 @@ to the threshold of 96 in the non-squared case) */
 #endif /* !RPL_MRHOF_SQUARED_ETX */
 
 /* Reject parents that have a higher path cost than the following. */
-#define MAX_PATH_COST      32768   /* Eq path ETX of 256 */
+#define MAX_PATH_COST      2176   /* Eq path ETX of 256 */
 
 /*---------------------ADDITION PART------------------------------------------*/
 /* All values below can be overridden from project-conf.h */
@@ -55,24 +55,24 @@ to the threshold of 96 in the non-squared case) */
 #endif
 
 #ifndef NORM_SWITCH
-#define NORM_SWITCH (((long)W_ETX * ETX_K * PARENT_SWITCH_THRESHOLD) / 100L)        
+#define NORM_SWITCH  50  
 #endif
 
 #ifndef W_ETX
-#define W_ETX    20U
+#define W_ETX    50U
 #endif
 #ifndef W_QUEUE
-#define W_QUEUE  60U
+#define W_QUEUE  0U
 #endif
 #ifndef W_RANK
-#define W_RANK   20U
+#define W_RANK   50U
 #endif
 
 #define ETX_MAX    1024U    
-#define RANK_MAX   31744U    
+#define RANK_MAX   2176U    
 #define LOSS_MAX   128U 
 
-#define NORM_G     31744U
+#define NORM_G     2176U
 
 #define ETX_K      (NORM_G / ETX_MAX)   
 #define RANK_K     (NORM_G / RANK_MAX)  
@@ -124,15 +124,6 @@ parent_link_metric(rpl_parent_t *p)
     if(ll != NULL && ll->u8[LINKADDR_SIZE - 1] == BIAS_NODE+1) {
       m += BIAS_ETX;
     }
-     ll = rpl_get_parent_lladdr(p);
-    if(ll != NULL && ll->u8[LINKADDR_SIZE - 1] == BIAS_NODE+2) {
-      m += BIAS_ETX;
-    }
-	ll = rpl_get_parent_lladdr(p);
-    if(ll != NULL && ll->u8[LINKADDR_SIZE - 1] == BIAS_NODE+3) {
-      m += BIAS_ETX;
-    }
-
     /*------------------------------------------------------------------------*/
     return (uint16_t)MIN(m, 0xffff);
   }
@@ -174,7 +165,7 @@ parent_combined_cost(rpl_parent_t *p)
 {
   uint32_t etx_n  = (uint32_t)parent_link_metric(p) * ETX_K;
   uint32_t rank_n = (uint32_t)p->rank * RANK_K;
-  uint32_t loss_n = ((uint32_t)p->queue * LOSS_K) / 255U * 128U;
+  uint32_t loss_n = ((uint32_t)p->queue * LOSS_K*128U) / 255U;
 
   return (int32_t)((W_ETX * etx_n + W_QUEUE * loss_n + W_RANK * rank_n) / 100U);
 }
@@ -233,8 +224,8 @@ best_parent(rpl_parent_t *p1, rpl_parent_t *p2)
   }
 
   dag = p1->dag; /* Both parents are in the same DAG. */
-  p1_cost = parent_combined_cost(p1);
-  p2_cost = parent_combined_cost(p2);
+  p1_cost = parent_path_cost(p1);
+  p2_cost = parent_path_cost(p2);
 
   /* Maintain stability of the preferred parent in case of similar costs. */
   if(p1 == dag->preferred_parent || p2 == dag->preferred_parent) {
@@ -335,4 +326,7 @@ rpl_of_t rpl_mrhof = {
 /*----------------------------------ADDITION--------------------------------*/
 int32_t rpl_combined_cost(rpl_parent_t *p) { 
 	return parent_combined_cost(p);
+ }
+int16_t rpl_path_cost(rpl_parent_t *p) { 
+	return parent_path_cost(p);
  }
