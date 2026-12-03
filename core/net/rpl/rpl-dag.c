@@ -696,7 +696,7 @@ rpl_add_parent(rpl_dag_t *dag, rpl_dio_t *dio, uip_ipaddr_t *addr)
     } else {
       p->dag = dag;
       p->rank = dio->rank;
-      p->queue = (uint16_t)dio->queue * 16;
+      p->queue = (uint16_t)dio->queue;
       p->dtsn = dio->dtsn;
 #if RPL_WITH_MC
       memcpy(&p->mc, &dio->mc, sizeof(p->mc));
@@ -1212,7 +1212,7 @@ rpl_add_dag(uip_ipaddr_t *from, rpl_dio_t *dio)
     }
   }
   p->rank = dio->rank;
-  p->queue = (uint16_t)dio->queue * 16;
+  p->queue = (uint16_t)dio->queue;
   /* Determine the objective function by using the
      objective code point of the DIO. */
   of = rpl_find_of(dio->ocp);
@@ -1578,7 +1578,7 @@ rpl_process_dio(uip_ipaddr_t *from, rpl_dio_t *dio)
   }
   p->rank = dio->rank;
 /*---------------------ADDITION PART------------------------------------------*/
-  p->queue = (p->queue + (uint16_t)dio->queue * 16) / 2;
+  p->queue = (p->queue + (uint16_t)dio->queue) / 2;
 //  printf("DIORX %u %u\n", from->u8[15], dio->queue);
 /*---------------------------------------------------------------------------*/
   if(dio->rank == INFINITE_RANK && p == dag->preferred_parent) {
