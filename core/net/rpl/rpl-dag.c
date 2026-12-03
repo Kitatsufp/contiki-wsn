@@ -1578,7 +1578,9 @@ rpl_process_dio(uip_ipaddr_t *from, rpl_dio_t *dio)
   }
   p->rank = dio->rank;
 /*---------------------ADDITION PART------------------------------------------*/
-  p->queue = (p->queue + (uint16_t)dio->queue) / 2;
+  uint16_t s = dio->queue;
+  p->queue = (s > p->queue) ? (p->queue + s + 1) / 2
+                            : (p->queue + s) / 2;
 //  printf("DIORX %u %u\n", from->u8[15], dio->queue);
 /*---------------------------------------------------------------------------*/
   if(dio->rank == INFINITE_RANK && p == dag->preferred_parent) {
