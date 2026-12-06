@@ -128,6 +128,7 @@ guess_etx_from_rssi(const struct link_stats *stats)
 }
 /*---------------------------------------------------------------------------*/
 /* Packet sent callback. Updates stats for transmissions to lladdr */
+/*
 void
 link_stats_packet_sent(const linkaddr_t *lladdr, int status, int numtx)
 {
@@ -163,7 +164,60 @@ link_stats_packet_sent(const linkaddr_t *lladdr, int status, int numtx)
   /* Compute EWMA and update ETX */
   stats->etx = ((uint32_t)stats->etx * (EWMA_SCALE - ewma_alpha) +
       (uint32_t)packet_etx * ewma_alpha) / EWMA_SCALE;
+} */
+
+void
+link_stats_packet_sent(const linkaddr_t *lladdr, int status, int numtx)
+{
+  struct link_stats *stats;
+  uint16_t packet_etx;
+  uint8_t ewma_alpha;
+  uint16_t old_etx;                                                   /* THEM */
+  unsigned dst = (lladdr != NULL) ? lladdr->u8[LINKADDR_SIZE - 1] : 0; /* THEM */
+
+  if(status != MAC_TX_OK && status != MAC_TX_NOACK) {
+    /* THEM: lan bi bo qua, khong phat ETX */
+    printf("TXL to %u st %d try %d IGNORED\n", dst, status, numtx);
+    return;
+  }
+
+  stats = nbr_table_get_from_lladdr(link_stats, lladdr);
+  if(stats == NULL) {
+    /* Add the neighbor */
+    stats = nbr_table_add_lladdr(link_stats, lladdr, NBR_TABLE_REASON_LINK_STATS, NULL);
+    if(stats != NULL) {
+      stats->etx = LINK_STATS_INIT_ETX(stats);
+    } else {
+      return; /* No space left, return */
+    }
+  }
+
+  old_etx = stats->etx;                                               /* THEM */
+
+  /* Update last timestamp and freshness */
+  stats->last_tx_time = clock_time();
+  stats->freshness = MIN(stats->freshness + numtx, FRESHNESS_MAX);
+
+  /* ETX used for this update */
+  packet_etx = ((status == MAC_TX_NOACK) ? ETX_NOACK_PENALTY : numtx) * ETX_DIVISOR;
+  /* ETX alpha used for this update */
+  ewma_alpha = link_stats_is_fresh(stats) ? EWMA_ALPHA : EWMA_BOOTSTRAP_ALPHA;
+
+  /* Compute EWMA and update ETX */
+  stats->etx = ((uint32_t)stats->etx * (EWMA_SCALE - ewma_alpha) +
+      (uint32_t)packet_etx * ewma_alpha) / EWMA_SCALE;
+
+  /* THEM: ket qua tung goi */
+  printf("TXL to %u %s try %d pen %u etx %u.%02u->%u.%02u a%u\n",
+         dst, (status == MAC_TX_OK) ? "OK" : "NOACK", numtx,
+         (unsigned)(packet_etx / ETX_DIVISOR),
+         (unsigned)(old_etx / ETX_DIVISOR),
+         (unsigned)(((uint32_t)(old_etx % ETX_DIVISOR) * 100UL) / ETX_DIVISOR),
+         (unsigned)(stats->etx / ETX_DIVISOR),
+         (unsigned)(((uint32_t)(stats->etx % ETX_DIVISOR) * 100UL) / ETX_DIVISOR),
+         (unsigned)ewma_alpha);
 }
+  
 /*---------------------------------------------------------------------------*/
 /* Packet input callback. Updates statistics for receptions on a given link */
 void
