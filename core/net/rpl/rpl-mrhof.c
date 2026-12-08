@@ -208,8 +208,9 @@ static rpl_parent_t *
 best_parent(rpl_parent_t *p1, rpl_parent_t *p2)
 {
   rpl_dag_t *dag;
-  int32_t p1_cost;          /* int32_t so that cost - threshold cannot wrap */
+  int32_t p1_cost;
   int32_t p2_cost;
+  int32_t switch_threshold;
   int p1_is_acceptable;
   int p2_is_acceptable;
 
@@ -223,14 +224,20 @@ best_parent(rpl_parent_t *p1, rpl_parent_t *p2)
     return p1_is_acceptable ? p1 : NULL;
   }
 
-  dag = p1->dag; /* Both parents are in the same DAG. */
+  dag = p1->dag;
+#if RPL_MY_ALGO
   p1_cost = parent_combined_cost(p1);
   p2_cost = parent_combined_cost(p2);
+  switch_threshold = NORM_SWITCH;
+#else
+  p1_cost = parent_path_cost(p1);
+  p2_cost = parent_path_cost(p2);
+  switch_threshold = PARENT_SWITCH_THRESHOLD;
+#endif
 
-  /* Maintain stability of the preferred parent in case of similar costs. */
   if(p1 == dag->preferred_parent || p2 == dag->preferred_parent) {
-    if(p1_cost < p2_cost + NORM_SWITCH &&
-       p1_cost > p2_cost - NORM_SWITCH) {
+    if(p1_cost < p2_cost + switch_threshold &&
+       p1_cost > p2_cost - switch_threshold) {
       return dag->preferred_parent;
     }
   }
