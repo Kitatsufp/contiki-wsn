@@ -41,7 +41,10 @@
 #include "dev/serial-line.h"
 #include "dev/leds.h"
 #include "collect-common.h"
+#include "net/link-stats.h"
+#include "net/rpl/rpl-private.h"
 
+#include "net/rpl/rpl.h"
 #include <stdio.h>
 #include <string.h>
 #include <ctype.h>
@@ -52,7 +55,11 @@
 #define RANDWAIT (PERIOD)
 
 #ifndef WARMUP_TIME
-#define WARMUP_TIME  300
+#define WARMUP_TIME  60
+#endif
+
+#ifndef SETTLE_TIME
+#define SETTLE_TIME  60
 #endif
 
 static unsigned long time_offset;
@@ -75,6 +82,20 @@ get_node_period(void)
     return 60;
   default:
     return PERIOD;
+  }
+}
+/*---------------------------------------------------------------------------*/
+static void
+warmup_reset_network(void)
+{
+  rpl_dag_t *dag;
+
+  link_stats_reset_all();
+
+  dag = rpl_get_any_dag();
+  if(dag != NULL && dag->instance != NULL &&
+     dag->rank == ROOT_RANK(dag->instance)) {
+    rpl_repair_root(dag->instance->instance_id);
   }
 }
 /*---------------------------------------------------------------------------*/
@@ -132,12 +153,13 @@ collect_common_recv(const linkaddr_t *originator, uint8_t seqno, uint8_t hops,
 /*---------------------------------------------------------------------------*/
 PROCESS_THREAD(collect_common_process, ev, data)
 {
-  static struct etimer period_timer, wait_timer, warmup_timer;
+  static struct etimer period_timer, wait_timer, warmup_timer, settle_timer;
   PROCESS_BEGIN();
 
   collect_common_net_init();
   node_period = get_node_period();
   etimer_set(&warmup_timer, CLOCK_SECOND * WARMUP_TIME);
+  printf("WARMUP start, %d s\n", WARMUP_TIME);
   etimer_set(&period_timer, CLOCK_SECOND * node_period);
   while(1) {
     PROCESS_WAIT_EVENT();
@@ -168,7 +190,7 @@ PROCESS_THREAD(collect_common_process, ev, data)
           printf("mac: turned MAC off (keeping radio on): %s\n",
                  NETSTACK_RDC.name);
         } else {
-	NETSTACK_RDC.on();
+          NETSTACK_RDC.on();
           printf("mac: turned MAC on: %s\n", NETSTACK_RDC.name);
         }
 
@@ -180,10 +202,14 @@ PROCESS_THREAD(collect_common_process, ev, data)
         printf("unhandled command: %s\n", line);
       }
     }
-	if(ev == PROCESS_EVENT_TIMER) {
+    if(ev == PROCESS_EVENT_TIMER) {
       if(data == &warmup_timer) {
+        warmup_reset_network();
+        etimer_set(&settle_timer, CLOCK_SECOND * SETTLE_TIME);
+        printf("WARMUP done at %lu s, reset\n", clock_seconds());
+      } else if(data == &settle_timer) {
         warmed_up = 1;
-        printf("WARMUP done at %lu s\n", clock_seconds());
+        printf("SETTLE done at %lu s\n", clock_seconds());
       } else if(data == &period_timer) {
         etimer_reset(&period_timer);
         etimer_set(&wait_timer, random_rand() % (CLOCK_SECOND * node_period));
@@ -199,4 +225,3 @@ PROCESS_THREAD(collect_common_process, ev, data)
   PROCESS_END();
 }
 /*---------------------------------------------------------------------------*/
-

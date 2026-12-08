@@ -196,7 +196,7 @@ collect_common_send(void)
        			e / 128, (unsigned)(((e % 128) * 100UL) / 128),
       			(unsigned)p->rank,
        			(unsigned)p->queue,
-       			(long)rpl_path_cost(p),
+       			(long)rpl_combined_cost(p),
        			rpl_parent_is_fresh(p),
        			(p == preferred_parent) ? " *" : "",
        			(p == best) ? " <best" : "");

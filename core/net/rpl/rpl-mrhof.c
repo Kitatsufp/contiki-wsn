@@ -59,7 +59,7 @@ to the threshold of 96 in the non-squared case) */
 #endif
 
 #ifndef W_ETX
-#define W_ETX    50U
+#define W_ETX    20U
 #endif
 #ifndef W_QUEUE
 #define W_QUEUE  0U
@@ -224,8 +224,8 @@ best_parent(rpl_parent_t *p1, rpl_parent_t *p2)
   }
 
   dag = p1->dag; /* Both parents are in the same DAG. */
-  p1_cost = parent_path_cost(p1);
-  p2_cost = parent_path_cost(p2);
+  p1_cost = parent_combined_cost(p1);
+  p2_cost = parent_combined_cost(p2);
 
   /* Maintain stability of the preferred parent in case of similar costs. */
   if(p1 == dag->preferred_parent || p2 == dag->preferred_parent) {

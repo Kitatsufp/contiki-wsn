@@ -63,7 +63,7 @@
 /* Number of Tx used to update the ETX EWMA in case of no-ACK */
 #define ETX_NOACK_PENALTY                   10
 /* Initial ETX value */
-#define ETX_INIT                             2
+#define ETX_INIT                             1
 
 /* Per-neighbor link statistics table */
 NBR_TABLE(struct link_stats, link_stats);
@@ -210,6 +210,19 @@ periodic(void *ptr)
   ctimer_reset(&periodic_timer);
   for(stats = nbr_table_head(link_stats); stats != NULL; stats = nbr_table_next(link_stats, stats)) {
     stats->freshness >>= 1;
+  }
+}
+/*---------------------------------------------------------------------------*/
+void
+link_stats_reset_all(void)
+{
+  struct link_stats *stats;
+  for(stats = nbr_table_head(link_stats); stats != NULL;
+      stats = nbr_table_next(link_stats, stats)) {
+    stats->etx = LINK_STATS_INIT_ETX(stats);
+    stats->freshness = 0;
+    stats->last_tx_time = 0;
+    /* giữ nguyên rssi: đó là thông tin về hàng xóm, không phải phạt */
   }
 }
 /*---------------------------------------------------------------------------*/
