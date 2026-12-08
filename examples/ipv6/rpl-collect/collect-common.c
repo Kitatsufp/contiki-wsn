@@ -91,7 +91,7 @@ warmup_reset_network(void)
   rpl_dag_t *dag;
 
   link_stats_reset_all();
-
+  link_stats_frozen = 1;
   dag = rpl_get_any_dag();
   if(dag != NULL && dag->instance != NULL &&
      dag->rank == ROOT_RANK(dag->instance)) {
@@ -208,6 +208,8 @@ PROCESS_THREAD(collect_common_process, ev, data)
         etimer_set(&settle_timer, CLOCK_SECOND * SETTLE_TIME);
         printf("WARMUP done at %lu s, reset\n", clock_seconds());
       } else if(data == &settle_timer) {
+        link_stats_frozen = 0;
+        collect_common_reset_counters();
         warmed_up = 1;
         printf("SETTLE done at %lu s\n", clock_seconds());
       } else if(data == &period_timer) {
