@@ -64,7 +64,7 @@
 #define ETX_NOACK_PENALTY                   10
 /* Initial ETX value */
 #define ETX_INIT                             1
-
+uint8_t link_stats_frozen = 0;
 /* Per-neighbor link statistics table */
 NBR_TABLE(struct link_stats, link_stats);
 
@@ -154,7 +154,9 @@ link_stats_packet_sent(const linkaddr_t *lladdr, int status, int numtx)
       return;
     }
   }
-
+  if(link_stats_frozen) {
+    return;
+  }
   old_etx = stats->etx;
 
   stats->last_tx_time = clock_time();
