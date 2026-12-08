@@ -49,6 +49,10 @@ PROCESS(udp_client_process, "UDP client process");
 AUTOSTART_PROCESSES(&udp_client_process, &collect_common_process);
 /*---------------------------------------------------------------------------*/
 void
+collect_common_reset_counters(void)
+{
+}
+void
 collect_common_set_sink(void)
 {
   /* A udp client can never become sink */
@@ -121,6 +125,13 @@ my_parent_switch(rpl_parent_t *old, rpl_parent_t *new)
     printf("PCHG %u -> %u n=%u\n", last_parent_id, id, parent_change_count);
   }
   last_parent_id = id;
+}
+
+void
+collect_common_reset_counters(void)
+{
+  parent_change_count = 0;
+  csma_drop_count = 0;
 }
 /*---------------------ADDITION PART------------------------------------------*/
 static uint16_t
