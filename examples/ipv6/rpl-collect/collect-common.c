@@ -46,13 +46,18 @@
 #include <string.h>
 #include <ctype.h>
 
-static unsigned long time_offset;
-static int send_active = 1;
-
 #ifndef PERIOD
 #define PERIOD  30
 #endif
 #define RANDWAIT (PERIOD)
+
+#ifndef WARMUP_TIME
+#define WARMUP_TIME  300
+#endif
+
+static unsigned long time_offset;
+static int send_active = 1;
+static uint8_t warmed_up = 0;
 
 
 /*---------------------ADDITION PART------------------------------------------*/
@@ -127,11 +132,12 @@ collect_common_recv(const linkaddr_t *originator, uint8_t seqno, uint8_t hops,
 /*---------------------------------------------------------------------------*/
 PROCESS_THREAD(collect_common_process, ev, data)
 {
-  static struct etimer period_timer, wait_timer;
+  static struct etimer period_timer, wait_timer, warmup_timer;
   PROCESS_BEGIN();
 
   collect_common_net_init();
   node_period = get_node_period();
+  etimer_set(&warmup_timer, CLOCK_SECOND * WARMUP_TIME);
   etimer_set(&period_timer, CLOCK_SECOND * node_period);
   while(1) {
     PROCESS_WAIT_EVENT();
@@ -174,12 +180,15 @@ PROCESS_THREAD(collect_common_process, ev, data)
         printf("unhandled command: %s\n", line);
       }
     }
-    if(ev == PROCESS_EVENT_TIMER) {
-      if(data == &period_timer) {
+	if(ev == PROCESS_EVENT_TIMER) {
+      if(data == &warmup_timer) {
+        warmed_up = 1;
+        printf("WARMUP done at %lu s\n", clock_seconds());
+      } else if(data == &period_timer) {
         etimer_reset(&period_timer);
         etimer_set(&wait_timer, random_rand() % (CLOCK_SECOND * node_period));
       } else if(data == &wait_timer) {
-        if(send_active) {
+        if(send_active && warmed_up) {
           /* Time to send the data */
           collect_common_send();
         }
