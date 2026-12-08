@@ -71,6 +71,10 @@ collect_common_set_sink(void)
 }
 /*---------------------------------------------------------------------------*/
 void
+collect_common_set_sink(void)
+{
+/*---------------------------------------------------------------------------*/
+void
 collect_common_net_print(void)
 {
   printf("I am sink!\n");
