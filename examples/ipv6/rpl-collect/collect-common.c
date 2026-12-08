@@ -47,7 +47,7 @@
 #include <ctype.h>
 
 #ifndef PERIOD
-#define PERIOD  30
+#define PERIOD  4
 #endif
 #define RANDWAIT (PERIOD)
 
