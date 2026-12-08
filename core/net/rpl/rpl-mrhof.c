@@ -48,10 +48,10 @@ to the threshold of 96 in the non-squared case) */
  * BIAS_ETX must be larger than PARENT_SWITCH_THRESHOLD (96) to have an effect.
  * Set BIAS_NODE to 0 to switch the bias off (no node has id 0). */
 #ifndef BIAS_NODE
-#define BIAS_NODE  3U
+#define BIAS_NODE  2U
 #endif
 #ifndef BIAS_ETX
-#define BIAS_ETX   0U
+#define BIAS_ETX   50U
 #endif
 
 #ifndef NORM_SWITCH
@@ -118,10 +118,6 @@ parent_link_metric(rpl_parent_t *p)
     /*---------------------ADDITION PART--------------------------------------*/
     ll = rpl_get_parent_lladdr(p);
     if(ll != NULL && ll->u8[LINKADDR_SIZE - 1] == BIAS_NODE) {
-      m += BIAS_ETX;
-    }
-
-    if(ll != NULL && ll->u8[LINKADDR_SIZE - 1] == BIAS_NODE+1) {
       m += BIAS_ETX;
     }
     /*------------------------------------------------------------------------*/

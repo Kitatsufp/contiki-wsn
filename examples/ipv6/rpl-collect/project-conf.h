@@ -72,7 +72,7 @@
 
 /*----------------------EXPERIMENT SWITCHES---------*/
 #ifndef LINK_STATS_FIXED_ETX
-#define LINK_STATS_FIXED_ETX 1
+#define LINK_STATS_FIXED_ETX 0
 #endif
 
 #ifndef RPL_MY_ALGO
@@ -80,13 +80,13 @@
 #endif
 
 #ifndef W_ETX
-#define W_ETX    20U
+#define W_ETX    50U
 #endif
 #ifndef W_QUEUE
-#define W_QUEUE  50U
+#define W_QUEUE  30U
 #endif
 #ifndef W_RANK
-#define W_RANK   50U
+#define W_RANK   20U
 #endif
 /*--------------------------------------------------*/
 

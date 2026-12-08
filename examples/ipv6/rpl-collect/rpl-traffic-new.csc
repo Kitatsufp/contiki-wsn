@@ -336,7 +336,7 @@
   <plugin>
     org.contikios.cooja.plugins.SimControl
     <width>280</width>
-    <z>2</z>
+    <z>3</z>
     <height>160</height>
     <location_x>450</location_x>
     <location_y>-1</location_y>
@@ -346,10 +346,10 @@
     <plugin_config>
       <skin>org.contikios.cooja.plugins.skins.IDVisualizerSkin</skin>
       <skin>org.contikios.cooja.plugins.skins.UDGMVisualizerSkin</skin>
-      <viewport>1.0276893160759002 0.0 0.0 1.0276893160759002 235.043454014309 138.74706264643078</viewport>
+      <viewport>2.131016565814986 0.0 0.0 2.131016565814986 238.55250624407105 78.22270910363885</viewport>
     </plugin_config>
     <width>446</width>
-    <z>0</z>
+    <z>2</z>
     <height>400</height>
     <location_x>1</location_x>
     <location_y>1</location_y>
@@ -357,15 +357,15 @@
   <plugin>
     org.contikios.cooja.plugins.LogListener
     <plugin_config>
-      <filter>ID:5</filter>
+      <filter>ID:10</filter>
       <formatted_time />
       <coloring />
     </plugin_config>
     <width>735</width>
-    <z>1</z>
-    <height>548</height>
-    <location_x>636</location_x>
-    <location_y>109</location_y>
+    <z>0</z>
+    <height>349</height>
+    <location_x>481</location_x>
+    <location_y>160</location_y>
   </plugin>
   <plugin>
     org.contikios.cooja.plugins.TimeLine
@@ -391,7 +391,7 @@
       <zoomfactor>500.0</zoomfactor>
     </plugin_config>
     <width>690</width>
-    <z>4</z>
+    <z>1</z>
     <height>166</height>
     <location_x>0</location_x>
     <location_y>481</location_y>
@@ -412,7 +412,7 @@
     org.contikios.cooja.plugins.collectview.CollectView
     <mote_arg>0</mote_arg>
     <width>233</width>
-    <z>3</z>
+    <z>4</z>
     <height>72</height>
     <location_x>752</location_x>
     <location_y>32</location_y>

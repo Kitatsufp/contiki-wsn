@@ -1,168 +1,185 @@
-[03:50:33 - AWT-EventQueue-0] [Cooja.java:2856] [INFO] - External tools default settings: /external_tools_linux.config
-[03:50:33 - AWT-EventQueue-0] [Cooja.java:2886] [INFO] - External tools user settings: /home/user/.cooja.user.properties
-[03:50:57 - Thread-0] [Simulation.java:421] [INFO] - Simulation random seed: 123456
-[03:50:57 - Thread-0] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sink.sky
-[03:50:58 - Thread-0] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[03:50:58 - Thread-0] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[03:50:58 - Thread-0] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[03:50:58 - Thread-0] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[03:50:58 - Thread-0] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[03:50:58 - Thread-0] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[03:50:58 - Thread-0] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[03:50:58 - Thread-0] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[03:50:58 - Thread-0] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[03:50:58 - Thread-0] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[03:50:59 - Thread-0] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[03:50:59 - Thread-0] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[03:50:59 - Thread-0] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[03:50:59 - Thread-0] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[03:50:59 - Thread-0] [Visualizer.java:256] [INFO] - Registered external visualizer: org.contikios.cooja.plugins.skins.DGRMVisualizerSkin
-[03:50:59 - Thread-0] [TimeLine.java:567] [INFO] - Zoom level: 500.0 microseconds/pixel 
-[03:51:08 - Thread-1] [Simulation.java:421] [INFO] - Simulation random seed: 123456
-[03:51:08 - Thread-1] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sink.sky
-[03:51:08 - Thread-1] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[03:51:08 - Thread-1] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[03:51:08 - Thread-1] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[03:51:09 - Thread-1] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[03:51:09 - Thread-1] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[03:51:09 - Thread-1] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[03:51:09 - Thread-1] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[03:51:09 - Thread-1] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[03:51:09 - Thread-1] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[03:51:09 - Thread-1] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[03:51:09 - Thread-1] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[03:51:09 - Thread-1] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[03:51:09 - Thread-1] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[03:51:09 - Thread-1] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[03:51:09 - Thread-1] [TimeLine.java:567] [INFO] - Zoom level: 500.0 microseconds/pixel 
-[03:51:10 - Thread-2] [Simulation.java:252] [INFO] - Simulation main loop started, system time: 1796698270862
-[03:52:10 - Thread-2] [Simulation.java:311] [INFO] - Simulation main loop stopped, system time: 1796698330449	Duration: 59587 ms	Simulated time 116748 ms	Ratio 1.9592864215348986
-[03:54:46 - Thread-3] [Simulation.java:421] [INFO] - Simulation random seed: 123456
-[03:54:46 - Thread-3] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sink.sky
-[03:54:46 - Thread-3] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[03:54:47 - Thread-3] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[03:54:47 - Thread-3] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[03:54:47 - Thread-3] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[03:54:47 - Thread-3] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[03:54:47 - Thread-3] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[03:54:47 - Thread-3] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[03:54:47 - Thread-3] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[03:54:47 - Thread-3] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[03:54:47 - Thread-3] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[03:54:47 - Thread-3] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[03:54:47 - Thread-3] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[03:54:47 - Thread-3] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[03:54:47 - Thread-3] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[03:54:47 - Thread-3] [TimeLine.java:567] [INFO] - Zoom level: 500.0 microseconds/pixel 
-[03:54:49 - Thread-4] [Simulation.java:252] [INFO] - Simulation main loop started, system time: 1796698489216
-[03:55:10 - Thread-4] [Simulation.java:311] [INFO] - Simulation main loop stopped, system time: 1796698510976	Duration: 21760 ms	Simulated time 35647 ms	Ratio 1.6381893382352941
-[03:56:05 - Thread-5] [Simulation.java:421] [INFO] - Simulation random seed: 123456
-[03:56:05 - Thread-5] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sink.sky
-[03:56:05 - Thread-5] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[03:56:06 - Thread-5] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[03:56:06 - Thread-5] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[03:56:06 - Thread-5] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[03:56:06 - Thread-5] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[03:56:06 - Thread-5] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[03:56:06 - Thread-5] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[03:56:06 - Thread-5] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[03:56:06 - Thread-5] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[03:56:06 - Thread-5] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[03:56:06 - Thread-5] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[03:56:06 - Thread-5] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[03:56:06 - Thread-5] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[03:56:06 - Thread-5] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[03:56:06 - Thread-5] [TimeLine.java:567] [INFO] - Zoom level: 500.0 microseconds/pixel 
-[03:56:07 - Thread-6] [Simulation.java:252] [INFO] - Simulation main loop started, system time: 1796698567763
-[03:56:31 - Thread-6] [Simulation.java:311] [INFO] - Simulation main loop stopped, system time: 1796698591575	Duration: 23812 ms	Simulated time 39417 ms	Ratio 1.6553418444481773
-[03:57:33 - Thread-7] [Simulation.java:252] [INFO] - Simulation main loop started, system time: 1796698653234
-[03:59:29 - Thread-7] [Simulation.java:311] [INFO] - Simulation main loop stopped, system time: 1796698769470	Duration: 116236 ms	Simulated time 304837 ms	Ratio 2.6225695997797582
-[03:59:35 - Thread-8] [Simulation.java:252] [INFO] - Simulation main loop started, system time: 1796698775277
-[03:59:42 - Thread-8] [Simulation.java:311] [INFO] - Simulation main loop stopped, system time: 1796698782030	Duration: 6753 ms	Simulated time 309269 ms	Ratio 45.79727528505849
-[04:02:02 - Thread-9] [Simulation.java:252] [INFO] - Simulation main loop started, system time: 1796698922530
-[04:02:16 - Thread-9] [Simulation.java:311] [INFO] - Simulation main loop stopped, system time: 1796698936023	Duration: 13493 ms	Simulated time 316885 ms	Ratio 23.485140443192766
-[04:05:13 - Thread-10] [AbstractRadioMedium.java:196] [FATAL] - Connection source turned off radio: org.contikios.cooja.mspmote.interfaces.Msp802154Radio@e74627
-[04:05:13 - Thread-10] [AbstractRadioMedium.java:196] [FATAL] - Connection source turned off radio: org.contikios.cooja.mspmote.interfaces.Msp802154Radio@1650c7f
-[04:05:13 - Thread-10] [Simulation.java:421] [INFO] - Simulation random seed: 123456
-[04:05:13 - Thread-10] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sink.sky
-[04:05:14 - Thread-10] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[04:05:14 - Thread-10] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[04:05:14 - Thread-10] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[04:05:14 - Thread-10] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[04:05:14 - Thread-10] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[04:05:14 - Thread-10] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[04:05:14 - Thread-10] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[04:05:14 - Thread-10] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[04:05:14 - Thread-10] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[04:05:14 - Thread-10] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[04:05:14 - Thread-10] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[04:05:14 - Thread-10] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[04:05:14 - Thread-10] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[04:05:14 - Thread-10] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[04:05:15 - Thread-10] [TimeLine.java:567] [INFO] - Zoom level: 500.0 microseconds/pixel 
-[04:05:16 - Thread-11] [Simulation.java:252] [INFO] - Simulation main loop started, system time: 1796699116236
-[04:05:33 - Thread-11] [Simulation.java:311] [INFO] - Simulation main loop stopped, system time: 1796699133802	Duration: 17566 ms	Simulated time 32850 ms	Ratio 1.8700899464875327
-[04:06:33 - Thread-12] [Simulation.java:421] [INFO] - Simulation random seed: 123456
-[04:06:33 - Thread-12] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sink.sky
-[04:06:33 - Thread-12] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[04:06:33 - Thread-12] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[04:06:33 - Thread-12] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[04:06:34 - Thread-12] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[04:06:34 - Thread-12] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[04:06:34 - Thread-12] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[04:06:34 - Thread-12] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[04:06:34 - Thread-12] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[04:06:34 - Thread-12] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[04:06:34 - Thread-12] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[04:06:34 - Thread-12] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[04:06:34 - Thread-12] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[04:06:34 - Thread-12] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[04:06:34 - Thread-12] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[04:06:34 - Thread-12] [TimeLine.java:567] [INFO] - Zoom level: 500.0 microseconds/pixel 
-[04:06:35 - Thread-13] [Simulation.java:252] [INFO] - Simulation main loop started, system time: 1796699195297
-[04:10:21 - Thread-13] [Simulation.java:311] [INFO] - Simulation main loop stopped, system time: 1796699421205	Duration: 225908 ms	Simulated time 298816 ms	Ratio 1.3227331480071534
-[04:17:09 - Thread-14] [Simulation.java:421] [INFO] - Simulation random seed: 123456
-[04:17:09 - Thread-14] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sink.sky
-[04:17:10 - Thread-14] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[04:17:10 - Thread-14] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[04:17:10 - Thread-14] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[04:17:10 - Thread-14] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[04:17:10 - Thread-14] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[04:17:10 - Thread-14] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[04:17:10 - Thread-14] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[04:17:10 - Thread-14] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[04:17:10 - Thread-14] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[04:17:10 - Thread-14] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[04:17:10 - Thread-14] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[04:17:10 - Thread-14] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[04:17:11 - Thread-14] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[04:17:11 - Thread-14] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[04:17:11 - Thread-14] [TimeLine.java:567] [INFO] - Zoom level: 500.0 microseconds/pixel 
-[04:17:12 - Thread-15] [Simulation.java:252] [INFO] - Simulation main loop started, system time: 1796699832682
-[04:18:35 - Thread-15] [Simulation.java:311] [INFO] - Simulation main loop stopped, system time: 1796699915709	Duration: 83027 ms	Simulated time 82996 ms	Ratio 0.9996266274826261
-[04:32:03 - Thread-16] [AbstractRadioMedium.java:196] [FATAL] - Connection source turned off radio: org.contikios.cooja.mspmote.interfaces.Msp802154Radio@cf6e81
-[04:32:03 - Thread-16] [AbstractRadioMedium.java:196] [FATAL] - Connection source turned off radio: org.contikios.cooja.mspmote.interfaces.Msp802154Radio@1d0277a
-[04:32:03 - Thread-16] [AbstractRadioMedium.java:196] [FATAL] - Connection source turned off radio: org.contikios.cooja.mspmote.interfaces.Msp802154Radio@c87759
-[04:32:03 - Thread-16] [Simulation.java:421] [INFO] - Simulation random seed: 123456
-[04:32:03 - Thread-16] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sink.sky
-[04:32:04 - Thread-16] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[04:32:04 - Thread-16] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[04:32:04 - Thread-16] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[04:32:04 - Thread-16] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[04:32:04 - Thread-16] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[04:32:04 - Thread-16] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[04:32:04 - Thread-16] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[04:32:04 - Thread-16] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[04:32:04 - Thread-16] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[04:32:04 - Thread-16] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[04:32:04 - Thread-16] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[04:32:04 - Thread-16] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[04:32:04 - Thread-16] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[04:32:04 - Thread-16] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
-[04:32:04 - Thread-16] [TimeLine.java:567] [INFO] - Zoom level: 500.0 microseconds/pixel 
-[04:32:05 - Thread-17] [Simulation.java:252] [INFO] - Simulation main loop started, system time: 1796700725636
-[04:32:51 - Thread-17] [Simulation.java:311] [INFO] - Simulation main loop stopped, system time: 1796700771422	Duration: 45786 ms	Simulated time 69129 ms	Ratio 1.5098283318044816
-[04:32:53 - Thread-18] [Simulation.java:252] [INFO] - Simulation main loop started, system time: 1796700773690
-[04:33:24 - Thread-18] [Simulation.java:311] [INFO] - Simulation main loop stopped, system time: 1796700804303	Duration: 30613 ms	Simulated time 105042 ms	Ratio 3.4312873615784145
-[04:34:32 - Thread-19] [Simulation.java:252] [INFO] - Simulation main loop started, system time: 1796700872016
-[04:34:51 - Thread-19] [Simulation.java:311] [INFO] - Simulation main loop stopped, system time: 1796700891827	Duration: 19811 ms	Simulated time 124061 ms	Ratio 6.262228055120892
+[15:53:48 - AWT-EventQueue-0] [Cooja.java:2856] [INFO] - External tools default settings: /external_tools_linux.config
+[15:53:48 - AWT-EventQueue-0] [Cooja.java:2886] [INFO] - External tools user settings: /home/user/.cooja.user.properties
+[15:54:10 - Thread-0] [Simulation.java:421] [INFO] - Simulation random seed: 123457
+[15:54:10 - Thread-0] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sink.sky
+[15:54:11 - Thread-0] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:54:11 - Thread-0] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:54:11 - Thread-0] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:54:11 - Thread-0] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:54:11 - Thread-0] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:54:11 - Thread-0] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:54:11 - Thread-0] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:54:11 - Thread-0] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:54:11 - Thread-0] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:54:12 - Thread-0] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:54:12 - Thread-0] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:54:12 - Thread-0] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:54:12 - Thread-0] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:54:12 - Thread-0] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:54:12 - Thread-0] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:54:12 - Thread-0] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:54:12 - Thread-0] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:54:12 - Thread-0] [Visualizer.java:256] [INFO] - Registered external visualizer: org.contikios.cooja.plugins.skins.DGRMVisualizerSkin
+[15:54:13 - Thread-0] [TimeLine.java:567] [INFO] - Zoom level: 500.0 microseconds/pixel 
+[15:54:14 - Thread-0] [ScriptRunner.java:430] [INFO] - Test script deactivated
+[15:54:14 - Thread-0] [LogScriptEngine.java:265] [INFO] - Script timeout in 360000 ms
+[15:54:14 - Thread-0] [ScriptRunner.java:387] [INFO] - Test script activated
+[15:54:19 - Thread-2] [LogScriptEngine.java:309] [INFO] - Test script finished
+[15:54:19 - AWT-EventQueue-0] [ScriptRunner.java:430] [INFO] - Test script deactivated
+[15:54:19 - Thread-3] [Simulation.java:421] [INFO] - Simulation random seed: 123457
+[15:54:19 - Thread-3] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sink.sky
+[15:54:19 - Thread-3] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:54:19 - Thread-3] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:54:19 - Thread-3] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:54:20 - Thread-3] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:54:20 - Thread-3] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:54:20 - Thread-3] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:54:20 - Thread-3] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:54:20 - Thread-3] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:54:20 - Thread-3] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:54:20 - Thread-3] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:54:20 - Thread-3] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:54:20 - Thread-3] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:54:20 - Thread-3] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:54:20 - Thread-3] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:54:20 - Thread-3] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:54:20 - Thread-3] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:54:20 - Thread-3] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:54:21 - Thread-3] [TimeLine.java:567] [INFO] - Zoom level: 500.0 microseconds/pixel 
+[15:54:21 - Thread-3] [ScriptRunner.java:430] [INFO] - Test script deactivated
+[15:54:21 - Thread-3] [LogScriptEngine.java:265] [INFO] - Script timeout in 360000 ms
+[15:54:21 - Thread-3] [ScriptRunner.java:387] [INFO] - Test script activated
+[15:54:22 - Thread-5] [Simulation.java:252] [INFO] - Simulation main loop started, system time: 1796741662313
+[15:54:23 - Thread-4] [LogScriptEngine.java:317] [FATAL] - Script error:
+java.lang.reflect.UndeclaredThrowableException
+	at com.sun.proxy.$Proxy5.run(Unknown Source)
+	at org.contikios.cooja.plugins.LogScriptEngine$4.run(LogScriptEngine.java:300)
+	at java.lang.Thread.run(Thread.java:748)
+Caused by: java.security.PrivilegedActionException: javax.script.ScriptException: sun.org.mozilla.javascript.WrappedException: Wrapped java.io.FileNotFoundException: /home/duc/Downloads/contiki-wsn-main/contiki-wsn-main/examples/ipv6/rpl-collect/runlog/t2_qa_P10_V2_20261208-155423.txt (No such file or directory) (<Unknown source>#15) in <Unknown source> at line number 15
+	at java.security.AccessController.doPrivileged(Native Method)
+	at com.sun.script.util.InterfaceImplementor$InterfaceImplementorInvocationHandler.invoke(InterfaceImplementor.java:67)
+	... 3 more
+Caused by: javax.script.ScriptException: sun.org.mozilla.javascript.WrappedException: Wrapped java.io.FileNotFoundException: /home/duc/Downloads/contiki-wsn-main/contiki-wsn-main/examples/ipv6/rpl-collect/runlog/t2_qa_P10_V2_20261208-155423.txt (No such file or directory) (<Unknown source>#15) in <Unknown source> at line number 15
+	at com.sun.script.javascript.RhinoScriptEngine.invoke(RhinoScriptEngine.java:300)
+	at com.sun.script.javascript.RhinoScriptEngine.invokeFunction(RhinoScriptEngine.java:258)
+	at com.sun.script.util.InterfaceImplementor$InterfaceImplementorInvocationHandler$1.run(InterfaceImplementor.java:70)
+	... 5 more
+Caused by: sun.org.mozilla.javascript.WrappedException: Wrapped java.io.FileNotFoundException: /home/duc/Downloads/contiki-wsn-main/contiki-wsn-main/examples/ipv6/rpl-collect/runlog/t2_qa_P10_V2_20261208-155423.txt (No such file or directory) (<Unknown source>#15)
+	at sun.org.mozilla.javascript.Context.throwAsScriptRuntimeEx(Context.java:1754)
+	at sun.org.mozilla.javascript.MemberBox.newInstance(MemberBox.java:167)
+	at sun.org.mozilla.javascript.NativeJavaClass.constructInternal(NativeJavaClass.java:266)
+	at sun.org.mozilla.javascript.NativeJavaClass.constructSpecific(NativeJavaClass.java:205)
+	at sun.org.mozilla.javascript.NativeJavaClass.construct(NativeJavaClass.java:166)
+	at sun.org.mozilla.javascript.Interpreter.interpretLoop(Interpreter.java:1519)
+	at sun.org.mozilla.javascript.Interpreter.interpret(Interpreter.java:815)
+	at sun.org.mozilla.javascript.InterpretedFunction.call(InterpretedFunction.java:109)
+	at sun.org.mozilla.javascript.ContextFactory.doTopCall(ContextFactory.java:394)
+	at com.sun.script.javascript.RhinoScriptEngine$1.superDoTopCall(RhinoScriptEngine.java:116)
+	at com.sun.script.javascript.RhinoScriptEngine$1.doTopCall(RhinoScriptEngine.java:109)
+	at sun.org.mozilla.javascript.ScriptRuntime.doTopCall(ScriptRuntime.java:3091)
+	at sun.org.mozilla.javascript.InterpretedFunction.call(InterpretedFunction.java:107)
+	at com.sun.script.javascript.RhinoScriptEngine.invoke(RhinoScriptEngine.java:294)
+	... 7 more
+Caused by: java.io.FileNotFoundException: /home/duc/Downloads/contiki-wsn-main/contiki-wsn-main/examples/ipv6/rpl-collect/runlog/t2_qa_P10_V2_20261208-155423.txt (No such file or directory)
+	at java.io.FileOutputStream.open(Native Method)
+	at java.io.FileOutputStream.<init>(FileOutputStream.java:221)
+	at java.io.FileOutputStream.<init>(FileOutputStream.java:110)
+	at java.io.FileWriter.<init>(FileWriter.java:63)
+	at sun.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+	at sun.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:57)
+	at sun.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.lang.reflect.Constructor.newInstance(Constructor.java:526)
+	at sun.org.mozilla.javascript.MemberBox.newInstance(MemberBox.java:159)
+	... 19 more
+[15:54:23 - Thread-5] [Simulation.java:311] [INFO] - Simulation main loop stopped, system time: 1796741663446	Duration: 1133 ms	Simulated time 277 ms	Ratio 0.2444836716681377
+[15:56:02 - AWT-EventQueue-0] [ScriptRunner.java:430] [INFO] - Test script deactivated
+[15:58:05 - Thread-9] [Simulation.java:421] [INFO] - Simulation random seed: 123457
+[15:58:05 - Thread-9] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sink.sky
+[15:58:05 - Thread-9] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:58:05 - Thread-9] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:58:05 - Thread-9] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:58:05 - Thread-9] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:58:05 - Thread-9] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:58:05 - Thread-9] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:58:06 - Thread-9] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:58:06 - Thread-9] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:58:06 - Thread-9] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:58:06 - Thread-9] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:58:06 - Thread-9] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:58:06 - Thread-9] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:58:06 - Thread-9] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:58:06 - Thread-9] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:58:06 - Thread-9] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:58:06 - Thread-9] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:58:06 - Thread-9] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:58:08 - Thread-10] [Simulation.java:421] [INFO] - Simulation random seed: 123457
+[15:58:08 - Thread-10] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sink.sky
+[15:58:08 - Thread-10] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:58:08 - Thread-10] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:58:08 - Thread-10] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:58:08 - Thread-10] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:58:08 - Thread-10] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:58:08 - Thread-10] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:58:08 - Thread-10] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:58:08 - Thread-10] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:58:08 - Thread-10] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:58:09 - Thread-10] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:58:09 - Thread-10] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:58:09 - Thread-10] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:58:09 - Thread-10] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:58:09 - Thread-10] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:58:09 - Thread-10] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:58:09 - Thread-10] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:58:09 - Thread-10] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:58:10 - Thread-11] [Simulation.java:252] [INFO] - Simulation main loop started, system time: 1796741890352
+[15:58:20 - Thread-11] [Simulation.java:311] [INFO] - Simulation main loop stopped, system time: 1796741900606	Duration: 10254 ms	Simulated time 10200 ms	Ratio 0.994733762434172
+[15:59:02 - Thread-12] [AbstractRadioMedium.java:196] [FATAL] - Connection source turned off radio: org.contikios.cooja.mspmote.interfaces.Msp802154Radio@6863a
+[15:59:02 - Thread-12] [AbstractRadioMedium.java:196] [FATAL] - Connection source turned off radio: org.contikios.cooja.mspmote.interfaces.Msp802154Radio@e72a0
+[15:59:02 - Thread-12] [Simulation.java:421] [INFO] - Simulation random seed: 123457
+[15:59:02 - Thread-12] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sink.sky
+[15:59:02 - Thread-12] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:59:02 - Thread-12] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:59:02 - Thread-12] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:59:02 - Thread-12] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:59:02 - Thread-12] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:59:02 - Thread-12] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:59:02 - Thread-12] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:59:03 - Thread-12] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:59:03 - Thread-12] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:59:03 - Thread-12] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:59:03 - Thread-12] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:59:03 - Thread-12] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:59:03 - Thread-12] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:59:03 - Thread-12] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:59:03 - Thread-12] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:59:03 - Thread-12] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:59:03 - Thread-12] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[15:59:05 - Thread-13] [Simulation.java:252] [INFO] - Simulation main loop started, system time: 1796741945106
+[16:03:08 - Thread-13] [Simulation.java:311] [INFO] - Simulation main loop stopped, system time: 1796742188987	Duration: 243881 ms	Simulated time 124473 ms	Ratio 0.5103841627679073
+[16:07:23 - Thread-14] [Simulation.java:252] [INFO] - Simulation main loop started, system time: 1796742443803
+[16:07:47 - Thread-14] [Simulation.java:311] [INFO] - Simulation main loop stopped, system time: 1796742467376	Duration: 23573 ms	Simulated time 131754 ms	Ratio 5.589191023628728
+[16:11:12 - Thread-15] [AbstractRadioMedium.java:196] [FATAL] - Connection source turned off radio: org.contikios.cooja.mspmote.interfaces.Msp802154Radio@aad575
+[16:11:12 - Thread-15] [AbstractRadioMedium.java:196] [FATAL] - Connection source turned off radio: org.contikios.cooja.mspmote.interfaces.Msp802154Radio@1049653
+[16:11:12 - Thread-15] [Simulation.java:421] [INFO] - Simulation random seed: 123457
+[16:11:12 - Thread-15] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sink.sky
+[16:11:12 - Thread-15] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[16:11:12 - Thread-15] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[16:11:12 - Thread-15] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[16:11:12 - Thread-15] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[16:11:12 - Thread-15] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[16:11:13 - Thread-15] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[16:11:13 - Thread-15] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[16:11:13 - Thread-15] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[16:11:13 - Thread-15] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[16:11:13 - Thread-15] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[16:11:13 - Thread-15] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[16:11:13 - Thread-15] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[16:11:13 - Thread-15] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[16:11:13 - Thread-15] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[16:11:13 - Thread-15] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[16:11:13 - Thread-15] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[16:11:13 - Thread-15] [MspMote.java:235] [INFO] - Loading firmware from: /home/user/contiki-3.0/examples/ipv6/rpl-collect/udp-sender.sky
+[16:11:14 - Thread-16] [Simulation.java:252] [INFO] - Simulation main loop started, system time: 1796742674462
+[16:11:48 - Thread-16] [Simulation.java:311] [INFO] - Simulation main loop stopped, system time: 1796742708217	Duration: 33755 ms	Simulated time 19912 ms	Ratio 0.5898977929195675
+[16:13:23 - Thread-17] [Simulation.java:252] [INFO] - Simulation main loop started, system time: 1796742803819
+[16:13:27 - Thread-17] [Simulation.java:311] [INFO] - Simulation main loop stopped, system time: 1796742807800	Duration: 3981 ms	Simulated time 20816 ms	Ratio 5.2288369756342625

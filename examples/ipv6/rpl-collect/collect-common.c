@@ -204,7 +204,7 @@ PROCESS_THREAD(collect_common_process, ev, data)
     }
     if(ev == PROCESS_EVENT_TIMER) {
       if(data == &warmup_timer) {
-        warmup_reset_network();
+      warmup_reset_network();
         etimer_set(&settle_timer, CLOCK_SECOND * SETTLE_TIME);
         printf("WARMUP done at %lu s, reset\n", clock_seconds());
       } else if(data == &settle_timer) {
