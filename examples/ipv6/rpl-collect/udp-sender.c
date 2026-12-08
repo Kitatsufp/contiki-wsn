@@ -52,9 +52,6 @@ void
 collect_common_reset_counters(void)
 {
 }
-void
-collect_common_set_sink(void)
-{
   /* A udp client can never become sink */
 }
 /*---------------------------------------------------------------------------*/
