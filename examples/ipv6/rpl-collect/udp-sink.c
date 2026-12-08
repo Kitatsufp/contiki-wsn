@@ -66,7 +66,7 @@ AUTOSTART_PROCESSES(&udp_server_process,&collect_common_process);
 void my_parent_switch(rpl_parent_t *old, rpl_parent_t *new) { }
 /*---------------------------------------------------------------------------*/
 void
-collect_common_set_sink(void)
+collect_common_reset_counters(void)
 {
 }
 /*---------------------------------------------------------------------------*/
