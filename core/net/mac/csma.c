@@ -414,7 +414,7 @@ send_packet(mac_callback_t sent, void *ptr)
                     (MAX_QUEUED_PACKETS - CSMA_WARN_DEPTH + 1));
     }
     last_arrival_w = w;
-    csma
+    csma_score += w;
 /*---------------------------------------------------------------------------*/
 
   if(!initialized) {
