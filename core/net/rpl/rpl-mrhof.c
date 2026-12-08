@@ -331,9 +331,13 @@ rpl_of_t rpl_mrhof = {
   RPL_OCP_MRHOF
 };
 /*----------------------------------ADDITION--------------------------------*/
-int32_t rpl_combined_cost(rpl_parent_t *p) { 
-	return parent_combined_cost(p);
- }
+int32_t rpl_combined_cost(rpl_parent_t *p) {
+#if RPL_MY_ALGO
+  return parent_combined_cost(p);
+#else
+  return parent_path_cost(p);
+#endif
+}
 int16_t rpl_path_cost(rpl_parent_t *p) { 
 	return parent_path_cost(p);
  }
