@@ -167,7 +167,9 @@ link_stats_packet_sent(const linkaddr_t *lladdr, int status, int numtx)
 
   stats->etx = ((uint32_t)stats->etx * (EWMA_SCALE - ewma_alpha) +
       (uint32_t)packet_etx * ewma_alpha) / EWMA_SCALE;
-
+#if LINK_STATS_FIXED_ETX
+  stats->etx = ETX_DIVISOR;
+#endif
   printf("TXL to %u %s try %d pen %u etx %u.%02u->%u.%02u a%u\n",
          dst, (status == MAC_TX_OK) ? "OK" : "NOACK", numtx,
          (unsigned)(packet_etx / ETX_DIVISOR),
