@@ -415,6 +415,7 @@ send_packet(mac_callback_t sent, void *ptr)
     }
     last_arrival_w = w;
     csma_score += w;
+}
 /*---------------------------------------------------------------------------*/
 
   if(!initialized) {
