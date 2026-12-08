@@ -64,10 +64,13 @@
 #endif /* DEBUG */
 /*---------------------------------------------------------*/
 #ifndef CSMA_W_NEAR1
-#define CSMA_W_NEAR1 230
+#define CSMA_W_NEAR1 255
 #endif
 #ifndef CSMA_W_NEAR2
-#define CSMA_W_NEAR2 204
+#define CSMA_W_NEAR2 230
+#endif
+#ifndef CSMA_W_NEAR3
+#define CSMA_W_NEAR3 204
 #endif
 /*---------------------------------------------------------*/
 
@@ -407,6 +410,8 @@ send_packet(mac_callback_t sent, void *ptr)
       w = CSMA_W_NEAR1;
     } else if(l == MAX_QUEUED_PACKETS - 2) {
       w = CSMA_W_NEAR2;
+	} else if(l == MAX_QUEUED_PACKETS - 3) {
+      w = CSMA_W_NEAR3;
     } else if(l < CSMA_WARN_DEPTH) {
       w = 0;
     } else {
