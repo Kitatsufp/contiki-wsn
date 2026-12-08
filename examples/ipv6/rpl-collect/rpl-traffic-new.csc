@@ -66,8 +66,8 @@
       <breakpoints />
       <interface_config>
         org.contikios.cooja.interfaces.Position
-        <x>-7.320449897128759</x>
-        <y>6.194226836032029</y>
+        <x>-21.361658435813467</x>
+        <y>16.054534980546123</y>
         <z>0.0</z>
       </interface_config>
       <interface_config>
@@ -84,8 +84,8 @@
       <breakpoints />
       <interface_config>
         org.contikios.cooja.interfaces.Position
-        <x>30.278123751767016</x>
-        <y>36.936564885535546</y>
+        <x>17.51061259571346</x>
+        <y>33.70899729627581</y>
         <z>0.0</z>
       </interface_config>
       <interface_config>
@@ -102,8 +102,8 @@
       <breakpoints />
       <interface_config>
         org.contikios.cooja.interfaces.Position
-        <x>-36.29109149667653</x>
-        <y>41.74607613596943</y>
+        <x>-52.72644003494818</x>
+        <y>40.04998420595777</y>
         <z>0.0</z>
       </interface_config>
       <interface_config>
@@ -120,8 +120,8 @@
       <breakpoints />
       <interface_config>
         org.contikios.cooja.interfaces.Position
-        <x>-12.62865240242181</x>
-        <y>67.19613496913858</y>
+        <x>-24.719709773297552</x>
+        <y>77.78749369011467</y>
         <z>0.0</z>
       </interface_config>
       <interface_config>
@@ -138,8 +138,8 @@
       <breakpoints />
       <interface_config>
         org.contikios.cooja.interfaces.Position
-        <x>15.485567090080076</x>
-        <y>75.28617062468348</y>
+        <x>8.101739337787809</x>
+        <y>76.57402407503314</y>
         <z>0.0</z>
       </interface_config>
       <interface_config>
@@ -156,8 +156,8 @@
       <breakpoints />
       <interface_config>
         org.contikios.cooja.interfaces.Position
-        <x>31.15126768059273</x>
-        <y>66.80946505149535</y>
+        <x>-4.237664160562858</x>
+        <y>-16.345214664581896</y>
         <z>0.0</z>
       </interface_config>
       <interface_config>
@@ -174,8 +174,8 @@
       <breakpoints />
       <interface_config>
         org.contikios.cooja.interfaces.Position
-        <x>68.71666092662166</x>
-        <y>88.6842254438124</y>
+        <x>34.45570404910227</x>
+        <y>-19.415043716600714</y>
         <z>0.0</z>
       </interface_config>
       <interface_config>
@@ -192,8 +192,8 @@
       <breakpoints />
       <interface_config>
         org.contikios.cooja.interfaces.Position
-        <x>15.879745161463955</x>
-        <y>116.7641051823372</y>
+        <x>45.49252919404575</x>
+        <y>22.05437685940746</y>
         <z>0.0</z>
       </interface_config>
       <interface_config>
@@ -210,8 +210,8 @@
       <breakpoints />
       <interface_config>
         org.contikios.cooja.interfaces.Position
-        <x>20.656494760605092</x>
-        <y>-23.114300636625046</y>
+        <x>46.67224747193964</x>
+        <y>15.357479130439334</y>
         <z>0.0</z>
       </interface_config>
       <interface_config>
@@ -228,8 +228,8 @@
       <breakpoints />
       <interface_config>
         org.contikios.cooja.interfaces.Position
-        <x>59.72066785780633</x>
-        <y>-13.959068422222373</y>
+        <x>14.346826584813535</x>
+        <y>67.37483187179193</y>
         <z>0.0</z>
       </interface_config>
       <interface_config>
@@ -246,8 +246,8 @@
       <breakpoints />
       <interface_config>
         org.contikios.cooja.interfaces.Position
-        <x>73.72174857467513</x>
-        <y>16.47147868861135</y>
+        <x>-169.9592811467031</x>
+        <y>183.97692872361577</y>
         <z>0.0</z>
       </interface_config>
       <interface_config>
@@ -264,8 +264,8 @@
       <breakpoints />
       <interface_config>
         org.contikios.cooja.interfaces.Position
-        <x>66.52823823711483</x>
-        <y>29.603736648584793</y>
+        <x>-175.22143701642133</x>
+        <y>139.6903582212364</y>
         <z>0.0</z>
       </interface_config>
       <interface_config>
@@ -282,8 +282,8 @@
       <breakpoints />
       <interface_config>
         org.contikios.cooja.interfaces.Position
-        <x>115.40699235834644</x>
-        <y>3.071716903592332</y>
+        <x>-225.32174172938412</x>
+        <y>240.11104687257188</y>
         <z>0.0</z>
       </interface_config>
       <interface_config>
@@ -300,8 +300,8 @@
       <breakpoints />
       <interface_config>
         org.contikios.cooja.interfaces.Position
-        <x>106.4705754238132</x>
-        <y>55.357863863093215</y>
+        <x>-236.87192096627746</x>
+        <y>178.51172541495893</y>
         <z>0.0</z>
       </interface_config>
       <interface_config>
@@ -318,8 +318,8 @@
       <breakpoints />
       <interface_config>
         org.contikios.cooja.interfaces.Position
-        <x>140.24729430443466</x>
-        <y>69.62699492216476</y>
+        <x>-220.85690335613344</x>
+        <y>119.36521587281425</y>
         <z>0.0</z>
       </interface_config>
       <interface_config>
@@ -336,20 +336,20 @@
   <plugin>
     org.contikios.cooja.plugins.SimControl
     <width>280</width>
-    <z>0</z>
+    <z>2</z>
     <height>160</height>
-    <location_x>400</location_x>
-    <location_y>0</location_y>
+    <location_x>450</location_x>
+    <location_y>-1</location_y>
   </plugin>
   <plugin>
     org.contikios.cooja.plugins.Visualizer
     <plugin_config>
       <skin>org.contikios.cooja.plugins.skins.IDVisualizerSkin</skin>
       <skin>org.contikios.cooja.plugins.skins.UDGMVisualizerSkin</skin>
-      <viewport>0.8564077633965835 0.0 0.0 0.8564077633965835 209.69809480760904 70.1260505443752</viewport>
+      <viewport>1.0276893160759002 0.0 0.0 1.0276893160759002 235.043454014309 138.74706264643078</viewport>
     </plugin_config>
-    <width>400</width>
-    <z>1</z>
+    <width>446</width>
+    <z>0</z>
     <height>400</height>
     <location_x>1</location_x>
     <location_y>1</location_y>
@@ -357,15 +357,15 @@
   <plugin>
     org.contikios.cooja.plugins.LogListener
     <plugin_config>
-      <filter>ID:4</filter>
+      <filter>ID:5</filter>
       <formatted_time />
       <coloring />
     </plugin_config>
-    <width>785</width>
-    <z>2</z>
-    <height>240</height>
-    <location_x>400</location_x>
-    <location_y>160</location_y>
+    <width>735</width>
+    <z>1</z>
+    <height>548</height>
+    <location_x>636</location_x>
+    <location_y>109</location_y>
   </plugin>
   <plugin>
     org.contikios.cooja.plugins.TimeLine
@@ -391,7 +391,7 @@
       <zoomfactor>500.0</zoomfactor>
     </plugin_config>
     <width>690</width>
-    <z>3</z>
+    <z>4</z>
     <height>166</height>
     <location_x>0</location_x>
     <location_y>481</location_y>
@@ -412,10 +412,10 @@
     org.contikios.cooja.plugins.collectview.CollectView
     <mote_arg>0</mote_arg>
     <width>233</width>
-    <z>4</z>
+    <z>3</z>
     <height>72</height>
-    <location_x>710</location_x>
-    <location_y>30</location_y>
+    <location_x>752</location_x>
+    <location_y>32</location_y>
   </plugin>
 </simconf>
 
