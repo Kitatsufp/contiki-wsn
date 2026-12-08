@@ -62,6 +62,14 @@
 #else /* DEBUG */
 #define PRINTF(...)
 #endif /* DEBUG */
+/*---------------------------------------------------------*/
+#ifndef CSMA_W_NEAR1
+#define CSMA_W_NEAR1 230
+#endif
+#ifndef CSMA_W_NEAR2
+#define CSMA_W_NEAR2 204
+#endif
+/*---------------------------------------------------------*/
 
 /* Constants of the IEEE 802.15.4 standard */
 
@@ -386,24 +394,27 @@ send_packet(mac_callback_t sent, void *ptr)
 
 /*-------------------------------------------ADDITION------------------------*/
 {
-	uint16_t l = csma_queue_length();
+    uint16_t l = csma_queue_length();
     uint8_t w;
     if(l > 7) {
       l = 7;
     }
     csma_hist[l]++;
     csma_arrivals++;
-    if(l < CSMA_WARN_DEPTH) {
-      w = 0;
-    } else if(l >= MAX_QUEUED_PACKETS) {
+    if(l >= MAX_QUEUED_PACKETS) {
       w = 255;
+    } else if(l == MAX_QUEUED_PACKETS - 1) {
+      w = CSMA_W_NEAR1;
+    } else if(l == MAX_QUEUED_PACKETS - 2) {
+      w = CSMA_W_NEAR2;
+    } else if(l < CSMA_WARN_DEPTH) {
+      w = 0;
     } else {
       w = (uint8_t)(((uint32_t)(l - CSMA_WARN_DEPTH + 1) * 255UL) /
                     (MAX_QUEUED_PACKETS - CSMA_WARN_DEPTH + 1));
     }
     last_arrival_w = w;
-    csma_score += w;
-  }
+    csma
 /*---------------------------------------------------------------------------*/
 
   if(!initialized) {
