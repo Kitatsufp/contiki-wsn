@@ -70,6 +70,26 @@
 #define RPL_CONF_PROBING_INTERVAL (5 * CLOCK_SECOND)
 /*--------------------------------------------------*/
 
+/*----------------------EXPERIMENT SWITCHES---------*/
+#ifndef LINK_STATS_FIXED_ETX
+#define LINK_STATS_FIXED_ETX 1
+#endif
+
+#ifndef RPL_MY_ALGO
+#define RPL_MY_ALGO 1
+#endif
+
+#ifndef W_ETX
+#define W_ETX    20U
+#endif
+#ifndef W_QUEUE
+#define W_QUEUE  50U
+#endif
+#ifndef W_RANK
+#define W_RANK   50U
+#endif
+/*--------------------------------------------------*/
+
 #define RPL_CALLBACK_PARENT_SWITCH my_parent_switch
 
 
