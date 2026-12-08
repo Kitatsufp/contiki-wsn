@@ -48,13 +48,6 @@ extern int16_t rpl_path_cost(rpl_parent_t *p);
 PROCESS(udp_client_process, "UDP client process");
 AUTOSTART_PROCESSES(&udp_client_process, &collect_common_process);
 /*---------------------------------------------------------------------------*/
-void
-collect_common_reset_counters(void)
-{
-}
-  /* A udp client can never become sink */
-}
-/*---------------------------------------------------------------------------*/
 
 void
 collect_common_net_print(void)
