@@ -73,6 +73,7 @@ collect_common_reset_counters(void)
 void
 collect_common_set_sink(void)
 {
+}
 /*---------------------------------------------------------------------------*/
 void
 collect_common_net_print(void)
